@@ -30,17 +30,17 @@
     ]
   },
   "stats": {
-    "totalRepos": 61,
-    "totalContributions": 863,
+    "totalRepos": 63,
+    "totalContributions": 962,
     "activeDays": 49,
     "currentStreak": 1,
     "longestStreak": 8,
     "peakDay": {
-      "contributionCount": 84,
-      "date": "2026-10-08",
+      "contributionCount": 131,
+      "date": "2026-12-16",
       "contributionLevel": "FOURTH_QUARTILE"
     },
-    "newestRepo": "arduino-traffic-light",
+    "newestRepo": "ppl-tracker-iot",
     "topLanguages": [
       {
         "name": "JavaScript",
@@ -52,22 +52,22 @@
       },
       {
         "name": "Python",
-        "count": 7
+        "count": 9
+      },
+      {
+        "name": "CSS",
+        "count": 5
       },
       {
         "name": "TypeScript",
         "count": 4
       },
       {
-        "name": "CSS",
-        "count": 4
+        "name": "Kotlin",
+        "count": 1
       },
       {
         "name": "C++",
-        "count": 2
-      },
-      {
-        "name": "Kotlin",
         "count": 1
       }
     ]
@@ -400,12 +400,51 @@
   ],
   "repos": [
     {
+      "name": "ppl-tracker-iot",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/ppl-tracker-iot",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/ppl-tracker-iot/",
+      "dashboardUrl": "",
+      "previewImage": "",
+      "language": "Python",
+      "createdAt": "2026-12-16",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "description": "Cyber-Hub Offline AI People Tracker, Dual-LED Gesture & Touch Sensor IoT Automation (YOLOv11 + Arduino Uno)",
+      "highlights": "Cyber-Hub Offline AI People Tracker, Dual-LED Gesture & Touch Sensor IoT Automation (YOLOv11 + Arduino Uno)",
+      "topics": [],
+      "keywords": [
+        "iot",
+        "tracker",
+        "ppl",
+        "python"
+      ]
+    },
+    {
+      "name": "air-write",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/air-write",
+      "homepage": "",
+      "dashboardUrl": "",
+      "previewImage": "",
+      "language": "Python",
+      "createdAt": "2026-12-16",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "description": "AirWrite 3D: Translucent Desktop Glass Overlay, 24-D Hand Gesture MLP, Breath-to-Fog, 3D Physics & Phone Front-Cam Web Dashboard",
+      "highlights": "AirWrite 3D: Translucent Desktop Glass Overlay, 24-D Hand Gesture MLP, Breath-to-Fog, 3D Physics & Phone Front-Cam Web Dashboard",
+      "topics": [],
+      "keywords": [
+        "write",
+        "air",
+        "python"
+      ]
+    },
+    {
       "name": "arduino-traffic-light",
       "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-traffic-light",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/arduino-traffic-light/",
       "dashboardUrl": "dashboards/arduino-traffic-light/index.html",
-      "previewImage": "previews/arduino-traffic-light.png",
-      "language": "C++",
+      "previewImage": "",
+      "language": "CSS",
       "createdAt": "2026-12-16",
       "pushedAt": "2026-12-16",
       "stars": 0,
@@ -413,20 +452,20 @@
       "highlights": "5-phase ATmega328P Arduino Uno controller (Pins D8 Red, D10 Yellow, D12 Green with 220-330 ohm resistors), zero dark-gap transitions, 11.5s cycle, 9600 baud Web Serial telemetry dashboard, wiring schematic, and timing waveform.",
       "topics": [],
       "keywords": [
-        "serial",
-        "uno",
-        "arduino",
-        "led",
-        "latest",
-        "c++",
-        "d10",
+        "light",
         "newest",
-        "traffic",
-        "d8",
-        "signal",
         "d12",
+        "uno",
+        "latest",
+        "css",
         "wiring",
-        "light"
+        "d8",
+        "serial",
+        "led",
+        "d10",
+        "signal",
+        "traffic",
+        "arduino"
       ]
     },
     {
@@ -434,7 +473,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/installow-bunny-guard",
       "homepage": "",
       "dashboardUrl": "dashboards/installow-bunny-guard/index.html",
-      "previewImage": "previews/installow-bunny-guard.png",
+      "previewImage": "",
       "language": "Kotlin",
       "createdAt": "2026-12-07",
       "pushedAt": "2026-12-07",
@@ -443,44 +482,44 @@
       "highlights": "Cute original animated fluffy bunny companion across Chrome extension, Windows desktop overlay (bunny_overlay.py), and Android Kotlin APK that tracks daily Instagram time/Reels/Posts and reminds you to take healthy breaks.",
       "topics": [],
       "keywords": [
-        "guardian",
-        "chrome",
-        "guard",
+        "bunny",
         "instagram",
         "kotlin",
+        "installow",
+        "chrome",
+        "mascot",
+        "guardian",
+        "extension",
         "android",
         "break",
-        "extension",
-        "mascot",
-        "bunny",
-        "installow"
+        "guard"
       ]
     },
     {
       "name": "invisible-meeting-cam",
       "url": "https://github.com/ranveeramilkanthwar-cyber/invisible-meeting-cam",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/invisible-meeting-cam/",
       "dashboardUrl": "dashboards/invisible-meeting-cam/index.html",
-      "previewImage": "previews/invisible-meeting-cam.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-12-07",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Meet, Teams, and Windows Camera",
       "highlights": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Google Meet, Microsoft Teams, and Windows Camera.",
       "topics": [],
       "keywords": [
-        "pinch",
-        "virtual",
-        "teams",
-        "directml",
-        "camera",
-        "javascript",
-        "vanish",
-        "cam",
         "zoom",
-        "meet",
+        "virtual",
+        "javascript",
+        "camera",
+        "pinch",
+        "cam",
+        "vanish",
         "invisible",
+        "teams",
+        "meet",
+        "directml",
         "meeting"
       ]
     },
@@ -498,16 +537,16 @@
       "highlights": "Real-time webcam Air Mouse with two-hand whole-palm gestures, 120 Hz spring physics cursor smoothing, and Intel OpenVINO GPU acceleration.",
       "topics": [],
       "keywords": [
-        "webcam",
-        "palm",
         "gesture",
-        "120hz",
-        "air",
-        "openvino",
+        "palm",
         "python",
-        "cursor",
+        "webcam",
+        "120hz",
+        "mouse",
+        "air",
         "hand",
-        "mouse"
+        "cursor",
+        "openvino"
       ]
     },
     {
@@ -515,24 +554,24 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/kinetic-drop-camera-game",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/kinetic-drop-camera-game/",
       "dashboardUrl": "",
-      "previewImage": "previews/kinetic-drop-camera-game.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-12-05",
-      "pushedAt": "2026-12-07",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "Real-time webcam pinch-line physics arcade game using MediaPipe HandLandmarker",
       "highlights": "Real-time webcam pinch-line physics arcade game built with JavaScript and MediaPipe HandLandmarker.",
       "topics": [],
       "keywords": [
-        "pinch",
-        "kinetic",
-        "drop",
-        "arcade",
-        "camera",
-        "javascript",
         "mediapipe",
+        "arcade",
+        "javascript",
+        "camera",
+        "pinch",
         "handlandmarker",
-        "game"
+        "game",
+        "drop",
+        "kinetic"
       ]
     },
     {
@@ -549,17 +588,17 @@
       "highlights": "Modular Arduino Uno Smart Night Light using a 3-leg LDR light sensor, HC-SR501 PIR motion sensor, and safe 3V dual LEDs without external resistors.",
       "topics": [],
       "keywords": [
-        "arduino",
-        "smart",
+        "light",
         "pir",
-        "sensor",
         "c++",
-        "iiot",
-        "hc-sr501",
-        "motion",
-        "night",
+        "sensor",
         "ldr",
-        "light"
+        "hc-sr501",
+        "night",
+        "smart",
+        "motion",
+        "iiot",
+        "arduino"
       ]
     },
     {
@@ -576,9 +615,9 @@
       "highlights": "Route-share- built with Web.",
       "topics": [],
       "keywords": [
-        "web",
+        "route",
         "share",
-        "route"
+        "web"
       ]
     },
     {
@@ -586,7 +625,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/passkeys",
       "homepage": "",
       "dashboardUrl": "dashboards/passkeys/index.html",
-      "previewImage": "previews/passkeys.png",
+      "previewImage": "",
       "language": "Python",
       "createdAt": "2026-12-01",
       "pushedAt": "2026-12-01",
@@ -595,14 +634,14 @@
       "highlights": "Offline fast AI USB hardware passkey assistant and mobile vault companion generating unique 4-digit security codes.",
       "topics": [],
       "keywords": [
-        "vault",
-        "passkey",
+        "passkeys",
         "python",
         "security",
-        "passkeys",
+        "passkey",
+        "vault",
         "auth",
-        "4-digit",
         "usb",
+        "4-digit",
         "hardware"
       ]
     },
@@ -620,15 +659,15 @@
       "highlights": "100% offline AI person tracker with autonomous pan servo control and an IoT room telemetry HUD.",
       "topics": [],
       "keywords": [
-        "offline",
-        "hub",
-        "tracker",
-        "cyber",
-        "servo",
-        "hud",
+        "iot",
         "person",
         "python",
-        "iot"
+        "hud",
+        "servo",
+        "cyber",
+        "tracker",
+        "offline",
+        "hub"
       ]
     },
     {
@@ -636,24 +675,24 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/india-km-guess-game",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/india-km-guess-game/",
       "dashboardUrl": "",
-      "previewImage": "previews/india-km-guess-game.png",
+      "previewImage": "",
       "language": "TypeScript",
       "createdAt": "2026-11-27",
-      "pushedAt": "2026-11-27",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "India Atlas - Minimalist Cartographic Distance Estimation & KM Guessing Game",
       "highlights": "India Atlas minimalist cartographic distance estimation & kilometer guessing game in TypeScript.",
       "topics": [],
       "keywords": [
-        "guess",
+        "km",
         "india",
         "quiz",
-        "map",
-        "atlas",
-        "distance",
+        "guess",
         "typescript",
-        "km",
-        "game"
+        "map",
+        "game",
+        "distance",
+        "atlas"
       ]
     },
     {
@@ -661,7 +700,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/india-atlas-quiz",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/india-atlas-quiz/",
       "dashboardUrl": "",
-      "previewImage": "previews/india-atlas-quiz.png",
+      "previewImage": "",
       "language": "TypeScript",
       "createdAt": "2026-11-25",
       "pushedAt": "2026-11-25",
@@ -670,10 +709,10 @@
       "highlights": "India Atlas - Minimalist Distance Cartography & KM Guessing Game with Leaflet Map and Physics",
       "topics": [],
       "keywords": [
-        "quiz",
         "atlas",
-        "india",
-        "typescript"
+        "typescript",
+        "quiz",
+        "india"
       ]
     },
     {
@@ -691,11 +730,11 @@
       "topics": [],
       "keywords": [
         "agents",
-        "nivaran",
+        "marathi",
         "web",
         "newnivaran",
-        "marathi",
         "hindi",
+        "nivaran",
         "grievance",
         "civic"
       ]
@@ -703,57 +742,57 @@
     {
       "name": "travel-suggest",
       "url": "https://github.com/ranveeramilkanthwar-cyber/travel-suggest",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/travel-suggest/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "TypeScript",
       "createdAt": "2026-11-10",
-      "pushedAt": "2026-11-10",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "abot travel and its multi supplier optimisation",
       "highlights": "abot travel and its multi supplier optimisation",
       "topics": [],
       "keywords": [
-        "suggest",
         "travel",
-        "typescript"
+        "typescript",
+        "suggest"
       ]
     },
     {
       "name": "chechno.phone",
       "url": "https://github.com/ranveeramilkanthwar-cyber/chechno.phone",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/chechno.phone/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-10-25",
-      "pushedAt": "2026-10-25",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "chechno.phone built with HTML.",
       "highlights": "chechno.phone built with HTML.",
       "topics": [],
       "keywords": [
+        "phone",
         "chechno",
-        "html",
-        "phone"
+        "html"
       ]
     },
     {
       "name": "wealthosco",
       "url": "https://github.com/ranveeramilkanthwar-cyber/wealthosco",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/wealthosco/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "TypeScript",
       "createdAt": "2026-10-23",
-      "pushedAt": "2026-10-24",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "wealthosco built with TypeScript.",
       "highlights": "wealthosco built with TypeScript.",
       "topics": [],
       "keywords": [
-        "typescript",
-        "wealthosco"
+        "wealthosco",
+        "typescript"
       ]
     },
     {
@@ -770,14 +809,14 @@
       "highlights": "Production-grade offline-first personal finance web & mobile PWA with spreadsheet sync.",
       "topics": [],
       "keywords": [
-        "pwa",
+        "spreadsheet",
+        "css",
+        "budget",
+        "pro",
         "money",
         "sheetflow",
-        "budget",
-        "css",
         "finance",
-        "pro",
-        "spreadsheet"
+        "pwa"
       ]
     },
     {
@@ -794,15 +833,15 @@
       "highlights": "BOTOSI-6 built with Web.",
       "topics": [],
       "keywords": [
-        "6",
         "botosi",
+        "6",
         "web"
       ]
     },
     {
       "name": "3d-interactive-project",
       "url": "https://github.com/ranveeramilkanthwar-cyber/3d-interactive-project",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/3d-interactive-project/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "JavaScript",
@@ -813,10 +852,10 @@
       "highlights": "3d-interactive-project built with JavaScript.",
       "topics": [],
       "keywords": [
-        "javascript",
-        "interactive",
         "3d",
-        "project"
+        "javascript",
+        "project",
+        "interactive"
       ]
     },
     {
@@ -833,12 +872,12 @@
       "highlights": "Ranveer's live Glassmorphism & Claymorphism developer portfolio deployed on Vercel with auto-synced GitHub projects, embedded interactive dashboards, small popup app previews, and the 36-language Bunny AI assistant.",
       "topics": [],
       "keywords": [
+        "portfolio",
         "ranveerportfolio",
+        "javascript",
         "vercel",
         "site",
-        "javascript",
-        "website",
-        "portfolio"
+        "website"
       ]
     },
     {
@@ -855,16 +894,16 @@
       "highlights": "Ranveer's GitHub profile repository with Python-generated creamy-cyan Contribution Brick Breaker SVG, auto-sync GitHub Actions, and interactive GitHub Pages profile arcade.",
       "topics": [],
       "keywords": [
+        "github",
+        "python",
         "brick",
         "cyber",
-        "readme",
-        "profile",
         "breaker",
-        "python",
-        "streak",
-        "github",
+        "readme",
+        "game",
+        "profile",
         "ranveeramilkanthwar",
-        "game"
+        "streak"
       ]
     },
     {
@@ -875,19 +914,19 @@
       "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-10-08",
-      "pushedAt": "2026-10-08",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "CyberRun 3D - Fall Guys Style 3D Physics Obstacle Course Game",
       "highlights": "Fall Guys-style 3D physics obstacle course browser game built with Three.js & Cannon physics.",
       "topics": [],
       "keywords": [
-        "obstacle",
-        "cyberrun",
-        "javascript",
         "3d",
-        "three.js",
+        "obstacle",
+        "javascript",
         "fall guys",
-        "game"
+        "game",
+        "three.js",
+        "cyberrun"
       ]
     },
     {
@@ -895,10 +934,10 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/CyberRun3D-Contributions",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/CyberRun3D-Contributions/",
       "dashboardUrl": "",
-      "previewImage": "previews/CyberRun3D-Contributions.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-10-08",
-      "pushedAt": "2026-10-08",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "CyberRun3D-Contributions built with JavaScript.",
       "highlights": "CyberRun3D-Contributions built with JavaScript.",
@@ -912,86 +951,86 @@
     {
       "name": "CyberRun3D-Final",
       "url": "https://github.com/ranveeramilkanthwar-cyber/CyberRun3D-Final",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/CyberRun3D-Final/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-10-08",
-      "pushedAt": "2026-10-08",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "CyberRun3D-Final built with JavaScript.",
       "highlights": "CyberRun3D-Final built with JavaScript.",
       "topics": [],
       "keywords": [
-        "javascript",
+        "final",
         "cyberrun3d",
-        "final"
+        "javascript"
       ]
     },
     {
       "name": "CyberRun3D",
       "url": "https://github.com/ranveeramilkanthwar-cyber/CyberRun3D",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/CyberRun3D/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-10-08",
-      "pushedAt": "2026-10-08",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "CyberRun3D built with JavaScript.",
       "highlights": "CyberRun3D built with JavaScript.",
       "topics": [],
       "keywords": [
-        "javascript",
-        "cyberrun3d"
+        "cyberrun3d",
+        "javascript"
       ]
     },
     {
       "name": "Foody-5",
       "url": "https://github.com/ranveeramilkanthwar-cyber/Foody-5",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/Foody-5/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "Python",
       "createdAt": "2026-10-07",
-      "pushedAt": "2026-10-07",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "Foody - Indian Food Label Analyzer AI (FSSAI compliance, ingredients safety, nutrition, OCR)",
       "highlights": "Foody - Indian Food Label Analyzer AI (FSSAI compliance, ingredients safety, nutrition, OCR)",
       "topics": [],
       "keywords": [
+        "python",
         "5",
-        "foody",
-        "python"
+        "foody"
       ]
     },
     {
       "name": "synapse",
       "url": "https://github.com/ranveeramilkanthwar-cyber/synapse",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/synapse/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-10-05",
-      "pushedAt": "2026-10-05",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "🧬 Neural Network Visualizer — SVG D3 graph, FastAPI inference API",
       "highlights": "🧬 Neural Network Visualizer — SVG D3 graph, FastAPI inference API",
       "topics": [],
       "keywords": [
-        "synapse",
-        "html"
+        "html",
+        "synapse"
       ]
     },
     {
       "name": "epoch",
       "url": "https://github.com/ranveeramilkanthwar-cyber/epoch",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/epoch/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-10-05",
-      "pushedAt": "2026-10-05",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "⏳ Time Machine Agency — 4.5B years of history, GSAP, Express.js",
       "highlights": "⏳ Time Machine Agency — 4.5B years of history, GSAP, Express.js",
@@ -1004,12 +1043,12 @@
     {
       "name": "frequency",
       "url": "https://github.com/ranveeramilkanthwar-cyber/frequency",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/frequency/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-10-05",
-      "pushedAt": "2026-10-05",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "🎸 Synth Music Visualizer — WebAudio API, Canvas FFT, Express.js",
       "highlights": "🎸 Synth Music Visualizer — WebAudio API, Canvas FFT, Express.js",
@@ -1022,12 +1061,12 @@
     {
       "name": "cartographia",
       "url": "https://github.com/ranveeramilkanthwar-cyber/cartographia",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/cartographia/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-10-05",
-      "pushedAt": "2026-10-05",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "🗺️ Ancient Map Explorer — Parchment canvas, D3.js, Express.js REST API",
       "highlights": "🗺️ Ancient Map Explorer — Parchment canvas, D3.js, Express.js REST API",
@@ -1042,10 +1081,10 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/morphic",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/morphic/",
       "dashboardUrl": "",
-      "previewImage": "previews/morphic.png",
+      "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-10-05",
-      "pushedAt": "2026-10-05",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "🔮 Liquid Crystal Product Showcase — CSS morphing, FastAPI, Vue3+Three.js",
       "highlights": "🔮 Liquid Crystal Product Showcase — CSS morphing, FastAPI, Vue3+Three.js",
@@ -1058,39 +1097,39 @@
     {
       "name": "directors-cut",
       "url": "https://github.com/ranveeramilkanthwar-cyber/directors-cut",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/directors-cut/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-10-05",
-      "pushedAt": "2026-10-05",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "🎬 Cinematic Film Platform — Film grain FX, GSAP animations, Express.js API",
       "highlights": "🎬 Cinematic Film Platform — Film grain FX, GSAP animations, Express.js API",
       "topics": [],
       "keywords": [
-        "directors",
         "cut",
-        "html"
+        "html",
+        "directors"
       ]
     },
     {
       "name": "the-forest",
       "url": "https://github.com/ranveeramilkanthwar-cyber/the-forest",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/the-forest/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-10-05",
-      "pushedAt": "2026-10-05",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "🌿 Living Ecosystem Website — Canvas animations, WebSocket, Node.js/Express",
       "highlights": "🌿 Living Ecosystem Website — Canvas animations, WebSocket, Node.js/Express",
       "topics": [],
       "keywords": [
         "forest",
-        "the",
-        "html"
+        "html",
+        "the"
       ]
     },
     {
@@ -1098,7 +1137,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/insurance",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/insurance/",
       "dashboardUrl": "",
-      "previewImage": "previews/insurance.png",
+      "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-10-05",
       "pushedAt": "2026-10-05",
@@ -1125,9 +1164,9 @@
       "highlights": "100% Private, Local Multilingual AI Best Friend Companion with English Cognitive Brain, Vector RAG & 3D Interactive Café UI",
       "topics": [],
       "keywords": [
+        "bestfriend",
         "python",
         "ai",
-        "bestfriend",
         "local"
       ]
     },
@@ -1136,22 +1175,22 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/3d-battel-game",
       "homepage": "https://3d-battel.vercel.app",
       "dashboardUrl": "",
-      "previewImage": "previews/3d-battel-game.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-10-02",
-      "pushedAt": "2026-10-02",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "Live 3D browser battle game hosted on Vercel using Three.js.",
       "highlights": "Live 3D browser battle game hosted on Vercel using Three.js.",
       "topics": [],
       "keywords": [
-        "vercel",
-        "javascript",
         "battle",
         "3d",
         "battel",
-        "arena",
-        "game"
+        "javascript",
+        "game",
+        "vercel",
+        "arena"
       ]
     },
     {
@@ -1168,9 +1207,9 @@
       "highlights": "hitashi-assistant built with Python.",
       "topics": [],
       "keywords": [
+        "python",
         "hitashi",
-        "assistant",
-        "python"
+        "assistant"
       ]
     },
     {
@@ -1178,7 +1217,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/canteen-menu",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/canteen-menu/",
       "dashboardUrl": "",
-      "previewImage": "previews/canteen-menu.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-09-30",
       "pushedAt": "2026-09-30",
@@ -1187,9 +1226,9 @@
       "highlights": "canteen-menu built with JavaScript.",
       "topics": [],
       "keywords": [
+        "canteen",
         "javascript",
-        "menu",
-        "canteen"
+        "menu"
       ]
     },
     {
@@ -1200,15 +1239,15 @@
       "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-09-07",
-      "pushedAt": "2026-09-07",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "AI Portfolio Hub with 4 multimodal projects",
       "highlights": "AI Portfolio Hub with 4 multimodal projects",
       "topics": [],
       "keywords": [
+        "javascript",
         "hub",
         "ai",
-        "javascript",
         "portfolio"
       ]
     },
@@ -1217,7 +1256,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/multimodal-conversational-hub",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/multimodal-conversational-hub/",
       "dashboardUrl": "",
-      "previewImage": "previews/multimodal-conversational-hub.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-09-07",
       "pushedAt": "2026-09-07",
@@ -1235,16 +1274,16 @@
         "voice-recognition"
       ],
       "keywords": [
-        "hub",
-        "dark-theme",
         "voice-recognition",
+        "javascript",
+        "dark-theme",
         "conversational",
         "ai",
-        "javascript",
         "chatbot",
-        "sketch",
         "conversational-ui",
-        "multimodal"
+        "multimodal",
+        "hub",
+        "sketch"
       ]
     },
     {
@@ -1252,7 +1291,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/ai-design-buddy",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/ai-design-buddy/",
       "dashboardUrl": "",
-      "previewImage": "previews/ai-design-buddy.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-09-07",
       "pushedAt": "2026-09-07",
@@ -1270,16 +1309,16 @@
         "javascript"
       ],
       "keywords": [
-        "buddy",
-        "dark-theme",
         "canvas",
         "design",
-        "ai",
         "javascript",
-        "css-generator",
-        "design-system",
+        "dark-theme",
         "glassmorphism",
-        "design-tools"
+        "design-tools",
+        "ai",
+        "buddy",
+        "design-system",
+        "css-generator"
       ]
     },
     {
@@ -1287,7 +1326,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/emotion-responsive-theme",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/emotion-responsive-theme/",
       "dashboardUrl": "",
-      "previewImage": "previews/emotion-responsive-theme.png",
+      "previewImage": "",
       "language": "CSS",
       "createdAt": "2026-09-07",
       "pushedAt": "2026-09-07",
@@ -1306,17 +1345,17 @@
       ],
       "keywords": [
         "css-variables",
+        "face-api",
         "dark-theme",
-        "emotion-detection",
-        "css",
-        "ai",
         "javascript",
-        "emotion",
-        "theme",
-        "ux",
-        "real-time",
+        "css",
         "responsive",
-        "face-api"
+        "emotion",
+        "real-time",
+        "ai",
+        "ux",
+        "emotion-detection",
+        "theme"
       ]
     },
     {
@@ -1324,7 +1363,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/ai-storytelling-canvas",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/ai-storytelling-canvas/",
       "dashboardUrl": "",
-      "previewImage": "previews/ai-storytelling-canvas.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-09-07",
       "pushedAt": "2026-09-07",
@@ -1342,14 +1381,14 @@
         "web-audio-api"
       ],
       "keywords": [
-        "particle-system",
-        "dark-theme",
         "canvas",
-        "ai",
+        "storytelling",
+        "dark-theme",
         "javascript",
-        "web-audio-api",
+        "particle-system",
         "glassmorphism",
-        "storytelling"
+        "ai",
+        "web-audio-api"
       ]
     },
     {
@@ -1357,7 +1396,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/tech-showcase",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/tech-showcase/",
       "dashboardUrl": "",
-      "previewImage": "previews/tech-showcase.png",
+      "previewImage": "",
       "language": "CSS",
       "createdAt": "2026-09-06",
       "pushedAt": "2026-09-06",
@@ -1367,8 +1406,8 @@
       "topics": [],
       "keywords": [
         "showcase",
-        "css",
-        "tech"
+        "tech",
+        "css"
       ]
     },
     {
@@ -1376,7 +1415,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/arrows-puzzle",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/arrows-puzzle/",
       "dashboardUrl": "",
-      "previewImage": "previews/arrows-puzzle.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-09-06",
       "pushedAt": "2026-09-06",
@@ -1385,20 +1424,20 @@
       "highlights": "arrows-puzzle built with JavaScript.",
       "topics": [],
       "keywords": [
-        "javascript",
         "puzzle",
-        "arrows"
+        "arrows",
+        "javascript"
       ]
     },
     {
       "name": "modelforge",
       "url": "https://github.com/ranveeramilkanthwar-cyber/modelforge",
-      "homepage": "",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/modelforge/",
       "dashboardUrl": "",
       "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-09-06",
-      "pushedAt": "2026-09-06",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "modelforge built with JavaScript.",
       "highlights": "modelforge built with JavaScript.",
@@ -1413,7 +1452,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Wonderland",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/Wonderland/",
       "dashboardUrl": "",
-      "previewImage": "previews/Wonderland.png",
+      "previewImage": "",
       "language": "CSS",
       "createdAt": "2026-09-05",
       "pushedAt": "2026-09-06",
@@ -1440,9 +1479,9 @@
       "highlights": "mobile-antigravity-pc built with Web.",
       "topics": [],
       "keywords": [
+        "pc",
         "antigravity",
         "mobile",
-        "pc",
         "web"
       ]
     },
@@ -1451,7 +1490,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Study-1",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/Study-1/",
       "dashboardUrl": "",
-      "previewImage": "previews/Study-1.png",
+      "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-04-29",
       "pushedAt": "2026-04-29",
@@ -1473,15 +1512,15 @@
       "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-04-03",
-      "pushedAt": "2026-04-03",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "Trio1-ai built with JavaScript.",
       "highlights": "Trio1-ai built with JavaScript.",
       "topics": [],
       "keywords": [
         "trio1",
-        "ai",
-        "javascript"
+        "javascript",
+        "ai"
       ]
     },
     {
@@ -1489,18 +1528,18 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Trio-ai",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/Trio-ai/",
       "dashboardUrl": "",
-      "previewImage": "previews/Trio-ai.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-04-03",
-      "pushedAt": "2026-04-03",
+      "pushedAt": "2026-12-16",
       "stars": 0,
       "description": "Trio ai",
       "highlights": "Trio ai",
       "topics": [],
       "keywords": [
-        "trio",
         "ai",
-        "javascript"
+        "javascript",
+        "trio"
       ]
     },
     {
@@ -1508,7 +1547,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Certi",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/Certi/",
       "dashboardUrl": "",
-      "previewImage": "previews/Certi.png",
+      "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-03-13",
       "pushedAt": "2026-03-13",
@@ -1526,7 +1565,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/try",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/try/",
       "dashboardUrl": "",
-      "previewImage": "previews/try.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-02-28",
       "pushedAt": "2026-02-28",
@@ -1544,7 +1583,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Slot-system-",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/Slot-system-/",
       "dashboardUrl": "",
-      "previewImage": "previews/Slot-system-.png",
+      "previewImage": "",
       "language": "JavaScript",
       "createdAt": "2026-02-26",
       "pushedAt": "2026-02-26",
@@ -1553,9 +1592,9 @@
       "highlights": "Slot-system- built with JavaScript.",
       "topics": [],
       "keywords": [
+        "system",
         "javascript",
-        "slot",
-        "system"
+        "slot"
       ]
     },
     {
@@ -1572,11 +1611,11 @@
       "highlights": "Cng-and-ev-system- built with HTML.",
       "topics": [],
       "keywords": [
-        "system",
-        "html",
         "ev",
-        "cng",
-        "and"
+        "html",
+        "and",
+        "system",
+        "cng"
       ]
     },
     {
@@ -1593,8 +1632,8 @@
       "highlights": "Portfolio- built with HTML.",
       "topics": [],
       "keywords": [
-        "portfolio",
-        "html"
+        "html",
+        "portfolio"
       ]
     },
     {
@@ -1602,7 +1641,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Text-inage",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/Text-inage/",
       "dashboardUrl": "",
-      "previewImage": "previews/Text-inage.png",
+      "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-02-16",
       "pushedAt": "2026-02-16",
@@ -1611,9 +1650,9 @@
       "highlights": "Text-inage built with HTML.",
       "topics": [],
       "keywords": [
+        "text",
         "inage",
-        "html",
-        "text"
+        "html"
       ]
     },
     {
@@ -1621,7 +1660,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Pharama-guardian-ai",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/Pharama-guardian-ai/",
       "dashboardUrl": "",
-      "previewImage": "previews/Pharama-guardian-ai.png",
+      "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-02-10",
       "pushedAt": "2026-02-10",
@@ -1630,8 +1669,8 @@
       "highlights": "Pharama-guardian-ai built with HTML.",
       "topics": [],
       "keywords": [
-        "guardian",
         "ai",
+        "guardian",
         "pharama",
         "html"
       ]
@@ -1641,7 +1680,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Sarva-Ai",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/Sarva-Ai/",
       "dashboardUrl": "",
-      "previewImage": "previews/Sarva-Ai.png",
+      "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-02-09",
       "pushedAt": "2026-02-09",
@@ -1651,8 +1690,8 @@
       "topics": [],
       "keywords": [
         "ai",
-        "html",
-        "sarva"
+        "sarva",
+        "html"
       ]
     },
     {
@@ -1660,7 +1699,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Qr-generator",
       "homepage": "https://ranveeramilkanthwar-cyber.github.io/Qr-generator/",
       "dashboardUrl": "",
-      "previewImage": "previews/Qr-generator.png",
+      "previewImage": "",
       "language": "HTML",
       "createdAt": "2026-02-08",
       "pushedAt": "2026-02-08",
