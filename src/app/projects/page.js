@@ -2,6 +2,7 @@
 import { useMemo, useState } from "react";
 import PortfolioShell from "@/components/PortfolioShell";
 import ProjectCard from "@/components/ProjectCard";
+import ProjectPreviewModal from "@/components/ProjectPreviewModal";
 import { useLivePortfolioData } from "@/lib/github";
 
 const CATEGORIES = ["All", "Hardware & IoT", "AI & Vision", "3D & Games", "Web & Mobile"];
@@ -10,6 +11,7 @@ export default function ProjectsPage() {
   const { data, liveSynced } = useLivePortfolioData();
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
+  const [previewRepo, setPreviewRepo] = useState(null);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -36,7 +38,7 @@ export default function ProjectsPage() {
               All Projects ({filtered.length})
             </h1>
             <p className="text-sm text-slate-600 mt-2">
-              Sorted newest first—click any repository name to open its source code or launch live demos.
+              Sorted newest first—click any repository name for GitHub or 🔍 Preview to inspect inside a small popup.
             </p>
           </div>
           <input
@@ -66,9 +68,16 @@ export default function ProjectsPage() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         {filtered.map((repo, idx) => (
-          <ProjectCard key={repo.name} repo={repo} isNewest={category === "All" && !query && idx === 0} />
+          <ProjectCard
+            key={repo.name}
+            repo={repo}
+            isNewest={category === "All" && !query && idx === 0}
+            onPreview={setPreviewRepo}
+          />
         ))}
       </div>
+
+      <ProjectPreviewModal repo={previewRepo} onClose={() => setPreviewRepo(null)} />
     </PortfolioShell>
   );
 }

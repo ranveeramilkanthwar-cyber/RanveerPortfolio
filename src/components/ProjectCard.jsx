@@ -7,19 +7,17 @@ const CATEGORY_GRADIENTS = {
   "Web & Mobile": "from-sky-100 via-blue-50 to-indigo-100 text-sky-800",
 };
 
-export default function ProjectCard({ repo, isNewest = false }) {
+export default function ProjectCard({ repo, isNewest = false, onPreview }) {
   const catStyle = CATEGORY_GRADIENTS[repo.category] || CATEGORY_GRADIENTS["Web & Mobile"];
 
   return (
     <article className="clay-card clay-card-hover p-5 flex flex-col justify-between gap-4">
       <div>
-        {/* Visual Preview Banner */}
-        <a
-          href={repo.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="block rounded-2xl overflow-hidden border-2 border-white shadow-sm mb-4 bg-white/70 aspect-[16/9]"
-          aria-label={`Open ${repo.name} repository`}
+        <button
+          type="button"
+          onClick={() => onPreview && onPreview(repo)}
+          className="block w-full text-left rounded-2xl overflow-hidden border-2 border-white shadow-sm mb-4 bg-white/70 aspect-[16/9] cursor-pointer"
+          aria-label={`Preview ${repo.name}`}
         >
           {repo.preview ? (
             <img
@@ -36,13 +34,12 @@ export default function ProjectCard({ repo, isNewest = false }) {
               </div>
               <div>
                 <p className="text-lg font-black text-slate-900 truncate">{repo.name}</p>
-                <p className="text-xs font-semibold text-slate-600 mt-0.5">Open Source GitHub Repository</p>
+                <p className="text-xs font-semibold text-slate-600 mt-0.5">Click to preview inside popup</p>
               </div>
             </div>
           )}
-        </a>
+        </button>
 
-        {/* Metadata Pills */}
         <div className="flex flex-wrap items-center justify-between gap-2 mb-2.5">
           <div className="flex items-center gap-1.5 flex-wrap">
             {isNewest && (
@@ -60,7 +57,6 @@ export default function ProjectCard({ repo, isNewest = false }) {
           <span className="text-[11px] font-semibold text-slate-500">{repo.createdAt}</span>
         </div>
 
-        {/* Clean Repo Name Link (never prints raw URL) */}
         <h3 className="text-lg font-black text-slate-900 leading-snug">
           <a
             href={repo.url}
@@ -73,31 +69,38 @@ export default function ProjectCard({ repo, isNewest = false }) {
           </a>
         </h3>
 
-        {/* Short Crisp Summary */}
         <p className="text-sm text-slate-600 mt-2 leading-relaxed line-clamp-3">
           {repo.summary}
         </p>
       </div>
 
-      {/* Action Buttons: Repo Name Pill + Live App */}
       <div className="pt-2 flex flex-wrap items-center gap-2 border-t border-slate-200/60">
         <a
           href={repo.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="clay-btn-soft px-3.5 py-1.5 text-xs font-extrabold text-indigo-700 inline-flex items-center gap-1"
+          className="clay-btn-soft px-3 py-1.5 text-xs font-extrabold text-indigo-700 inline-flex items-center gap-1"
         >
           <span>{repo.name}</span>
           <span>↗</span>
         </a>
+        {onPreview && (
+          <button
+            type="button"
+            onClick={() => onPreview(repo)}
+            className="clay-btn-soft px-3 py-1.5 text-xs font-extrabold text-teal-700 cursor-pointer"
+          >
+            🔍 Preview
+          </button>
+        )}
         {repo.homepage && (
           <a
             href={repo.homepage}
             target="_blank"
             rel="noopener noreferrer"
-            className="clay-btn-primary px-3.5 py-1.5 text-xs font-extrabold inline-flex items-center gap-1"
+            className="clay-btn-primary px-3 py-1.5 text-xs font-extrabold inline-flex items-center gap-1"
           >
-            <span>Live Demo</span>
+            <span>Live</span>
             <span>↗</span>
           </a>
         )}

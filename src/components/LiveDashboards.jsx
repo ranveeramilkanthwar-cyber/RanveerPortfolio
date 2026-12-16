@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import BrickBreakerInline from "@/components/BrickBreakerInline";
 
 const SIGNAL_PHASES = [
   { label: "State: RED", red: true, yellow: false, green: false, sec: "3.0 s", note: "Full Stop" },
@@ -9,23 +10,19 @@ const SIGNAL_PHASES = [
   { label: "State: YELLOW", red: false, yellow: true, green: false, sec: "1.5 s", note: "Clear Intersection" },
 ];
 
-export default function LiveDashboards({ stats }) {
+export default function LiveDashboards({ stats, calendar }) {
   const [tab, setTab] = useState("brick");
   const [trafficView, setTrafficView] = useState("dashboard");
   const [phaseIdx, setPhaseIdx] = useState(0);
   const [blinkOn, setBlinkOn] = useState(true);
 
   useEffect(() => {
-    const id = setInterval(() => {
-      setPhaseIdx((p) => (p + 1) % SIGNAL_PHASES.length);
-    }, 2000);
+    const id = setInterval(() => setPhaseIdx((p) => (p + 1) % SIGNAL_PHASES.length), 2000);
     return () => clearInterval(id);
   }, []);
 
   useEffect(() => {
-    const id = setInterval(() => {
-      setBlinkOn((b) => !b);
-    }, 350);
+    const id = setInterval(() => setBlinkOn((b) => !b), 350);
     return () => clearInterval(id);
   }, []);
 
@@ -33,20 +30,20 @@ export default function LiveDashboards({ stats }) {
   const greenLit = phase.label === "State: GREEN BLINK" ? blinkOn : phase.green;
 
   return (
-    <section id="dashboards" className="mt-14 scroll-mt-24">
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+    <section id="dashboards" className="mt-12 scroll-mt-24">
+      <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5">
         <div>
-          <span className="clay-pill px-3.5 py-1 text-[11px] font-extrabold text-pink-600 inline-block mb-2">
-            LIVE DASHBOARDS &amp; HARDWARE REFERENCES
+          <span className="clay-pill px-3.5 py-1 text-[11px] font-extrabold text-teal-700 inline-block mb-2">
+            INLINE ARCADE &amp; HARDWARE REFERENCES
           </span>
           <h2 className="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
-            Interactive Builds &amp; Visual Previews
+            Playable Streak Game &amp; Live Dashboards
           </h2>
         </div>
 
         <div className="flex flex-wrap gap-2">
           {[
-            { id: "brick", label: "🧱 Brick Breaker Arcade" },
+            { id: "brick", label: "🧱 Creamy-Cyan Brick Breaker" },
             { id: "traffic", label: "🚦 Traffic Light Dashboard" },
             { id: "telemetry", label: "📊 GitHub Telemetry" },
           ].map((item) => (
@@ -64,81 +61,16 @@ export default function LiveDashboards({ stats }) {
         </div>
       </div>
 
-      {tab === "brick" && (
-        <div className="clay-card p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-          <div className="lg:col-span-7 space-y-4">
-            <a
-              href="https://ranveeramilkanthwar-cyber.github.io/ranveeramilkanthwar-cyber/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block rounded-2xl overflow-hidden border-2 border-white shadow-lg"
-            >
-              <img
-                src="/previews/brick-breaker-graph.png"
-                alt="GitHub Contribution Brick Breaker Graph"
-                className="w-full h-auto"
-              />
-            </a>
-            <div className="rounded-2xl overflow-hidden border-2 border-white shadow-md">
-              <img
-                src="/previews/brick-breaker-arcade.png"
-                alt="Interactive Brick Breaker Web Arcade Screenshot"
-                className="w-full h-auto"
-              />
-            </div>
-          </div>
-
-          <div className="lg:col-span-5 space-y-4">
-            <span className="clay-pill px-3 py-1 text-[11px] font-extrabold text-indigo-700 inline-block">
-              REAL GITHUB STREAK GAME
-            </span>
-            <h3 className="text-2xl font-black text-slate-900">
-              Contribution Brick Breaker
-            </h3>
-            <p className="text-sm text-slate-600 leading-relaxed">
-              Every active commit day on my GitHub streak graph becomes a glossy clay brick. Control the paddle slider with mouse, touch, or keyboard and smash all{" "}
-              <strong>{stats.activeDays}</strong> active coding days ({stats.totalContributions} contributions).
-            </p>
-            <div className="grid grid-cols-2 gap-3">
-              <div className="clay-card p-3.5 rounded-2xl">
-                <span className="text-[11px] font-bold text-slate-500 block">Contributions</span>
-                <strong className="text-xl font-black text-indigo-600">{stats.totalContributions}</strong>
-              </div>
-              <div className="clay-card p-3.5 rounded-2xl">
-                <span className="text-[11px] font-bold text-slate-500 block">Longest Streak</span>
-                <strong className="text-xl font-black text-pink-600">{stats.longestStreak} days</strong>
-              </div>
-            </div>
-            <div className="flex flex-wrap gap-3 pt-2">
-              <a
-                href="https://ranveeramilkanthwar-cyber.github.io/ranveeramilkanthwar-cyber/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="clay-btn-primary px-5 py-3 text-xs font-extrabold"
-              >
-                ▶ Play Brick Breaker Live ↗
-              </a>
-              <a
-                href="https://github.com/ranveeramilkanthwar-cyber/ranveeramilkanthwar-cyber"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="clay-btn-soft px-4 py-3 text-xs font-extrabold text-indigo-700"
-              >
-                ranveeramilkanthwar-cyber ↗
-              </a>
-            </div>
-          </div>
-        </div>
-      )}
+      {tab === "brick" && <BrickBreakerInline initialCalendar={calendar} />}
 
       {tab === "traffic" && (
         <div className="clay-card p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-7 space-y-3">
             <div className="flex flex-wrap gap-2">
               {[
-                { id: "dashboard", label: "Web Serial Dashboard", src: "/previews/traffic-light-dashboard.png" },
-                { id: "wiring", label: "Uno D8/D10/D12 Wiring", src: "/previews/traffic-light-wiring.png" },
-                { id: "timing", label: "11.5s Waveform", src: "/previews/traffic-light-timing.png" },
+                { id: "dashboard", label: "Web Serial Dashboard" },
+                { id: "wiring", label: "Uno D8/D10/D12 Wiring" },
+                { id: "timing", label: "11.5s Waveform" },
               ].map((v) => (
                 <button
                   key={v.id}
@@ -171,14 +103,10 @@ export default function LiveDashboards({ stats }) {
             <span className="clay-pill px-3 py-1 text-[11px] font-extrabold text-emerald-700 inline-block">
               HARDWARE + WEB SERIAL TELEMETRY
             </span>
-            <h3 className="text-2xl font-black text-slate-900">
-              Arduino Traffic Light Controller
-            </h3>
+            <h3 className="text-2xl font-black text-slate-900">Arduino Traffic Light Controller</h3>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Verified on ATmega328P (`COM5`) with zero dark-gap transitions, 220 Ω resistor safety, and real-time browser telemetry.
+              Verified on ATmega328P with zero dark-gap transitions, 220 Ω resistor safety, and real-time browser telemetry.
             </p>
-
-            {/* Live Interactive Signal Preview */}
             <div className="clay-card p-4 rounded-2xl flex items-center gap-4">
               <div className="bg-slate-900 rounded-2xl p-2.5 flex flex-col gap-2 border-2 border-white shadow-inner">
                 <span className={`w-6 h-6 rounded-full ${phase.red ? "bg-rose-500 shadow-[0_0_12px_#f43f5e]" : "bg-slate-700"}`} />
@@ -191,17 +119,14 @@ export default function LiveDashboards({ stats }) {
                 <span className="text-xs font-semibold text-slate-500">{phase.note} · {phase.sec}</span>
               </div>
             </div>
-
-            <div className="flex flex-wrap gap-3">
-              <a
-                href="https://github.com/ranveeramilkanthwar-cyber/arduino-traffic-light"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="clay-btn-primary px-5 py-3 text-xs font-extrabold"
-              >
-                arduino-traffic-light ↗
-              </a>
-            </div>
+            <a
+              href="https://github.com/ranveeramilkanthwar-cyber/arduino-traffic-light"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="clay-btn-primary px-5 py-3 text-xs font-extrabold inline-block"
+            >
+              arduino-traffic-light ↗
+            </a>
           </div>
         </div>
       )}
@@ -209,11 +134,7 @@ export default function LiveDashboards({ stats }) {
       {tab === "telemetry" && (
         <div className="clay-card p-6 sm:p-8 space-y-5">
           <div className="rounded-2xl overflow-hidden border-2 border-white shadow-md">
-            <img
-              src="/previews/github-telemetry.png"
-              alt="GitHub Telemetry and Language Summary"
-              className="w-full h-auto"
-            />
+            <img src="/previews/github-telemetry.png" alt="GitHub Telemetry Summary" className="w-full h-auto" />
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
             {stats.languages.slice(0, 4).map((l) => (
