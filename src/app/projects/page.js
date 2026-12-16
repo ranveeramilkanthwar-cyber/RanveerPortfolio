@@ -1,30 +1,74 @@
-import { Suspense } from "react";
-import Cursor from "../../components/Cursor";
-import Navbar from "../../components/Navbar";
-import ProjectsPage from "../../views/projects";
+"use client";
+import { useMemo, useState } from "react";
+import PortfolioShell from "@/components/PortfolioShell";
+import ProjectCard from "@/components/ProjectCard";
+import { useLivePortfolioData } from "@/lib/github";
 
-export const metadata = {
-  title:       "Projects — Case Studies & Client Work by Sarang",
-  description: "Explore detailed case studies of Sarang's freelance projects — website development, video editing, and design work with client testimonials and tech breakdowns.",
-  keywords:    ["portfolio projects", "case studies", "freelance work", "client projects"],
-  alternates:  { canonical: "https://sarang-space.site/projects" },
-  openGraph: {
-    title: "Projects — Sarang | Case Studies & Client Work",
-    description: "Detailed case studies of web development, video editing, and design projects by Sarang.",
-  },
-};
+const CATEGORIES = ["All", "Hardware & IoT", "AI & Vision", "3D & Games", "Web & Mobile"];
 
-export default function Page() {
+export default function ProjectsPage() {
+  const { data, liveSynced } = useLivePortfolioData();
+  const [category, setCategory] = useState("All");
+  const [query, setQuery] = useState("");
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return data.repos
+      .filter((r) => category === "All" || r.category === category)
+      .filter(
+        (r) =>
+          !q ||
+          r.name.toLowerCase().includes(q) ||
+          r.summary.toLowerCase().includes(q) ||
+          r.language.toLowerCase().includes(q)
+      );
+  }, [data.repos, category, query]);
+
   return (
-    <main>
-      <div className="grain-overlay" />
-      <Cursor />
-      <Navbar />
-      <div className="relative z-10">
-        <Suspense fallback={<div className="min-h-screen bg-[#060606]" />}>
-          <ProjectsPage />
-        </Suspense>
+    <PortfolioShell>
+      <section className="clay-card p-7 sm:p-10 mb-8">
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
+          <div>
+            <span className="clay-pill px-3.5 py-1 text-[11px] font-extrabold text-indigo-700 inline-block mb-2">
+              {liveSynced ? "LIVE GITHUB DIRECTORY" : "COMPLETE REPOSITORY ARCHIVE"}
+            </span>
+            <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight">
+              All Projects ({filtered.length})
+            </h1>
+            <p className="text-sm text-slate-600 mt-2">
+              Sorted newest first—click any repository name to open its source code or launch live demos.
+            </p>
+          </div>
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder="Filter by repo name, stack, or topic..."
+            className="clay-pill px-4 py-2.5 text-sm font-semibold text-slate-800 outline-none w-full lg:w-80"
+          />
+        </div>
+
+        <div className="flex flex-wrap gap-2 mt-6">
+          {CATEGORIES.map((cat) => (
+            <button
+              key={cat}
+              type="button"
+              onClick={() => setCategory(cat)}
+              className={`px-4 py-2 rounded-2xl text-xs font-extrabold cursor-pointer transition-all ${
+                category === cat ? "clay-btn-primary" : "clay-btn-soft text-slate-700"
+              }`}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {filtered.map((repo, idx) => (
+          <ProjectCard key={repo.name} repo={repo} isNewest={category === "All" && !query && idx === 0} />
+        ))}
       </div>
-    </main>
+    </PortfolioShell>
   );
 }

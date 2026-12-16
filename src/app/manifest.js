@@ -1,16 +1,13 @@
 export default function manifest() {
   return {
-    name:             "Sarang — Creative Developer",
-    short_name:       "Sarang",
-    description:      "Cinematic digital experiences at the intersection of design and code.",
-    start_url:        "/",
-    display:          "standalone",
-    background_color: "#080808",
-    theme_color:      "#ff6b1a",
-    lang:             "en",
-    icons: [
-      { src: "/photo/favicon.png", sizes: "192x192", type: "image/png" },
-      { src: "/photo/favicon.png", sizes: "512x512", type: "image/png" },
-    ],
+    name: "Ranveer Amilkanthwar — Developer Portfolio",
+    short_name: "Ranveer",
+    description: "Creative Developer & UI Engineer building AI tools, 3D games, and Arduino IoT hardware.",
+    start_url: "/",
+    display: "standalone",
+    background_color: "#eef4ff",
+    theme_color: "#6366f1",
+    lang: "en",
+    icons: [{ src: "/favicon.ico", sizes: "64x64", type: "image/x-icon" }],
   };
 }

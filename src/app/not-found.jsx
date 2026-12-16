@@ -1,48 +1,33 @@
 import Link from "next/link";
+import PortfolioShell from "@/components/PortfolioShell";
 
 export const metadata = {
-  title:       "404 — Page Not Found",
-  description: "The page you're looking for doesn't exist.",
-  robots:      { index: false, follow: false },
+  title: "404 — Page Not Found",
+  robots: { index: false, follow: false },
 };
 
 export default function NotFound() {
   return (
-    <main
-      className="min-h-screen flex flex-col justify-center items-center bg-[#080808] px-10"
-      aria-labelledby="not-found-heading"
-    >
-      <p className="text-[11px] text-[#ff6b1a] tracking-[0.45em] uppercase mb-6 font-medium">
-        404
-      </p>
-
-      <h1
-        id="not-found-heading"
-        className="font-black text-white tracking-tighter leading-[0.88] text-center mb-8"
-        style={{ fontSize: "clamp(4rem, 14vw, 10rem)" }}
-      >
-        Lost<br />
-        <span className="text-white/15">in space</span>
-      </h1>
-
-      <p className="text-white/40 text-sm mb-12 text-center max-w-xs leading-relaxed">
-        This page doesn't exist. Head back and keep exploring.
-      </p>
-
-      <Link
-        href="/"
-        className="flex items-center gap-3 px-8 py-3 border border-[#ff6b1a]/50 text-[#ff6b1a] text-[11px] uppercase tracking-[0.32em] rounded-full hover:bg-[#ff6b1a] hover:text-black transition-all duration-500 group"
-      >
-        <svg
-          width="14" height="14" viewBox="0 0 14 14" fill="none"
-          aria-hidden="true"
-          className="transition-transform duration-300 group-hover:-translate-x-1"
-        >
-          <path d="M9 11L4 7l5-4" stroke="currentColor" strokeWidth="1.5"
-            strokeLinecap="round" strokeLinejoin="round" />
-        </svg>
-        Back to home
-      </Link>
-    </main>
+    <PortfolioShell>
+      <section className="clay-card p-10 sm:p-16 text-center max-w-2xl mx-auto">
+        <span className="clay-pill px-4 py-1 text-xs font-extrabold text-pink-600 inline-block mb-4">
+          404 · PAGE NOT FOUND
+        </span>
+        <h1 className="text-5xl sm:text-7xl font-black text-slate-900 tracking-tight mb-4">
+          Lost in <span className="gradient-title">Space</span>
+        </h1>
+        <p className="text-slate-600 text-sm sm:text-base mb-8">
+          That page doesn&apos;t exist—head back home or explore all latest GitHub builds.
+        </p>
+        <div className="flex flex-wrap justify-center gap-3">
+          <Link href="/" className="clay-btn-primary px-6 py-3 text-xs font-extrabold">
+            Back to Home
+          </Link>
+          <Link href="/projects" className="clay-btn-soft px-6 py-3 text-xs font-extrabold text-indigo-700">
+            View All Projects
+          </Link>
+        </div>
+      </section>
+    </PortfolioShell>
   );
 }

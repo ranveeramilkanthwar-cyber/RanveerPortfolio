@@ -1,0 +1,39 @@
+name: Sync Portfolio From GitHub
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout RanveerPortfolio
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync GitHub repos, stats & previews
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_ACTOR: ${{ github.repository_owner }}
+        run: python scripts/sync_portfolio.py
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "Ranveer Amilkanthwar"
+          git config user.email "ranveeramilkanthwar@gmail.com"
+          git add src/data/portfolio-data.json public/previews/
+          if git diff --staged --quiet; then
+            echo "Portfolio already up to date."
+          else
+            git commit -m "chore(auto): sync latest GitHub repos & contribution telemetry"
+            git push
+          fi
