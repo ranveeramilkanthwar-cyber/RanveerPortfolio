@@ -1,29 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#ecfdf5"/>
-      <stop offset="100%" stop-color="#a7f3d0"/>
+      <stop offset="0%" stop-color="#0a1612"/>
+      <stop offset="100%" stop-color="#132e24"/>
     </linearGradient>
-    <filter id="clay" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#047857" flood-opacity="0.18"/>
-    </filter>
   </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="560" cy="64" r="76" fill="#ffffff" fill-opacity="0.45"/>
-  <circle cx="78" cy="306" r="88" fill="#ffffff" fill-opacity="0.38"/>
-  <g filter="url(#clay)">
-    <rect x="34" y="34" width="572" height="292" rx="24" fill="#ffffff" fill-opacity="0.82" stroke="#ffffff" stroke-width="2.5"/>
-  </g>
-  <rect x="62" y="64" width="248" height="30" rx="15" fill="#a7f3d0" fill-opacity="0.72" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="186" y="83" fill="#047857" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">6 Agents · Marathi/Hindi/EN</text>
-  <text x="62" y="154" fill="#0f172a" font-family="Segoe UI, system-ui, sans-serif" font-size="31" font-weight="900">🤖 NewNivaran AI Agents</text>
-  <text x="62" y="190" fill="#475569" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">Multilingual Civic Grievance AI</text>
-  <rect x="62" y="232" width="160" height="58" rx="16" fill="#ecfdf5" stroke="#ffffff" stroke-width="2"/>
-  <text x="80" y="255" fill="#047857" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="800">REPOSITORY</text>
-  <text x="80" y="275" fill="#0f172a" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">NewNivaran</text>
-  <rect x="238" y="232" width="160" height="58" rx="16" fill="#ecfdf5" stroke="#ffffff" stroke-width="2"/>
-  <text x="256" y="255" fill="#047857" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="800">STATUS</text>
-  <text x="256" y="275" fill="#0f172a" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">Live on GitHub</text>
-  <rect x="414" y="232" width="160" height="58" rx="16" fill="#047857" stroke="#ffffff" stroke-width="2"/>
-  <text x="494" y="266" fill="#ffffff" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">Inspect Build ↗</text>
+  <rect width="640" height="360" rx="20" fill="url(#bg)"/>
+  <rect x="28" y="28" width="584" height="304" rx="18" fill="#0d1117" fill-opacity="0.82" stroke="#10b981" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="52" y="54" width="240" height="28" rx="14" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="172" y="72" fill="#10b981" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">6 Agents · Marathi/Hindi/EN</text>
+  <text x="52" y="142" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="30" font-weight="800">NewNivaran AI Agents</text>
+  <text x="52" y="176" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="500">Multilingual Civic Grievance AI</text>
+  <rect x="52" y="228" width="168" height="54" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="68" y="250" fill="#10b981" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="700">REPOSITORY</text>
+  <text x="68" y="270" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">NewNivaran</text>
+  <rect x="236" y="228" width="168" height="54" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="252" y="250" fill="#10b981" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="700">ARCHITECTURE</text>
+  <text x="252" y="270" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">Open Source</text>
+  <rect x="420" y="228" width="168" height="54" rx="12" fill="#10b981"/>
+  <text x="504" y="260" fill="#080808" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle">Inspect Build</text>
 </svg>

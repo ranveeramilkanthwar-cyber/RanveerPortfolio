@@ -1,11 +1,19 @@
 "use client";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import Lenis from "lenis";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import Cursor from "./Cursor";
+
+const VideoScrub = dynamic(() => import("./VideoScrub"), { ssr: false });
+
+gsap.registerPlugin(ScrollTrigger);
 
 const NAV_LINKS = [
-  { label: "Home", href: "/" },
-  { label: "Dashboards", href: "/#dashboards" },
+  { label: "Overview", href: "/" },
   { label: "Projects", href: "/projects" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
@@ -15,68 +23,78 @@ export default function PortfolioShell({ children }) {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
 
-  return (
-    <div className="min-h-screen relative overflow-x-hidden">
-      {/* Pastel Ambient Floating Clay Blobs */}
-      <div className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-        <div className="absolute -top-24 -left-20 w-96 h-96 rounded-full bg-sky-200/45 blur-3xl" />
-        <div className="absolute top-1/3 -right-24 w-[28rem] h-[28rem] rounded-full bg-pink-200/40 blur-3xl" />
-        <div className="absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-emerald-200/40 blur-3xl" />
-      </div>
+  useEffect(() => {
+    setMenuOpen(false);
+  }, [pathname]);
 
-      {/* Glassmorphic Sticky Navbar */}
-      <header className="sticky top-4 z-50 px-4 sm:px-8">
-        <nav
-          aria-label="Main navigation"
-          className="glass-nav max-w-6xl mx-auto rounded-2xl px-5 py-3.5 flex items-center justify-between gap-4"
-        >
-          <Link href="/" className="flex items-center gap-2.5 group">
-            <span className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-pink-500 text-white font-black text-base flex items-center justify-center shadow-md shadow-indigo-500/20">
-              R
+  useEffect(() => {
+    const lenis = new Lenis({
+      lerp: 0.1,
+      smoothWheel: true,
+      wheelMultiplier: 1,
+    });
+    lenis.on("scroll", ScrollTrigger.update);
+    const tick = (time) => lenis.raf(time * 1000);
+    gsap.ticker.add(tick);
+    gsap.ticker.lagSmoothing(0);
+    return () => {
+      lenis.destroy();
+      gsap.ticker.remove(tick);
+    };
+  }, []);
+
+  return (
+    <div className="min-h-screen relative overflow-x-hidden bg-[#080808] text-white">
+      <Cursor />
+      <VideoScrub />
+
+      {/* Fixed Creative Developer Header */}
+      <header className="fixed top-0 left-0 right-0 z-[60] px-5 sm:px-10 md:px-16 py-5">
+        <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/30 to-transparent pointer-events-none" />
+        <nav aria-label="Main navigation" className="relative max-w-7xl mx-auto flex items-center justify-between gap-4">
+          <Link href="/" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
+            <img
+              src="/photo/logo navbar inverse.png"
+              alt="Ranveer Amilkanthwar"
+              className="h-8 sm:h-9 w-auto object-contain"
+            />
+            <span className="hidden sm:inline-block font-mono text-[10px] tracking-[0.26em] uppercase text-white/60 border-l border-white/15 pl-3">
+              DEV.STUDIO
             </span>
-            <div className="leading-tight">
-              <span className="block font-black text-slate-900 tracking-tight text-sm sm:text-base">
-                Ranveer Amilkanthwar
-              </span>
-              <span className="block text-[11px] font-semibold text-indigo-600">
-                AI · 3D Games · Web · IoT
-              </span>
-            </div>
           </Link>
 
-          <div className="hidden md:flex items-center gap-1.5">
+          <ul className="hidden lg:flex items-center gap-1.5 text-[11px] uppercase tracking-[0.24em] font-semibold">
             {NAV_LINKS.map((item) => {
               const active = pathname === item.href;
               return (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className={`px-3.5 py-2 rounded-xl text-xs font-bold transition-all ${
-                    active
-                      ? "bg-indigo-600 text-white shadow-sm"
-                      : "text-slate-600 hover:text-indigo-700 hover:bg-white/70"
-                  }`}
-                >
-                  {item.label}
-                </Link>
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
+                    className={`px-4 py-2 rounded-full transition-all duration-300 ${
+                      active
+                        ? "text-[#ff6b1a] bg-white/10 border border-[#ff6b1a]/30"
+                        : "text-white/65 hover:text-white hover:bg-white/5"
+                    }`}
+                  >
+                    {item.label}
+                  </Link>
+                </li>
               );
             })}
-          </div>
+          </ul>
 
-          <div className="hidden sm:flex items-center gap-2.5">
+          <div className="hidden lg:flex items-center gap-2.5">
             <a
-              href="https://ranveeramilkanthwar-cyber.github.io/ranveeramilkanthwar-cyber/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="clay-btn-soft px-3.5 py-2 text-xs font-extrabold text-pink-600"
+              href="/#bunny-ai"
+              className="dev-btn-ghost px-4 py-2 text-[11px] uppercase tracking-[0.16em]"
             >
-              🧱 Brick Breaker
+              Assistant
             </a>
             <a
               href="https://github.com/ranveeramilkanthwar-cyber"
               target="_blank"
               rel="noopener noreferrer"
-              className="clay-btn-primary px-4 py-2 text-xs font-extrabold"
+              className="dev-btn-primary px-4 py-2 text-[11px] uppercase tracking-[0.16em]"
             >
               GitHub ↗
             </a>
@@ -85,7 +103,7 @@ export default function PortfolioShell({ children }) {
           <button
             type="button"
             onClick={() => setMenuOpen((v) => !v)}
-            className="md:hidden clay-btn-soft px-3 py-2 text-xs font-bold"
+            className="lg:hidden dev-btn-ghost px-3.5 py-2 text-xs uppercase tracking-widest shrink-0"
             aria-label="Toggle Menu"
           >
             {menuOpen ? "Close" : "Menu"}
@@ -93,48 +111,54 @@ export default function PortfolioShell({ children }) {
         </nav>
 
         {menuOpen && (
-          <div className="md:hidden clay-card max-w-6xl mx-auto mt-2 p-4 flex flex-col gap-2">
+          <div className="lg:hidden relative dev-glass mt-3 p-4 flex flex-col gap-2">
             {NAV_LINKS.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={() => setMenuOpen(false)}
-                className="px-4 py-2.5 rounded-xl text-sm font-bold text-slate-800 hover:bg-white/80"
+                className="px-4 py-2.5 rounded-xl text-xs uppercase tracking-[0.2em] font-semibold text-white/80 hover:bg-white/10"
               >
                 {item.label}
               </Link>
             ))}
-            <a
-              href="https://ranveeramilkanthwar-cyber.github.io/ranveeramilkanthwar-cyber/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="px-4 py-2.5 rounded-xl text-sm font-extrabold text-pink-600 bg-pink-50/80"
-            >
-              🧱 Play Brick Breaker ↗
-            </a>
+            <div className="grid grid-cols-2 gap-2 pt-2 border-t border-white/10">
+              <a
+                href="/#bunny-ai"
+                onClick={() => setMenuOpen(false)}
+                className="dev-btn-ghost py-2.5 text-center text-xs"
+              >
+                Assistant
+              </a>
+              <a
+                href="https://github.com/ranveeramilkanthwar-cyber"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="dev-btn-primary py-2.5 text-center text-xs"
+              >
+                GitHub ↗
+              </a>
+            </div>
           </div>
         )}
       </header>
 
-      <main className="max-w-6xl mx-auto px-4 sm:px-8 pt-10 pb-20">{children}</main>
+      <main className="relative z-10">{children}</main>
 
-      <footer className="max-w-6xl mx-auto px-4 sm:px-8 pb-10">
-        <div className="clay-card p-7 sm:p-9 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div>
-            <span className="clay-pill px-3 py-1 text-[11px] font-extrabold text-indigo-700 inline-block mb-2">
-              AUTO-SYNCED WITH GITHUB
-            </span>
-            <h2 className="text-2xl font-black text-slate-900">Ranveer Amilkanthwar</h2>
-            <p className="text-sm text-slate-600 mt-1">
-              Creative Developer building AI tools, WebGL 3D games, and Arduino IoT hardware in India.
-            </p>
-          </div>
-          <div className="flex flex-wrap gap-3 text-xs font-extrabold">
+      <footer className="relative z-10 border-t border-white/10 mt-20 bg-black/50 backdrop-blur-md">
+        <div className="max-w-7xl mx-auto px-5 sm:px-10 md:px-16 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/50">
+          <p className="font-mono tracking-wider uppercase text-[11px]">
+            Ranveer Amilkanthwar · AI, 3D WebGL &amp; Embedded Systems
+          </p>
+          <div className="flex flex-wrap items-center gap-5">
+            <Link href="/projects" className="hover:text-[#ff6b1a] transition-colors">
+              Projects
+            </Link>
             <a
               href="https://github.com/ranveeramilkanthwar-cyber"
               target="_blank"
               rel="noopener noreferrer"
-              className="clay-btn-soft px-4 py-2.5"
+              className="hover:text-[#ff6b1a] transition-colors"
             >
               GitHub ↗
             </a>
@@ -142,31 +166,12 @@ export default function PortfolioShell({ children }) {
               href="https://ranveeramilkanthwar-cyber.github.io/ranveeramilkanthwar-cyber/"
               target="_blank"
               rel="noopener noreferrer"
-              className="clay-btn-soft px-4 py-2.5 text-pink-600"
+              className="hover:text-cyan-400 transition-colors"
             >
-              Brick Breaker ↗
+              GitHub Profile Hub ↗
             </a>
-            <a
-              href="https://ranveeramilkanthwar-cyber.github.io/sheetflow-pro/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="clay-btn-soft px-4 py-2.5 text-sky-700"
-            >
-              SheetFlow Pro ↗
-            </a>
-            <a
-              href="https://3d-battel.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="clay-btn-soft px-4 py-2.5 text-emerald-700"
-            >
-              3D Battel ↗
-            </a>
-            <a
-              href="mailto:ranveeramilkanthwar@gmail.com"
-              className="clay-btn-primary px-4 py-2.5"
-            >
-              Email Me
+            <a href="mailto:ranveeramilkanthwar@gmail.com" className="hover:text-[#ff6b1a] transition-colors">
+              Email
             </a>
           </div>
         </div>

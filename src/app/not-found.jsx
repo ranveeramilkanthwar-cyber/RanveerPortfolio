@@ -9,25 +9,27 @@ export const metadata = {
 export default function NotFound() {
   return (
     <PortfolioShell>
-      <section className="clay-card p-10 sm:p-16 text-center max-w-2xl mx-auto">
-        <span className="clay-pill px-4 py-1 text-xs font-extrabold text-pink-600 inline-block mb-4">
-          404 · PAGE NOT FOUND
-        </span>
-        <h1 className="text-5xl sm:text-7xl font-black text-slate-900 tracking-tight mb-4">
-          Lost in <span className="gradient-title">Space</span>
-        </h1>
-        <p className="text-slate-600 text-sm sm:text-base mb-8">
-          That page doesn&apos;t exist—head back home or explore all latest GitHub builds.
-        </p>
-        <div className="flex flex-wrap justify-center gap-3">
-          <Link href="/" className="clay-btn-primary px-6 py-3 text-xs font-extrabold">
-            Back to Home
-          </Link>
-          <Link href="/projects" className="clay-btn-soft px-6 py-3 text-xs font-extrabold text-indigo-700">
-            View All Projects
-          </Link>
-        </div>
-      </section>
+      <div className="max-w-2xl mx-auto px-5 pt-32 pb-20">
+        <section className="dev-glass p-10 sm:p-14 text-center">
+          <span className="dev-pill px-4 py-1 text-[10px] font-mono uppercase tracking-widest text-[#ff6b1a] inline-block mb-4">
+            404 · ROUTE NOT FOUND
+          </span>
+          <h1 className="text-5xl sm:text-7xl font-black text-white tracking-tight mb-4">
+            Lost in <span className="ghost-orange">Orbit</span>
+          </h1>
+          <p className="text-white/60 text-sm sm:text-base mb-8">
+            That route does not exist—return to the developer showcase or browse all repositories.
+          </p>
+          <div className="flex flex-wrap justify-center gap-3">
+            <Link href="/" className="dev-btn-primary px-6 py-3 text-xs uppercase tracking-wider">
+              Back to Overview
+            </Link>
+            <Link href="/projects" className="dev-btn-ghost px-6 py-3 text-xs uppercase tracking-wider">
+              View All Projects
+            </Link>
+          </div>
+        </section>
+      </div>
     </PortfolioShell>
   );
 }

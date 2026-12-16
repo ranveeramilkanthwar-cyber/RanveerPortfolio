@@ -9,6 +9,7 @@ USERNAME = os.environ.get("GITHUB_ACTOR", "ranveeramilkanthwar-cyber")
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "src" / "data" / "portfolio-data.json"
 PREVIEWS = ROOT / "public" / "previews"
+DASHBOARDS = ROOT / "public" / "dashboards"
 DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
 PREVIEWS.mkdir(parents=True, exist_ok=True)
 
@@ -27,56 +28,52 @@ SHORT_DESCRIPTIONS = {
     "travel-suggest": "AI travel itinerary planner with multi-supplier route and fare optimization.",
     "sheetflow-pro": "Offline-first personal finance web & mobile app with live spreadsheet sync and analytics.",
     "CyberRun-Game": "Fall Guys-style 3D physics obstacle course browser game built with Three.js and Cannon-es.",
-    "3d-battel-game": "Real-time 3D browser battle arena deployed live with Three.js WebGL action.",
+    "3d-battel-game": "Gargoyle's Keep: Soulwarden — 3D gothic tower defense & battle arena deployed live with Three.js.",
     "Foody-5": "Indian food label analyzer AI checking nutrition facts and FSSAI compliance.",
 }
 
-CUSTOM_SVG_CARDS = [
-    ("installow-bunny-guard", "🐰 Installow Bunny Guard", "Chrome · Windows · Android", "Daily Instagram Limit & Break Buddy", "#fdf2f8", "#fbcfe8", "#db2777"),
-    ("invisible-meeting-cam", "🪄 Invisible Meeting Cam", "DirectML GPU · Virtual Cam", "Pinch-to-Vanish AI Camera Filter", "#eef2ff", "#c7d2fe", "#4f46e5"),
-    ("air-mouse", "🖐️ Camera Air Mouse", "OpenVINO GPU · 120 Hz", "Two-Hand Whole-Palm Air Control", "#ecfeff", "#a5f3fc", "#0891b2"),
-    ("kinetic-drop-camera-game", "🕹️ Kinetic Drop Arcade", "MediaPipe · HandLandmarker", "Webcam Pinch-Line Physics Game", "#fefce8", "#fde68a", "#d97706"),
-    ("smart-night-light-iiot", "🌙 Smart Night Light IIoT", "Arduino Uno · PIR + LDR", "Auto Motion & Ambient Light Node", "#f0fdf4", "#bbf7d0", "#059669"),
-    ("passkeys", "🔐 USB Hardware Passkeys", "Offline AI · Vault App", "Fast 4-Digit Hardware Key Auth", "#f5f3ff", "#ddd6fe", "#7c3aed"),
-    ("cyber-hub-iot-person-tracker", "📡 Cyber-Hub IoT Tracker", "Offline AI · Pan Servo", "Person Tracking & Telemetry HUD", "#eff6ff", "#bfdbfe", "#2563eb"),
-    ("india-km-guess-game", "🗺️ India KM Guess Game", "TypeScript · Cartography", "Interactive Distance Atlas Quiz", "#fff1f2", "#fecdd3", "#e11d48"),
-    ("NewNivaran", "🤖 NewNivaran AI Agents", "6 Agents · Marathi/Hindi/EN", "Multilingual Civic Grievance AI", "#ecfdf5", "#a7f3d0", "#047857"),
-    ("sheetflow-pro", "📊 SheetFlow Pro", "PWA · Offline-First", "Personal Finance & Sheet Sync", "#f0f9ff", "#bae6fd", "#0284c7"),
-    ("CyberRun-Game", "🏃 CyberRun 3D", "Three.js · Cannon Physics", "3D Obstacle Course Browser Game", "#fdf4ff", "#f5d0fe", "#a21caf"),
-    ("3d-battel-game", "⚔️ 3D Battel Arena", "Three.js · Live WebGL", "Real-Time 3D Browser Combat", "#fff7ed", "#fed7aa", "#ea580c"),
+BUNDLED_DASHBOARDS = {
+    "arduino-traffic-light": "/dashboards/arduino-traffic-light/index.html",
+    "installow-bunny-guard": "/dashboards/installow-bunny-guard/index.html",
+    "invisible-meeting-cam": "/dashboards/invisible-meeting-cam/index.html",
+    "passkeys": "/dashboards/passkeys/index.html",
+}
+
+KNOWN_404_PAGES = {"sheetflow-pro", "ai-portfolio-hub", "CyberRun-Game", "Word-image"}
+
+FALLBACK_SVG_CARDS = [
+    ("air-mouse", "Camera Air Mouse", "OpenVINO GPU · 120 Hz", "Two-Hand Whole-Palm Air Control", "#08141c", "#0f2738", "#38bdf8"),
+    ("smart-night-light-iiot", "Smart Night Light IIoT", "Arduino Uno · PIR + LDR", "Auto Motion & Ambient Light Node", "#081a14", "#0f2e22", "#34d399"),
+    ("cyber-hub-iot-person-tracker", "Cyber-Hub IoT Tracker", "Offline AI · Pan Servo", "Person Tracking & Telemetry HUD", "#0b1120", "#172554", "#60a5fa"),
+    ("NewNivaran", "NewNivaran AI Agents", "6 Agents · Marathi/Hindi/EN", "Multilingual Civic Grievance AI", "#0a1612", "#132e24", "#10b981"),
 ]
 
 
-def write_preview_svgs() -> None:
-    for slug, title, pill, subtitle, bg1, bg2, accent in CUSTOM_SVG_CARDS:
+def write_fallback_svgs() -> None:
+    for slug, title, pill, subtitle, bg1, bg2, accent in FALLBACK_SVG_CARDS:
+        if (PREVIEWS / f"{slug}.png").exists():
+            continue
         svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="{bg1}"/>
       <stop offset="100%" stop-color="{bg2}"/>
     </linearGradient>
-    <filter id="clay" x="-10%" y="-10%" width="120%" height="130%">
-      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="{accent}" flood-opacity="0.18"/>
-    </filter>
   </defs>
-  <rect width="640" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="560" cy="64" r="76" fill="#ffffff" fill-opacity="0.45"/>
-  <circle cx="78" cy="306" r="88" fill="#ffffff" fill-opacity="0.38"/>
-  <g filter="url(#clay)">
-    <rect x="34" y="34" width="572" height="292" rx="24" fill="#ffffff" fill-opacity="0.82" stroke="#ffffff" stroke-width="2.5"/>
-  </g>
-  <rect x="62" y="64" width="248" height="30" rx="15" fill="{bg2}" fill-opacity="0.72" stroke="#ffffff" stroke-width="1.5"/>
-  <text x="186" y="83" fill="{accent}" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="800" text-anchor="middle">{html.escape(pill)}</text>
-  <text x="62" y="154" fill="#0f172a" font-family="Segoe UI, system-ui, sans-serif" font-size="31" font-weight="900">{html.escape(title)}</text>
-  <text x="62" y="190" fill="#475569" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="600">{html.escape(subtitle)}</text>
-  <rect x="62" y="232" width="160" height="58" rx="16" fill="{bg1}" stroke="#ffffff" stroke-width="2"/>
-  <text x="80" y="255" fill="{accent}" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="800">REPOSITORY</text>
-  <text x="80" y="275" fill="#0f172a" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">{html.escape(slug[:18])}</text>
-  <rect x="238" y="232" width="160" height="58" rx="16" fill="{bg1}" stroke="#ffffff" stroke-width="2"/>
-  <text x="256" y="255" fill="{accent}" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="800">STATUS</text>
-  <text x="256" y="275" fill="#0f172a" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">Live on GitHub</text>
-  <rect x="414" y="232" width="160" height="58" rx="16" fill="{accent}" stroke="#ffffff" stroke-width="2"/>
-  <text x="494" y="266" fill="#ffffff" font-family="Segoe UI, system-ui, sans-serif" font-size="13.5" font-weight="800" text-anchor="middle">Inspect Build ↗</text>
+  <rect width="640" height="360" rx="20" fill="url(#bg)"/>
+  <rect x="28" y="28" width="584" height="304" rx="18" fill="#0d1117" fill-opacity="0.82" stroke="{accent}" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="52" y="54" width="240" height="28" rx="14" fill="{accent}" fill-opacity="0.14" stroke="{accent}" stroke-opacity="0.4"/>
+  <text x="172" y="72" fill="{accent}" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle">{html.escape(pill)}</text>
+  <text x="52" y="142" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="30" font-weight="800">{html.escape(title)}</text>
+  <text x="52" y="176" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="15" font-weight="500">{html.escape(subtitle)}</text>
+  <rect x="52" y="228" width="168" height="54" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="68" y="250" fill="{accent}" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="700">REPOSITORY</text>
+  <text x="68" y="270" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">{html.escape(slug[:20])}</text>
+  <rect x="236" y="228" width="168" height="54" rx="12" fill="#161b22" stroke="#30363d"/>
+  <text x="252" y="250" fill="{accent}" font-family="Segoe UI, system-ui, sans-serif" font-size="10.5" font-weight="700">ARCHITECTURE</text>
+  <text x="252" y="270" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="12.5" font-weight="600">Open Source</text>
+  <rect x="420" y="228" width="168" height="54" rx="12" fill="{accent}"/>
+  <text x="504" y="260" fill="#080808" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="800" text-anchor="middle">Inspect Build</text>
 </svg>
 """
         (PREVIEWS / f"{slug}.svg").write_text(svg, encoding="utf-8")
@@ -88,7 +85,7 @@ def categorize(name: str, lang: str, desc: str) -> str:
         return "Hardware & IoT"
     if any(k in text for k in ("3d", "game", "battel", "cyberrun", "kinetic", "three", "puzzle", "guess", "atlas")):
         return "3D & Games"
-    if any(k in text for k in ("ai", "cam", "mouse", "nivaran", "foody", "assistant", "vision", "python")):
+    if any(k in text for k in ("ai", "cam", "mouse", "nivaran", "foody", "assistant", "vision", "python", "pharma", "sarva")):
         return "AI & Vision"
     return "Web & Mobile"
 
@@ -115,8 +112,31 @@ def github_graphql(query: str, variables: dict) -> dict:
     return json.loads(out)
 
 
+def fetch_pages_enabled() -> set[str]:
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    try:
+        if token:
+            req = urllib.request.Request(
+                f"https://api.github.com/users/{USERNAME}/repos?per_page=100&type=owner",
+                headers={
+                    "Authorization": f"Bearer {token}",
+                    "Accept": "application/vnd.github+json",
+                    "User-Agent": "portfolio-sync",
+                },
+            )
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                rows = json.loads(resp.read().decode("utf-8"))
+        else:
+            raw = subprocess.check_output(["gh", "api", f"users/{USERNAME}/repos?per_page=100&type=owner"], text=True, encoding="utf-8")
+            rows = json.loads(raw)
+        return {r["name"] for r in rows if r.get("has_pages") and r["name"] not in KNOWN_404_PAGES}
+    except Exception:
+        return set()
+
+
 def main() -> None:
-    write_preview_svgs()
+    write_fallback_svgs()
+    pages_enabled = fetch_pages_enabled()
     query = """
     query($login: String!) {
       user(login: $login) {
@@ -170,13 +190,6 @@ def main() -> None:
         else:
             break
 
-    preview_map = {
-        "arduino-traffic-light": "/previews/traffic-light-dashboard.png",
-        "ranveeramilkanthwar-cyber": "/previews/brick-breaker-arcade.png",
-    }
-    for slug, *_ in CUSTOM_SVG_CARDS:
-        preview_map[slug] = f"/previews/{slug}.svg"
-
     lang_counts: dict[str, int] = {}
     repos_out = []
     for r in user["repositories"]["nodes"]:
@@ -190,23 +203,43 @@ def main() -> None:
         short_desc = SHORT_DESCRIPTIONS.get(name) or raw_desc or f"{name} — built with {lang} and hosted openly on GitHub."
         if len(short_desc) > 130:
             short_desc = short_desc[:127].rstrip() + "..."
+
+        hp = (r.get("homepageUrl") or "").strip()
+        if hp and any(bad in hp for bad in KNOWN_404_PAGES):
+            hp = ""
+        if not hp and name in pages_enabled:
+            hp = f"https://{USERNAME}.github.io/{name}/"
+        if name == USERNAME:
+            hp = f"https://{USERNAME}.github.io/{USERNAME}/"
+
+        dash_url = BUNDLED_DASHBOARDS.get(name, "")
+        if not dash_url and (DASHBOARDS / name / "index.html").exists():
+            dash_url = f"/dashboards/{name}/index.html"
+
+        preview_path = ""
+        if (PREVIEWS / f"{name}.png").exists():
+            preview_path = f"/previews/{name}.png"
+        elif (PREVIEWS / f"{name}.svg").exists():
+            preview_path = f"/previews/{name}.svg"
+
         repos_out.append({
             "name": name,
             "url": r["url"],
-            "homepage": r.get("homepageUrl") or ("https://ranveeramilkanthwar-cyber.github.io/ranveeramilkanthwar-cyber/" if name == USERNAME else ""),
+            "homepage": hp,
+            "dashboardUrl": dash_url,
             "language": lang,
             "category": categorize(name, lang, short_desc),
             "summary": short_desc,
             "createdAt": r["createdAt"][:10],
             "pushedAt": r["pushedAt"][:10],
             "stars": r.get("stargazerCount", 0),
-            "preview": preview_map.get(name, ""),
+            "preview": preview_path,
         })
 
     payload = {
         "username": USERNAME,
         "stats": {
-            "totalRepos": user["repositories"]["totalCount"],
+            "totalRepos": len(repos_out),
             "totalContributions": cal["totalContributions"],
             "activeDays": sum(1 for d in days if d["contributionCount"] > 0),
             "currentStreak": curr_streak,

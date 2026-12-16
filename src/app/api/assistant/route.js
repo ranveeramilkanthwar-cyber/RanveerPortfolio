@@ -7,10 +7,26 @@ async function translateText(text, target, source = "auto") {
     const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${encodeURIComponent(
       source
     )}&tl=${encodeURIComponent(target)}&dt=t&q=${encodeURIComponent(text)}`;
-    const res = await fetch(url, { cache: "no-store" });
-    const data = await res.json();
-    if (Array.isArray(data?.[0])) {
-      return data[0].map((p) => p[0]).join("");
+    const res = await fetch(url, {
+      cache: "no-store",
+      headers: { "User-Agent": "Mozilla/5.0" },
+    });
+    if (res.ok) {
+      const data = await res.json();
+      if (Array.isArray(data?.[0])) {
+        const joined = data[0].map((p) => p[0]).join("");
+        if (joined) return joined;
+      }
+    }
+  } catch {}
+  try {
+    const srcPair = source === "auto" ? "autodetect" : source;
+    const mmUrl = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=${encodeURIComponent(srcPair)}|${encodeURIComponent(target)}`;
+    const mmRes = await fetch(mmUrl, { cache: "no-store" });
+    if (mmRes.ok) {
+      const mmData = await mmRes.json();
+      const translated = mmData?.responseData?.translatedText;
+      if (translated) return translated;
     }
   } catch {}
   return text;
@@ -37,8 +53,8 @@ function matchQuery(qEn, reposList) {
     return {
       type: "answer",
       mood: "happy",
-      label: "😊 Feeling Great!",
-      text: `I'm hopping with energy! Ask me anything about ${o.name}, his ${repos.length} GitHub projects, or his ${st.totalContributions} contributions!`,
+      label: "😊 Doing Lovely!",
+      text: `I'm doing great! Ready to give specific answers about ${o.name} and his ${repos.length} GitHub repositories.`,
     };
   }
   if (/(thank|thanks|thx|shukriya|dhanyavad|arigato|gracias)/.test(q)) {
@@ -46,7 +62,7 @@ function matchQuery(qEn, reposList) {
       type: "answer",
       mood: "happy",
       label: "💖 You're Welcome!",
-      text: "You're super welcome! Feel free to ask about any of Ranveer's AI apps, 3D games, or Arduino builds.",
+      text: "You're welcome! Happy to help with anything about Ranveer or his projects.",
     };
   }
   if (/(bye|goodbye|see ya|cya)/.test(q)) {
@@ -54,7 +70,7 @@ function matchQuery(qEn, reposList) {
       type: "answer",
       mood: "wave",
       label: "👋 Bye Bye!",
-      text: "Bye for now! Have fun breaking bricks on Ranveer's streak graph!",
+      text: "Goodbye! Have a lovely day.",
     };
   }
 
@@ -112,7 +128,7 @@ function matchQuery(qEn, reposList) {
       type: "answer",
       mood: "happy",
       label: "🕹️ 3D & Arcade Games",
-      text: `Ranveer builds 3D and arcade games like ${gm.slice(0, 4).map((r) => r.name).join(", ")}, plus the Contribution Brick Breaker right on this page!`,
+      text: `Ranveer builds 3D and arcade games like ${gm.slice(0, 4).map((r) => r.name).join(", ")}.`,
     };
   }
   if (/(ai|ml|vision|opencv|openvino|directml|camera|agent)/.test(q)) {
@@ -124,7 +140,7 @@ function matchQuery(qEn, reposList) {
       text: `Ranveer's AI & computer-vision projects include ${ai.slice(0, 4).map((r) => r.name).join(", ")}.`,
     };
   }
-  if (/(ranveer|who is|about you|who are you|skills|tech|stack|contact|email|portfolio|india|streak|contribution|repo|project|work)/.test(q)) {
+  if (/(ranv[ei]+r|रणवीर|रणबीर|रनवीर|प्रोजेक्ट|प्रकल्प|कौशल्य|who is|about you|who are you|skills|tech|stack|contact|email|portfolio|india|streak|contribution|repo|project|work)/.test(q)) {
     if (/(contact|email|hire|reach)/.test(q)) {
       return {
         type: "answer",

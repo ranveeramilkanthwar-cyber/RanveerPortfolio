@@ -28,53 +28,55 @@ export default function ProjectsPage() {
 
   return (
     <PortfolioShell>
-      <section className="clay-card p-7 sm:p-10 mb-8">
-        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
-          <div>
-            <span className="clay-pill px-3.5 py-1 text-[11px] font-extrabold text-indigo-700 inline-block mb-2">
-              {liveSynced ? "LIVE GITHUB DIRECTORY" : "COMPLETE REPOSITORY ARCHIVE"}
-            </span>
-            <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight">
-              All Projects ({filtered.length})
-            </h1>
-            <p className="text-sm text-slate-600 mt-2">
-              Sorted newest first—click any repository name for GitHub or 🔍 Preview to inspect inside a small popup.
-            </p>
+      <div className="max-w-7xl mx-auto px-5 sm:px-10 md:px-16 pt-28 pb-16">
+        <section className="dev-glass p-6 sm:p-10 mb-8">
+          <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
+            <div>
+              <span className="dev-pill px-3.5 py-1 text-[10px] font-mono uppercase tracking-widest text-[#ff6b1a] inline-block mb-2">
+                {liveSynced ? "LIVE GITHUB DIRECTORY" : "REPOSITORY ARCHIVE"}
+              </span>
+              <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
+                All Projects <span className="ghost">({filtered.length})</span>
+              </h1>
+              <p className="text-xs sm:text-sm text-white/60 mt-2">
+                Newest builds first—click any repo name for GitHub or open the interactive popup preview directly in place.
+              </p>
+            </div>
+            <input
+              type="search"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="Filter by repo name, stack, or topic..."
+              className="dev-pill px-4 py-2.5 text-xs sm:text-sm text-white placeholder:text-white/40 bg-white/5 outline-none focus:border-[#ff6b1a] w-full lg:w-80"
+            />
           </div>
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Filter by repo name, stack, or topic..."
-            className="clay-pill px-4 py-2.5 text-sm font-semibold text-slate-800 outline-none w-full lg:w-80"
-          />
-        </div>
 
-        <div className="flex flex-wrap gap-2 mt-6">
-          {CATEGORIES.map((cat) => (
-            <button
-              key={cat}
-              type="button"
-              onClick={() => setCategory(cat)}
-              className={`px-4 py-2 rounded-2xl text-xs font-extrabold cursor-pointer transition-all ${
-                category === cat ? "clay-btn-primary" : "clay-btn-soft text-slate-700"
-              }`}
-            >
-              {cat}
-            </button>
+          <div className="flex flex-wrap gap-2 mt-6">
+            {CATEGORIES.map((cat) => (
+              <button
+                key={cat}
+                type="button"
+                onClick={() => setCategory(cat)}
+                className={`px-4 py-2 rounded-full text-xs font-bold transition-all ${
+                  category === cat ? "dev-btn-primary" : "dev-btn-ghost text-white/75"
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
+        </section>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {filtered.map((repo, idx) => (
+            <ProjectCard
+              key={repo.name}
+              repo={repo}
+              isNewest={category === "All" && !query && idx === 0}
+              onPreview={setPreviewRepo}
+            />
           ))}
         </div>
-      </section>
-
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {filtered.map((repo, idx) => (
-          <ProjectCard
-            key={repo.name}
-            repo={repo}
-            isNewest={category === "All" && !query && idx === 0}
-            onPreview={setPreviewRepo}
-          />
-        ))}
       </div>
 
       <ProjectPreviewModal repo={previewRepo} onClose={() => setPreviewRepo(null)} />

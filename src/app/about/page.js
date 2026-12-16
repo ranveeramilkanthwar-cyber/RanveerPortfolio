@@ -8,52 +8,55 @@ export default function AboutPage() {
 
   return (
     <PortfolioShell>
-      <section className="clay-card p-8 sm:p-12 space-y-6">
-        <span className="clay-pill px-3.5 py-1 text-[11px] font-extrabold text-indigo-700 inline-block">
-          ABOUT RANVEER AMILKANTHWAR
-        </span>
-        <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight">
-          Building joyful tech across <span className="gradient-title">AI, 3D &amp; Hardware</span>.
-        </h1>
-        <p className="text-base text-slate-600 leading-relaxed max-w-3xl">
-          I&apos;m a developer and builder based in India who loves shipping complete, playful products—from{" "}
-          <strong>DirectML/OpenVINO computer-vision tools</strong> and <strong>Three.js 3D browser games</strong>{" "}
-          to <strong>Arduino microcontroller projects</strong> with live Web Serial dashboards.
-        </p>
+      <div id="about-section" className="max-w-6xl mx-auto px-5 sm:px-10 md:px-16 pt-28 pb-16">
+        <section className="dev-glass p-7 sm:p-12 space-y-6">
+          <span className="dev-pill px-3.5 py-1 text-[10px] font-mono uppercase tracking-widest text-[#ff6b1a] inline-block">
+            ABOUT RANVEER AMILKANTHWAR
+          </span>
+          <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
+            Engineering Creative Tech Across <span className="ghost-orange">AI, 3D &amp; Hardware</span>.
+          </h1>
+          <p className="text-sm sm:text-base text-white/70 leading-relaxed max-w-3xl">
+            Based in India, I design and ship full-stack software, real-time{" "}
+            <strong className="text-white">DirectML &amp; OpenVINO computer-vision systems</strong>,{" "}
+            <strong className="text-white">Three.js WebGL interactive games</strong>, and{" "}
+            <strong className="text-white">ATmega328P Arduino hardware</strong> paired with Web Serial telemetry consoles.
+          </p>
 
-        <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
-          <div className="clay-card p-5 text-center">
-            <strong className="text-3xl font-black text-indigo-600 block">{data.stats.totalRepos}</strong>
-            <span className="text-xs font-bold text-slate-600">Public Repos</span>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
+            <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 text-center">
+              <strong className="text-3xl font-black text-white block">{data.stats.totalRepos}</strong>
+              <span className="text-[11px] font-mono uppercase text-white/50">Public Repos</span>
+            </div>
+            <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 text-center">
+              <strong className="text-3xl font-black text-[#ff6b1a] block">{data.stats.totalContributions}</strong>
+              <span className="text-[11px] font-mono uppercase text-white/50">Contributions</span>
+            </div>
+            <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 text-center">
+              <strong className="text-3xl font-black text-cyan-300 block">{data.stats.longestStreak}d</strong>
+              <span className="text-[11px] font-mono uppercase text-white/50">Longest Streak</span>
+            </div>
+            <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 text-center">
+              <strong className="text-3xl font-black text-emerald-400 block">{data.stats.activeDays}</strong>
+              <span className="text-[11px] font-mono uppercase text-white/50">Active Days</span>
+            </div>
           </div>
-          <div className="clay-card p-5 text-center">
-            <strong className="text-3xl font-black text-pink-600 block">{data.stats.totalContributions}</strong>
-            <span className="text-xs font-bold text-slate-600">Contributions</span>
-          </div>
-          <div className="clay-card p-5 text-center">
-            <strong className="text-3xl font-black text-emerald-600 block">{data.stats.longestStreak}d</strong>
-            <span className="text-xs font-bold text-slate-600">Longest Streak</span>
-          </div>
-          <div className="clay-card p-5 text-center">
-            <strong className="text-3xl font-black text-sky-600 block">{data.stats.activeDays}</strong>
-            <span className="text-xs font-bold text-slate-600">Active Coding Days</span>
-          </div>
-        </div>
 
-        <div className="flex flex-wrap gap-3 pt-4">
-          <Link href="/projects" className="clay-btn-primary px-6 py-3 text-xs font-extrabold">
-            Browse All Projects →
-          </Link>
-          <a
-            href="https://github.com/ranveeramilkanthwar-cyber"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="clay-btn-soft px-6 py-3 text-xs font-extrabold text-indigo-700"
-          >
-            GitHub Profile ↗
-          </a>
-        </div>
-      </section>
+          <div className="flex flex-wrap gap-3 pt-4">
+            <Link href="/projects" className="dev-btn-primary px-6 py-3 text-xs uppercase tracking-wider">
+              Browse All Projects →
+            </Link>
+            <a
+              href="https://github.com/ranveeramilkanthwar-cyber"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="dev-btn-ghost px-6 py-3 text-xs uppercase tracking-wider"
+            >
+              GitHub Profile ↗
+            </a>
+          </div>
+        </section>
+      </div>
     </PortfolioShell>
   );
 }

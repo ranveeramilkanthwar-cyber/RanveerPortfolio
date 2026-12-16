@@ -12,7 +12,7 @@ const playfair = Playfair_Display({
 const BASE = "https://ranveer-portfolio-mocha.vercel.app";
 
 export const viewport = {
-  themeColor: "#eef4ff",
+  themeColor: "#080808",
   width: "device-width",
   initialScale: 1,
 };
@@ -20,23 +20,23 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL(BASE),
   title: {
-    default: "Ranveer Amilkanthwar — Creative Developer, AI & 3D Game Engineer",
+    default: "Ranveer Amilkanthwar — Creative Developer, AI & 3D Engineer",
     template: "%s — Ranveer Amilkanthwar",
   },
   description:
-    "Developer portfolio of Ranveer Amilkanthwar — building lovable AI tools, WebGL 3D games, React/Next.js apps, and Arduino IIoT hardware with live dashboards.",
+    "Creative developer portfolio of Ranveer Amilkanthwar — engineering AI vision systems, Three.js 3D experiences, full-stack web applications, and Arduino IIoT dashboards.",
   openGraph: {
     type: "website",
     locale: "en_US",
     url: BASE,
-    siteName: "Ranveer Amilkanthwar Portfolio",
-    title: "Ranveer Amilkanthwar — Creative Developer, AI & 3D Game Engineer",
+    siteName: "Ranveer Amilkanthwar",
+    title: "Ranveer Amilkanthwar — Creative Developer, AI & 3D Engineer",
     description:
-      "Explore Ranveer's newest GitHub builds, interactive dashboards, 3D browser games, AI computer vision apps, and Arduino IoT projects.",
-    images: [{ url: "/previews/brick-breaker-arcade.png", width: 1200, height: 760, alt: "Ranveer Portfolio Preview" }],
+      "Explore interactive web apps, Three.js 3D experiences, computer vision pipelines, and hardware telemetry dashboards built by Ranveer.",
+    images: [{ url: "/photo/hero.webp", width: 1200, height: 675, alt: "Ranveer Portfolio" }],
   },
   icons: {
-    icon: [{ url: "/favicon.ico" }],
+    icon: [{ url: "/photo/favicon.png" }],
   },
   alternates: { canonical: BASE },
 };
@@ -44,7 +44,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable} ${playfair.variable}`}>
-      <body className="antialiased selection:bg-indigo-200 selection:text-indigo-950">
+      <body className="antialiased bg-[#080808] text-white">
+        <div className="grain-overlay" aria-hidden="true" />
+        <div className="bottom-blur" aria-hidden="true" />
         {children}
       </body>
     </html>
