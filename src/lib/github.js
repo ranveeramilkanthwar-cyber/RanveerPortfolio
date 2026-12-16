@@ -52,9 +52,9 @@ export function useLivePortfolioData() {
                 name: r.name,
                 url: r.html_url,
                 homepage:
-                  (r.homepage && !/sheetflow-pro|ai-portfolio-hub|CyberRun-Game/i.test(r.homepage) ? r.homepage : "") ||
+                  r.homepage ||
                   prev?.homepage ||
-                  (r.has_pages && !/sheetflow-pro|ai-portfolio-hub|CyberRun-Game|Word-image/i.test(r.name)
+                  (r.has_pages
                     ? `https://${USERNAME}.github.io/${r.name}/`
                     : "") ||
                   (r.name === USERNAME ? `https://${USERNAME}.github.io/${USERNAME}/` : ""),

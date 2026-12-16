@@ -33,11 +33,13 @@ export default function PortfolioShell({ children }) {
       smoothWheel: true,
       wheelMultiplier: 1,
     });
+    window.__portfolioLenis = lenis;
     lenis.on("scroll", ScrollTrigger.update);
     const tick = (time) => lenis.raf(time * 1000);
     gsap.ticker.add(tick);
     gsap.ticker.lagSmoothing(0);
     return () => {
+      if (window.__portfolioLenis === lenis) delete window.__portfolioLenis;
       lenis.destroy();
       gsap.ticker.remove(tick);
     };

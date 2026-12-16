@@ -2,8 +2,13 @@ import html
 import json
 import os
 import subprocess
+import sys
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from automate_github_pages import verify_live_page
 
 USERNAME = os.environ.get("GITHUB_ACTOR", "ranveeramilkanthwar-cyber")
 ROOT = Path(__file__).resolve().parent.parent
@@ -24,6 +29,7 @@ SHORT_DESCRIPTIONS = {
     "cyber-hub-iot-person-tracker": "100% offline AI person tracker with autonomous pan servo control and real-time IoT room telemetry HUD.",
     "india-km-guess-game": "Minimalist cartographic distance estimation & KM guessing game across Indian cities.",
     "india-atlas-quiz": "Interactive India Atlas geography quiz with Leaflet maps and smooth physics animations.",
+    "ppl-tracker-iot": "Cyber-Hub Offline AI People Tracker, YOLOv11n + MediaPipe gesture & Arduino Uno COM4 IoT automation.",
     "NewNivaran": "Multilingual AI grievance officer (Marathi, Hindi, English) with 6-agent policy enforcement & delay prediction.",
     "travel-suggest": "AI travel itinerary planner with multi-supplier route and fare optimization.",
     "sheetflow-pro": "Offline-first personal finance web & mobile app with live spreadsheet sync and analytics.",
@@ -39,7 +45,8 @@ BUNDLED_DASHBOARDS = {
     "passkeys": "/dashboards/passkeys/index.html",
 }
 
-KNOWN_404_PAGES = {"sheetflow-pro", "ai-portfolio-hub", "CyberRun-Game", "Word-image"}
+# Verified dynamically during sync_portfolio.py instead of static exclusion
+STATIC_SKIP_404 = set()
 
 FALLBACK_SVG_CARDS = [
     ("air-mouse", "Camera Air Mouse", "OpenVINO GPU · 120 Hz", "Two-Hand Whole-Palm Air Control", "#08141c", "#0f2738", "#38bdf8"),
@@ -112,6 +119,14 @@ def github_graphql(query: str, variables: dict) -> dict:
     return json.loads(out)
 
 
+def verify_url_ok(url: str) -> bool:
+    """Confirms a GitHub Pages URL responds HTTP 200 and serves a built bundle (not raw /src/main.)."""
+    if not url:
+        return False
+    ok, _ = verify_live_page(url)
+    return ok
+
+
 def fetch_pages_enabled() -> set[str]:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     try:
@@ -129,7 +144,19 @@ def fetch_pages_enabled() -> set[str]:
         else:
             raw = subprocess.check_output(["gh", "api", f"users/{USERNAME}/repos?per_page=100&type=owner"], text=True, encoding="utf-8")
             rows = json.loads(raw)
-        return {r["name"] for r in rows if r.get("has_pages") and r["name"] not in KNOWN_404_PAGES}
+
+        candidates = [
+            r["name"] for r in rows
+            if r.get("has_pages") and r["name"] not in STATIC_SKIP_404
+        ]
+
+        def _check(repo_name: str) -> str | None:
+            if repo_name == USERNAME:
+                return repo_name
+            return repo_name if verify_url_ok(f"https://{USERNAME}.github.io/{repo_name}/") else None
+
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            return {name for name in ex.map(_check, candidates) if name}
     except Exception:
         return set()
 
@@ -205,10 +232,10 @@ def main() -> None:
             short_desc = short_desc[:127].rstrip() + "..."
 
         hp = (r.get("homepageUrl") or "").strip()
-        if hp and any(bad in hp for bad in KNOWN_404_PAGES):
-            hp = ""
         if not hp and name in pages_enabled:
             hp = f"https://{USERNAME}.github.io/{name}/"
+        if hp and "github.io" in hp and name != USERNAME and name not in pages_enabled:
+            hp = ""
         if name == USERNAME:
             hp = f"https://{USERNAME}.github.io/{USERNAME}/"
 
