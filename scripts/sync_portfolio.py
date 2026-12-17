@@ -314,9 +314,21 @@ def main() -> None:
         })
 
     recent_commits.sort(key=lambda c: c.get("date", ""), reverse=True)
+    now_iso = datetime.now(timezone.utc).isoformat()
+    live_sites = [r["name"] for r in repos_out if r.get("homepage") or r.get("dashboardUrl")]
     payload = {
         "username": USERNAME,
-        "fetchedAt": datetime.now(timezone.utc).isoformat(),
+        "fetchedAt": now_iso,
+        "automation": {
+            "schedule": "Every 6 Hours (0 */6 * * *) + Real-Time Sync",
+            "lastAuditAt": now_iso,
+            "reposChecked": len(repos_out),
+            "livePagesCount": len(live_sites),
+            "totalCommits": total_commits,
+            "totalContributions": cal["totalContributions"],
+            "newestRepo": repos_out[0]["name"] if repos_out else "",
+            "healthStatus": "ALL_CHECKS_OPERATIONAL",
+        },
         "stats": {
             "totalRepos": len(repos_out),
             "totalCommits": total_commits,

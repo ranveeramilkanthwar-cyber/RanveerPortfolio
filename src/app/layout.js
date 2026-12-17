@@ -20,11 +20,11 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL(BASE),
   title: {
-    default: "Ranveer Amilkanthwar — Creative Developer, AI & 3D Engineer",
+    default: "Ranveer Amilkanthwar — IT Student, Creative Developer, AI & 3D Engineer",
     template: "%s — Ranveer Amilkanthwar",
   },
   description:
-    "Creative developer portfolio of Ranveer Amilkanthwar — engineering AI vision systems, Three.js 3D experiences, full-stack web applications, and Arduino IIoT dashboards.",
+    "Portfolio & IT Student Resume of Ranveer Amilkanthwar — engineering AI vision systems, Three.js 3D experiences, full-stack web applications, and Arduino IIoT dashboards.",
   openGraph: {
     type: "website",
     locale: "en_US",

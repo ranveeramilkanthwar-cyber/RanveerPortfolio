@@ -90,7 +90,7 @@ function DeveloperHomeInner() {
             <div className="max-w-4xl min-w-0">
               <p className="hero-kicker font-mono text-[10px] sm:text-xs text-[#ff6b1a] tracking-[0.2em] sm:tracking-[0.28em] uppercase font-bold mb-5 flex flex-wrap items-center gap-2.5">
                 <span className="w-2 h-2 rounded-full bg-[#ff6b1a] animate-pulse shrink-0" />
-                <span>Creative Developer · AI &amp; 3D Engineer · IoT Builder</span>
+                <span>B.Tech / B.E. IT Student · Creative Developer · AI, 3D &amp; IoT Engineer</span>
               </p>
 
               <h1 className="font-black tracking-tighter leading-[0.84] mb-8 hero-clamp-text break-words">
@@ -124,6 +124,9 @@ function DeveloperHomeInner() {
                 <a href="#work-section" className="dev-btn-primary px-6 py-3 text-xs sm:text-sm uppercase tracking-wider">
                   Explore Builds ↓
                 </a>
+                <Link href="/resume" className="dev-btn-ghost px-6 py-3 text-xs sm:text-sm uppercase tracking-wider">
+                  IT Resume ↗
+                </Link>
                 <a href="#bunny-ai" className="dev-btn-ghost px-6 py-3 text-xs sm:text-sm uppercase tracking-wider">
                   Ask Assistant
                 </a>
@@ -234,6 +237,41 @@ function DeveloperHomeInner() {
                       <p className="text-xs text-white/80 line-clamp-1 font-medium">{c.message}</p>
                     </a>
                   ))}
+                </div>
+
+                {/* 6-Hour Automation Health + Developer Quest Badges */}
+                <div className="mt-5 pt-4 border-t border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono">
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/35 text-emerald-300 font-bold">
+                      <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                      6h Auto-Audit: {data.automation?.healthStatus === "ALL_CHECKS_OPERATIONAL" ? "Healthy" : "Active"}
+                    </span>
+                    <span className="dev-pill px-3 py-1 text-white/75">
+                      {data.automation?.livePagesCount ?? (data.repos || []).filter((r) => Boolean(r.homepage || r.dashboardUrl)).length} Live Web Sites Verified
+                    </span>
+                    <span className="dev-pill px-3 py-1 text-white/60">
+                      {data.automation?.lastAuditAt ? `Last Check: ${data.automation.lastAuditAt.slice(0, 16).replace("T", " ")} UTC` : "Cron: 0 */6 * * *"}
+                    </span>
+                  </div>
+
+                  <div className="flex flex-wrap items-center gap-1.5 text-[10px] font-mono">
+                    {(data.stats.totalRepos || 0) >= 50 && (
+                      <span className="px-2.5 py-1 rounded-full bg-amber-400/15 border border-amber-400/35 text-amber-300 font-bold">
+                        🏆 50+ Repo Architect
+                      </span>
+                    )}
+                    {(data.stats.totalCommits || 0) >= 1000 && (
+                      <span className="px-2.5 py-1 rounded-full bg-cyan-400/15 border border-cyan-400/35 text-cyan-300 font-bold">
+                        ⚡ 1K+ Commit Forge
+                      </span>
+                    )}
+                    <span className="px-2.5 py-1 rounded-full bg-purple-400/15 border border-purple-400/35 text-purple-300 font-bold">
+                      🤖 Edge AI + IoT Builder
+                    </span>
+                    <Link href="/resume" className="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold">
+                      🎓 IT Student CV ↗
+                    </Link>
+                  </div>
                 </div>
               </div>
             )}

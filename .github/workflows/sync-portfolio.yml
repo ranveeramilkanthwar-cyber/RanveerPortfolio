@@ -7,7 +7,7 @@ on:
       - "src/data/portfolio-data.json"
       - "src/data/knowledge_model.json"
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "0 */6 * * *"
   repository_dispatch:
     types: [repo-updated, portfolio-sync]
   workflow_dispatch:
@@ -27,14 +27,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Sync GitHub AI model, repos, stats & previews
+      - name: Run full parallel 6h check (GitHub Pages audit, AI model, & live repo/commit sync)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_ACTOR: ${{ github.repository_owner }}
         run: |
           python scripts/build_ai_model.py & p1=$!
           python scripts/sync_portfolio.py & p2=$!
-          wait $p1 && wait $p2
+          python scripts/automate_github_pages.py & p3=$!
+          wait $p1 && wait $p2 && wait $p3
+
+      - name: Trigger GitHub Profile 6h sync (optional GH_PAT cross-repo dispatch)
+        if: ${{ secrets.GH_PAT != '' }}
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          gh workflow run update-profile.yml --repo "${{ github.repository_owner }}/${{ github.repository_owner }}" || true
 
       - name: Commit and push updated data
         run: |

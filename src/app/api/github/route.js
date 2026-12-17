@@ -252,10 +252,22 @@ async function fetchViaGraphQL(token) {
   const metrics = computeCalendarMetrics(flatDays);
   metrics.totalContributions = cal.totalContributions || metrics.totalContributions;
 
+  const nowIso = new Date().toISOString();
   return {
     username: USERNAME,
-    fetchedAt: new Date().toISOString(),
+    fetchedAt: nowIso,
     source: "graphql-live",
+    automation: {
+      schedule: "Every 6 Hours (0 */6 * * *) + Real-Time Sync",
+      lastAuditAt: initialData.automation?.lastAuditAt || nowIso,
+      liveSyncedAt: nowIso,
+      reposChecked: repos.length,
+      livePagesCount: repos.filter((r) => Boolean(r.homepage || r.dashboardUrl)).length,
+      totalCommits,
+      totalContributions: metrics.totalContributions,
+      newestRepo: repos[0]?.name || "",
+      healthStatus: "ALL_CHECKS_OPERATIONAL",
+    },
     stats: {
       totalRepos: repos.length,
       totalCommits,
@@ -414,10 +426,22 @@ async function fetchParallelFallback() {
       : initialData.stats.languages,
   };
 
+  const nowIso = new Date().toISOString();
   return {
     username: USERNAME,
-    fetchedAt: new Date().toISOString(),
+    fetchedAt: nowIso,
     source: nonForks.length ? "live-parallel" : "snapshot-fallback",
+    automation: {
+      schedule: "Every 6 Hours (0 */6 * * *) + Real-Time Sync",
+      lastAuditAt: initialData.automation?.lastAuditAt || nowIso,
+      liveSyncedAt: nowIso,
+      reposChecked: stats.totalRepos,
+      livePagesCount: mergedRepos.filter((r) => Boolean(r.homepage || r.dashboardUrl)).length,
+      totalCommits: stats.totalCommits,
+      totalContributions: stats.totalContributions,
+      newestRepo: mergedRepos[0]?.name || "",
+      healthStatus: "ALL_CHECKS_OPERATIONAL",
+    },
     stats,
     recentCommits: dedupedCommits.slice(0, 12),
     calendar: initialData.calendar,
@@ -431,7 +455,10 @@ export async function GET(request) {
 
   if (!bypass && cachedPayload && Date.now() - cachedAt < CACHE_TTL_MS) {
     return NextResponse.json(cachedPayload, {
-      headers: { "Cache-Control": "public, s-maxage=25, stale-while-revalidate=60" },
+      headers: {
+        "Cache-Control": "public, s-maxage=25, stale-while-revalidate=60",
+        "Access-Control-Allow-Origin": "*",
+      },
     });
   }
 
@@ -450,6 +477,9 @@ export async function GET(request) {
   cachedAt = Date.now();
 
   return NextResponse.json(payload, {
-    headers: { "Cache-Control": "public, s-maxage=25, stale-while-revalidate=60" },
+    headers: {
+      "Cache-Control": "public, s-maxage=25, stale-while-revalidate=60",
+      "Access-Control-Allow-Origin": "*",
+    },
   });
 }

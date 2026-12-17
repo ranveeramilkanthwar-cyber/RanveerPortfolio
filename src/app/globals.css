@@ -7,9 +7,44 @@
 
 :root {
   --orange: #ff6b1a;
+  --accent: #ff6b1a;
+  --accent-2: #fb923c;
+  --accent-rgb: 255, 107, 26;
   --cyan: #22d3ee;
   --surface: rgba(14, 14, 18, 0.72);
   --border: rgba(255, 255, 255, 0.12);
+}
+
+html[data-accent="cyan"] {
+  --orange: #22d3ee;
+  --accent: #22d3ee;
+  --accent-2: #38bdf8;
+  --accent-rgb: 34, 211, 238;
+}
+
+html[data-accent="purple"] {
+  --orange: #a855f7;
+  --accent: #a855f7;
+  --accent-2: #ec4899;
+  --accent-rgb: 168, 85, 247;
+}
+
+html[data-accent="emerald"] {
+  --orange: #10b981;
+  --accent: #10b981;
+  --accent-2: #34d399;
+  --accent-rgb: 16, 185, 129;
+}
+
+@media print {
+  header, footer, .grain-overlay, .bottom-blur, video, [data-no-print="true"] {
+    display: none !important;
+  }
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    cursor: auto !important;
+  }
 }
 
 *, *::before, *::after {
@@ -63,7 +98,7 @@ html, body {
   font-style: italic;
   font-weight: 400;
   color: transparent;
-  -webkit-text-stroke: 1.2px #ff6b1a;
+  -webkit-text-stroke: 1.2px var(--accent);
   letter-spacing: -0.01em;
 }
 
@@ -113,8 +148,8 @@ html, body {
 
 .dev-card-hover:hover {
   transform: translateY(-5px);
-  border-color: rgba(255, 107, 26, 0.48);
-  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.7), 0 0 36px rgba(255, 107, 26, 0.12);
+  border-color: rgba(var(--accent-rgb), 0.52);
+  box-shadow: 0 28px 65px rgba(0, 0, 0, 0.7), 0 0 36px rgba(var(--accent-rgb), 0.14);
 }
 
 .dev-pill {
@@ -124,7 +159,7 @@ html, body {
 }
 
 .dev-btn-primary {
-  background: linear-gradient(135deg, #ff6b1a 0%, #fb923c 100%);
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
   color: #080808;
   border-radius: 9999px;
   font-weight: 800;
@@ -133,7 +168,7 @@ html, body {
 .dev-btn-primary:hover {
   transform: translateY(-1px);
   filter: brightness(1.08);
-  box-shadow: 0 12px 30px rgba(255, 107, 26, 0.32);
+  box-shadow: 0 12px 30px rgba(var(--accent-rgb), 0.34);
 }
 
 .dev-btn-ghost {
@@ -145,8 +180,8 @@ html, body {
   transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease;
 }
 .dev-btn-ghost:hover {
-  border-color: rgba(255, 107, 26, 0.55);
-  background: rgba(255, 107, 26, 0.12);
+  border-color: rgba(var(--accent-rgb), 0.58);
+  background: rgba(var(--accent-rgb), 0.14);
   color: #ffffff;
 }
 

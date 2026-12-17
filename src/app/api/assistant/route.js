@@ -140,6 +140,14 @@ function matchQuery(qEn, reposList, liveStats = null) {
       text: `Ranveer's AI & computer-vision projects include ${ai.slice(0, 4).map((r) => r.name).join(", ")}.`,
     };
   }
+  if (/(resume|cv|education|student|college|degree|study|btech|b\.tech|internship|hire)/.test(q)) {
+    return {
+      type: "answer",
+      mood: "happy",
+      label: "🎓 IT Student Resume",
+      text: `${o.name} is an Information Technology (B.Tech / B.E. IT) student from India with ${st.totalRepos || repos.length} public repositories and ${st.totalCommits || st.totalContributions} commits across AI vision, Three.js 3D games, Next.js/React, and Arduino IoT. View or print his live resume at /resume.`,
+    };
+  }
   if (/(ranv[ei]+r|रणवीर|रणबीर|रनवीर|प्रोजेक्ट|प्रकल्प|कौशल्य|who is|about you|who are you|skills|tech|stack|contact|email|portfolio|india|streak|contribution|repo|project|work)/.test(q)) {
     if (/(contact|email|hire|reach)/.test(q)) {
       return {
