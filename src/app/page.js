@@ -125,7 +125,7 @@ function DeveloperHomeInner() {
                   Explore Builds ↓
                 </a>
                 <Link href="/resume" className="dev-btn-ghost px-6 py-3 text-xs sm:text-sm uppercase tracking-wider">
-                  IT Resume ↗
+                  ATS Resume
                 </Link>
                 <a href="#bunny-ai" className="dev-btn-ghost px-6 py-3 text-xs sm:text-sm uppercase tracking-wider">
                   Ask Assistant
@@ -269,7 +269,7 @@ function DeveloperHomeInner() {
                       🤖 Edge AI + IoT Builder
                     </span>
                     <Link href="/resume" className="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold">
-                      🎓 IT Student CV ↗
+                      ATS Resume
                     </Link>
                   </div>
                 </div>

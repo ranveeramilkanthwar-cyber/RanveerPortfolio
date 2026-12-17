@@ -4,9 +4,31 @@ import initialData from "@/data/portfolio-data.json";
 
 const USERNAME = "ranveeramilkanthwar-cyber";
 
+const CURATED_IMPORTANT_REPOS = new Set([
+  "brinkpad-windows-touchpad",
+  "photo-to-word-full-stencil-image",
+  "arduino-street-automatic-light",
+  "ppl-tracker-iot",
+  "arduino-traffic-light",
+  "invisible-meeting-cam",
+  "kinetic-drop-camera-game",
+  "3d-battel-game",
+  "CyberRun-Game",
+  "sheetflow-pro",
+  "Foody-5",
+  "india-km-guess-game",
+  "Trio-ai",
+  "wealthosco",
+  "travel-suggest",
+  "air-write",
+  "air-mouse",
+  "installow-bunny-guard",
+  "smart-night-light-iiot",
+]);
+
 function categorizeRepo(name, lang, desc) {
   const text = `${name} ${lang || ""} ${desc || ""}`.toLowerCase();
-  if (/arduino|iot|iiot|traffic|night-light|passkey|tracker|c\+\+/.test(text)) return "Hardware & IoT";
+  if (/brinkpad|touchpad|arduino|iot|iiot|traffic|night-light|passkey|tracker|c\+\+|c#/.test(text)) return "Hardware & IoT";
   if (/3d|game|battel|cyberrun|kinetic|three|puzzle|guess|atlas/.test(text)) return "3D & Games";
   if (/ai|cam|mouse|nivaran|foody|assistant|vision|python|pharma|sarva/.test(text)) return "AI & Vision";
   return "Web & Mobile";
@@ -75,7 +97,7 @@ export function useLivePortfolioData() {
         const staticByName = new Map(initialData.repos.map((r) => [r.name, r]));
         const langCounts = {};
         const merged = rawRepos
-          .filter((r) => !r.fork)
+          .filter((r) => !r.fork && CURATED_IMPORTANT_REPOS.has(r.name))
           .sort((a, b) => new Date(b.created_at) - new Date(a.created_at))
           .map((r) => {
             const prev = staticByName.get(r.name);

@@ -1,81 +1,122 @@
 "use client";
-import { useMemo, useState } from "react";
-import Link from "next/link";
+import { useState } from "react";
 import PortfolioShell from "@/components/PortfolioShell";
-import { useLivePortfolioData } from "@/lib/github";
 
-const FLAGSHIP_SLUGS = [
-  "ppl-tracker-iot",
-  "kinetic-drop-camera-game",
-  "3d-battel-game",
-  "photo-to-word-full-stencil-image",
-  "invisible-meeting-cam",
-  "arduino-traffic-light",
-  "arduino-street-automatic-light",
-  "Trio-ai",
+const PLAIN_ATS_RESUME = `RANVEER AMILKANTHWAR
+Software Engineer | Full-Stack Web, Applied AI/Vision & Systems Developer
+India | ranveeramilkanthwar@gmail.com | https://ranveer-portfolio-mocha.vercel.app | https://github.com/ranveeramilkanthwar-cyber
+
+PROFESSIONAL SUMMARY
+Information Technology undergraduate experienced in designing and shipping full-stack web applications (Next.js, React, TypeScript), Windows native desktop and HID system utilities (C#/.NET, Win32, DirectML), real-time computer vision pipelines (Python, OpenVINO, YOLOv11, MediaPipe), and microcontroller hardware telemetry interfaces (C++/Arduino, Web Serial API).
+
+TECHNICAL SKILLS
+Languages: JavaScript (ES6+), TypeScript, Python, C#, C / C++, Kotlin, HTML5, CSS3
+Web & Frontend: Next.js, React, Three.js, Tailwind CSS, Vite, Web Serial API, REST APIs
+Systems, AI & Vision: .NET Framework / WPF, Win32 Raw Input / HID, WASAPI, DirectML, OpenVINO, YOLOv11, MediaPipe, OpenCV
+Hardware & DevOps: Arduino Uno (ATmega328P), Git, GitHub Actions CI/CD, Vercel, GitHub Pages
+
+ENGINEERING PROJECTS
+
+BrinkPad — Windows Precision Touchpad Hardware Controller | C#, WPF, Win32 HID, WASAPI, AES-256
+- Built a portable Windows 10/11 system tray controller ingesting low-level Precision Touchpad HID reports (0x0D/0x05) to map outer trackpad edges and corners to system hardware actions without interrupting normal cursor motion.
+- Implemented active Core Audio WASAPI endpoint tracking, WMI + external monitor DDC/CI brightness control, Windows SMTC 10-second timeline seeking, AES-256-CBC + HMAC-SHA256 encrypted configuration backups, and automated CI unit tests.
+
+Invisible Meeting Cam — DirectML Real-Time Virtual Camera | JavaScript, Python, DirectML, Web Dashboard
+- Engineered a real-time pinch-to-vanish virtual camera application using DirectML GPU/NPU acceleration compatible with Zoom, Google Meet, Microsoft Teams, and Windows Camera.
+- Published an interactive browser companion dashboard on GitHub Pages to inspect vision pipeline states and hardware controls.
+
+Cyber-Hub Offline AI People Tracker & IoT Automation | Python, YOLOv11, MediaPipe, Arduino Uno
+- Developed an offline computer-vision people tracking and gesture automation system combining YOLOv11 person detection with MediaPipe hand landmarks and serial control over Arduino Uno hardware.
+- Deployed a live telemetry dashboard to monitor detection counts, gesture triggers, and dual-LED hardware outputs.
+
+Arduino Smart Traffic & Automatic Street Light Systems | C++ (Arduino Uno), Web Serial API, HTML/CSS/JS
+- Programmed deterministic 5-phase traffic signal timing and resistorless LDR/PWM street-light firmware on Arduino Uno (ATmega328P).
+- Built browser-based Web Serial telemetry dashboards with real-time state visualization and wiring documentation.
+
+LetterStencil Studio & Interactive Web Applications | TypeScript, React, Three.js, Vite
+- Shipped live browser utilities and 3D WebGL experiences including a photo-to-color-matched vector SVG/PNG stencil converter, an offline-first personal finance tracker (SheetFlow Pro), and a Three.js 3D arena (3D Battel).
+
+EDUCATION
+Bachelor of Technology / Engineering (B.Tech / B.E.) in Information Technology — India (Pursuing)
+Relevant Coursework: Data Structures and Algorithms, Object-Oriented Programming, Operating Systems, Database Management Systems, Computer Networks, Software Engineering, Computer Vision, Embedded Systems.`;
+
+const SKILLS = [
+  {
+    category: "Languages",
+    values: "JavaScript (ES6+), TypeScript, Python, C#, C / C++, Kotlin, HTML5, CSS3",
+  },
+  {
+    category: "Web & Frontend",
+    values: "Next.js, React, Three.js, Tailwind CSS, Vite, Web Serial API, REST APIs",
+  },
+  {
+    category: "Systems, AI & Vision",
+    values: ".NET Framework / WPF, Win32 Raw Input / HID, WASAPI, DirectML, OpenVINO, YOLOv11, MediaPipe, OpenCV",
+  },
+  {
+    category: "Hardware & DevOps",
+    values: "Arduino Uno (ATmega328P), Git, GitHub Actions CI/CD, Vercel, GitHub Pages",
+  },
 ];
 
-const SKILL_GROUPS = [
+const PROJECTS = [
   {
-    label: "Languages",
-    items: ["JavaScript (ES2024+)", "TypeScript", "Python", "C / C++ (Arduino)", "Kotlin", "HTML5", "CSS3"],
+    title: "BrinkPad — Windows Precision Touchpad Hardware Controller",
+    stack: "C#, WPF, Win32 HID, WASAPI, DDC/CI, AES-256",
+    linkLabel: "Source",
+    linkHref: "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad",
+    bullets: [
+      "Built a portable Windows 10/11 system tray controller reading low-level Precision Touchpad HID reports (0x0D/0x05) to map outer trackpad edges and corners to system controls without interrupting cursor motion.",
+      "Implemented active WASAPI Core Audio endpoint tracking, WMI + external monitor DDC/CI brightness control, Windows SMTC 10-second timeline seeking, AES-256-CBC + HMAC-SHA256 encrypted backups, and 18 automated unit tests.",
+    ],
   },
   {
-    label: "Web & 3D",
-    items: ["Next.js 15", "React 19", "Three.js", "Cannon-es", "Tailwind CSS v4", "GSAP", "Lenis", "Vite", "Flask"],
+    title: "Invisible Meeting Cam — DirectML Real-Time Virtual Camera",
+    stack: "JavaScript, Python, DirectML GPU/NPU, Web Dashboard",
+    linkLabel: "Live App",
+    linkHref: "https://ranveeramilkanthwar-cyber.github.io/invisible-meeting-cam/",
+    bullets: [
+      "Engineered a real-time pinch-to-vanish virtual camera pipeline accelerated with DirectML GPU/NPU execution for Zoom, Google Meet, Microsoft Teams, and Windows Camera.",
+      "Published an interactive browser companion dashboard on GitHub Pages for live pipeline control and hardware state verification.",
+    ],
   },
   {
-    label: "AI & Vision",
-    items: ["YOLOv11n", "MediaPipe Hand/Pose", "OpenCV DNN", "OpenVINO", "DirectML GPU/NPU"],
+    title: "Cyber-Hub Offline AI People Tracker & IoT Automation",
+    stack: "Python, YOLOv11, MediaPipe, Arduino Uno",
+    linkLabel: "Live App",
+    linkHref: "https://ranveeramilkanthwar-cyber.github.io/ppl-tracker-iot/",
+    bullets: [
+      "Developed an offline computer-vision tracking and gesture automation system combining YOLOv11 person detection with MediaPipe hand landmarks and serial actuation over Arduino Uno.",
+      "Deployed a live web telemetry interface to visualize detection metrics, gesture triggers, and dual-LED hardware outputs.",
+    ],
   },
   {
-    label: "Hardware & DevOps",
-    items: ["Arduino Uno (ATmega328P)", "Web Serial API", "Git", "GitHub Actions CI/CD", "GitHub Pages", "Vercel"],
+    title: "Arduino Smart Traffic & Automatic Street Light Systems",
+    stack: "C++ (Arduino Uno), Web Serial API, HTML, CSS, JavaScript",
+    linkLabel: "Live App",
+    linkHref: "https://ranveeramilkanthwar-cyber.github.io/arduino-traffic-light/",
+    bullets: [
+      "Programmed deterministic 5-phase traffic signal state timing and resistorless LDR/PWM street-light firmware on Arduino Uno (ATmega328P).",
+      "Built live browser-based Web Serial telemetry dashboards with real-time state monitoring and circuit schematics.",
+    ],
+  },
+  {
+    title: "LetterStencil Studio & Interactive Web Applications",
+    stack: "TypeScript, React, Next.js, Three.js, Vite",
+    linkLabel: "Live App",
+    linkHref: "https://ranveeramilkanthwar-cyber.github.io/photo-to-word-full-stencil-image/",
+    bullets: [
+      "Shipped live browser applications including a photo-to-color-matched vector SVG/PNG stencil converter, an offline-first personal finance app (SheetFlow Pro), and a Three.js 3D arena (3D Battel).",
+    ],
   },
 ];
 
 export default function ResumePage() {
-  const { data, liveSynced, syncing, refreshNow } = useLivePortfolioData();
   const [copied, setCopied] = useState(false);
 
-  const flagshipRepos = useMemo(() => {
-    const byName = new Map((data.repos || []).map((r) => [r.name.toLowerCase(), r]));
-    const picked = [];
-    for (const slug of FLAGSHIP_SLUGS) {
-      const match = byName.get(slug.toLowerCase());
-      if (match) picked.push(match);
-    }
-    for (const r of data.repos || []) {
-      if (picked.length >= 6) break;
-      if (!picked.some((p) => p.name === r.name)) picked.push(r);
-    }
-    return picked.slice(0, 6);
-  }, [data.repos]);
-
-  const liveDeployCount = useMemo(
-    () => (data.repos || []).filter((r) => Boolean(r.homepage || r.dashboardUrl)).length,
-    [data.repos]
-  );
-
-  async function copyAtsSummary() {
-    const lines = [
-      "RANVEER AMILKANTHWAR",
-      "B.Tech / B.E. Information Technology (IT) Student | AI, 3D WebGL, Full-Stack & IoT Developer",
-      "India | ranveeramilkanthwar@gmail.com | https://github.com/ranveeramilkanthwar-cyber | https://ranveer-portfolio-mocha.vercel.app",
-      "",
-      `LIVE GITHUB METRICS: ${data.stats.totalRepos} Public Repositories | ${data.stats.totalCommits ?? data.stats.totalContributions} Commits | ${data.stats.totalContributions} Contributions | ${liveDeployCount} Live Deployments`,
-      "",
-      "EDUCATION",
-      "- Bachelor of Technology / Engineering (B.Tech / B.E.) in Information Technology (IT) — India",
-      "  Focus: Software Engineering, Computer Vision, Full-Stack Web Apps, 3D Graphics, Embedded IoT Systems",
-      "",
-      "SELECTED TECHNICAL PROJECTS",
-      ...flagshipRepos.map(
-        (r) => `- ${r.name} (${r.language}${r.commits ? `, ${r.commits} commits` : ""}): ${r.summary} [${r.homepage || r.url}]`
-      ),
-    ].join("\n");
+  async function copyAtsText() {
     try {
-      await navigator.clipboard.writeText(lines);
+      await navigator.clipboard.writeText(PLAIN_ATS_RESUME);
       setCopied(true);
       setTimeout(() => setCopied(false), 2200);
     } catch {}
@@ -83,207 +124,151 @@ export default function ResumePage() {
 
   return (
     <PortfolioShell>
-      <div className="max-w-5xl mx-auto px-5 sm:px-10 pt-28 pb-20 print:pt-4 print:pb-4 print:px-4">
-        {/* Top Interactive Controls (hidden cleanly when printing PDF) */}
-        <div className="print:hidden flex flex-wrap items-center justify-between gap-3 mb-6">
+      <div className="max-w-4xl mx-auto px-4 sm:px-8 pt-28 pb-20 print:p-0 print:max-w-none">
+        {/* Action bar (hidden in Print / PDF export) */}
+        <div className="print:hidden flex flex-wrap items-center justify-between gap-3 mb-5">
           <div>
-            <span className="dev-pill px-3.5 py-1 text-[10px] font-mono uppercase tracking-widest text-[#ff6b1a] inline-block">
-              IT STUDENT CV · LIVE GITHUB VERIFIED
-            </span>
-            <p className="text-xs text-white/55 mt-1">
-              Numbers and project links stay synced live ({liveSynced ? "Synced Live" : "Snapshot"} · Auto-audited every 6 hours).
+            <p className="text-xs font-mono uppercase tracking-widest text-white/70">
+              ATS-Friendly Technical Resume
+            </p>
+            <p className="text-xs text-white/50 mt-0.5">
+              Single-column plain layout optimized for technical Applicant Tracking Systems and PDF print.
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
-            <button type="button" onClick={refreshNow} className="dev-btn-ghost px-4 py-2 text-xs font-mono">
-              {syncing ? "Syncing..." : "Sync Metrics ↻"}
+            <button
+              type="button"
+              onClick={copyAtsText}
+              className="dev-btn-ghost px-4 py-2 text-xs"
+            >
+              {copied ? "Copied Plain Text" : "Copy ATS Text"}
             </button>
-            <button type="button" onClick={copyAtsSummary} className="dev-btn-ghost px-4 py-2 text-xs">
-              {copied ? "Copied ATS Text ✓" : "Copy Text CV"}
-            </button>
+            <a
+              href="/Ranveer_Amilkanthwar_ATS_Resume.txt"
+              download="Ranveer_Amilkanthwar_ATS_Resume.txt"
+              className="dev-btn-ghost px-4 py-2 text-xs"
+            >
+              Download .TXT
+            </a>
             <button
               type="button"
               onClick={() => window.print()}
               className="dev-btn-primary px-5 py-2 text-xs uppercase tracking-wider"
             >
-              Print / Save PDF ⎙
+              Print / Save PDF
             </button>
           </div>
         </div>
 
-        {/* Printable + Screen IT Student Resume Sheet */}
-        <article className="resume-sheet dev-glass p-7 sm:p-11 space-y-8 print:bg-white print:text-black print:border-0 print:shadow-none print:p-0">
-          {/* Identity Header */}
-          <header className="border-b border-white/15 print:border-gray-300 pb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-            <div>
-              <p className="font-mono text-[11px] uppercase tracking-[0.24em] text-[#ff6b1a] print:text-orange-700 font-bold mb-1">
-                Information Technology (IT) Undergraduate
-              </p>
-              <h1 className="text-3xl sm:text-5xl font-black tracking-tight text-white print:text-black">
-                Ranveer Amilkanthwar
-              </h1>
-              <p className="text-sm sm:text-base text-white/75 print:text-gray-700 mt-1.5 font-medium">
-                B.Tech / B.E. Information Technology Student · AI Vision, Full-Stack Web, 3D WebGL &amp; Arduino IoT Engineer
-              </p>
-            </div>
-            <div className="text-xs font-mono space-y-1 text-white/70 print:text-gray-700 sm:text-right">
-              <div>India</div>
-              <div>
-                <a href="mailto:ranveeramilkanthwar@gmail.com" className="hover:text-[#ff6b1a]">
-                  ranveeramilkanthwar@gmail.com
-                </a>
-              </div>
-              <div>
-                <a
-                  href="https://github.com/ranveeramilkanthwar-cyber"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#ff6b1a]"
-                >
-                  github.com/ranveeramilkanthwar-cyber
-                </a>
-              </div>
-              <div>
-                <Link href="/" className="hover:text-[#ff6b1a]">
-                  ranveer-portfolio-mocha.vercel.app
-                </Link>
-              </div>
-            </div>
+        {/* Clean Single-Column White-Paper ATS Resume */}
+        <article className="resume-sheet bg-white text-[#111827] rounded-md shadow-xl p-7 sm:p-11 print:shadow-none print:rounded-none print:p-0 space-y-5 font-sans leading-relaxed">
+          {/* Header */}
+          <header className="border-b-2 border-[#111827] pb-3.5">
+            <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#111827]">
+              RANVEER AMILKANTHWAR
+            </h1>
+            <p className="text-sm font-semibold text-[#1f2937] mt-0.5">
+              Software Engineer | Full-Stack Web, Applied AI/Vision &amp; Windows/IoT Systems
+            </p>
+            <p className="text-xs text-[#374151] mt-1.5 flex flex-wrap gap-x-3 gap-y-1">
+              <span>India</span>
+              <span>|</span>
+              <a href="mailto:ranveeramilkanthwar@gmail.com" className="underline">
+                ranveeramilkanthwar@gmail.com
+              </a>
+              <span>|</span>
+              <a
+                href="https://ranveer-portfolio-mocha.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline"
+              >
+                ranveer-portfolio-mocha.vercel.app
+              </a>
+              <span>|</span>
+              <a
+                href="https://github.com/ranveeramilkanthwar-cyber"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline"
+              >
+                github.com/ranveeramilkanthwar-cyber
+              </a>
+            </p>
           </header>
 
-          {/* Live Verified Proof Metrics */}
-          <section className="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            <div className="rounded-xl bg-white/[0.04] print:bg-gray-100 border border-white/10 print:border-gray-300 p-3.5">
-              <span className="block font-mono text-[10px] uppercase text-white/50 print:text-gray-600">Public Repositories</span>
-              <strong className="text-2xl font-black text-white print:text-black">{data.stats.totalRepos}</strong>
-            </div>
-            <div className="rounded-xl bg-white/[0.04] print:bg-gray-100 border border-white/10 print:border-gray-300 p-3.5">
-              <span className="block font-mono text-[10px] uppercase text-white/50 print:text-gray-600">Tracked Commits</span>
-              <strong className="text-2xl font-black text-cyan-300 print:text-black">{data.stats.totalCommits ?? data.stats.totalContributions}</strong>
-            </div>
-            <div className="rounded-xl bg-white/[0.04] print:bg-gray-100 border border-white/10 print:border-gray-300 p-3.5">
-              <span className="block font-mono text-[10px] uppercase text-white/50 print:text-gray-600">GitHub Contributions</span>
-              <strong className="text-2xl font-black text-[#ff6b1a] print:text-black">{data.stats.totalContributions}</strong>
-            </div>
-            <div className="rounded-xl bg-white/[0.04] print:bg-gray-100 border border-white/10 print:border-gray-300 p-3.5">
-              <span className="block font-mono text-[10px] uppercase text-white/50 print:text-gray-600">Live Web / UI Apps</span>
-              <strong className="text-2xl font-black text-emerald-400 print:text-black">{liveDeployCount}</strong>
-            </div>
-          </section>
-
-          {/* Education */}
-          <section className="space-y-3">
-            <h2 className="text-xs font-mono uppercase tracking-[0.25em] text-[#ff6b1a] print:text-orange-700 font-bold border-b border-white/10 print:border-gray-300 pb-2">
-              Education &amp; Academic Track
+          {/* Professional Summary */}
+          <section className="space-y-1.5">
+            <h2 className="text-xs font-bold uppercase tracking-wider text-[#111827] border-b border-[#d1d5db] pb-1">
+              Professional Summary
             </h2>
-            <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-2">
-              <div>
-                <h3 className="text-base sm:text-lg font-extrabold text-white print:text-black">
-                  B.Tech / B.E. in Information Technology (IT)
-                </h3>
-                <p className="text-xs sm:text-sm text-white/70 print:text-gray-700 mt-1">
-                  Focused on Software Engineering, Applied Edge AI &amp; Computer Vision, Interactive 3D Web Systems, and Microcontroller IoT Automation.
-                </p>
-              </div>
-              <span className="font-mono text-xs text-white/60 print:text-gray-600 shrink-0">India · Pursuing</span>
-            </div>
-            <div className="flex flex-wrap gap-2 pt-1">
-              {[
-                "Data Structures & Algorithms",
-                "Object-Oriented Systems",
-                "Computer Vision & Edge AI",
-                "Full-Stack Web Engineering",
-                "WebGL / 3D Simulation",
-                "Embedded IoT & Serial Protocols",
-              ].map((course) => (
-                <span
-                  key={course}
-                  className="dev-pill print:border-gray-300 print:bg-gray-50 px-3 py-1 text-[11px] font-mono text-white/80 print:text-gray-800"
-                >
-                  {course}
-                </span>
-              ))}
-            </div>
+            <p className="text-[13px] text-[#1f2937]">
+              Information Technology undergraduate experienced in building full-stack web applications (Next.js, React, TypeScript), Windows native desktop and HID system utilities (C#/.NET, Win32, DirectML), real-time computer vision pipelines (Python, OpenVINO, YOLOv11, MediaPipe), and microcontroller hardware telemetry interfaces (C++/Arduino, Web Serial API).
+            </p>
           </section>
 
           {/* Technical Skills */}
-          <section className="space-y-3">
-            <h2 className="text-xs font-mono uppercase tracking-[0.25em] text-[#ff6b1a] print:text-orange-700 font-bold border-b border-white/10 print:border-gray-300 pb-2">
+          <section className="space-y-1.5">
+            <h2 className="text-xs font-bold uppercase tracking-wider text-[#111827] border-b border-[#d1d5db] pb-1">
               Technical Skills
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-              {SKILL_GROUPS.map((g) => (
-                <div
-                  key={g.label}
-                  className="rounded-xl bg-white/[0.03] print:bg-transparent border border-white/10 print:border-gray-300 p-4"
-                >
-                  <h3 className="text-xs font-mono uppercase tracking-wider text-cyan-300 print:text-gray-900 font-bold mb-2">
-                    {g.label}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-white/80 print:text-gray-800 leading-relaxed">
-                    {g.items.join(" · ")}
-                  </p>
-                </div>
+            <ul className="space-y-1 text-[13px] text-[#1f2937]">
+              {SKILLS.map((s) => (
+                <li key={s.category}>
+                  <span className="font-semibold text-[#111827]">{s.category}:</span> {s.values}
+                </li>
               ))}
-            </div>
+            </ul>
           </section>
 
-          {/* Shipped Engineering Builds (Live Synced) */}
-          <section className="space-y-3.5">
-            <h2 className="text-xs font-mono uppercase tracking-[0.25em] text-[#ff6b1a] print:text-orange-700 font-bold border-b border-white/10 print:border-gray-300 pb-2">
-              Key Engineering Projects (Live Linked &amp; Counted)
+          {/* Engineering Projects */}
+          <section className="space-y-3">
+            <h2 className="text-xs font-bold uppercase tracking-wider text-[#111827] border-b border-[#d1d5db] pb-1">
+              Engineering Projects
             </h2>
-            <div className="space-y-3">
-              {flagshipRepos.map((repo) => (
-                <div
-                  key={repo.name}
-                  className="rounded-xl bg-white/[0.03] print:bg-transparent border border-white/10 print:border-gray-300 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3"
-                >
-                  <div className="min-w-0">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <a
-                        href={repo.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-extrabold text-sm sm:text-base text-white print:text-black hover:text-[#ff6b1a]"
-                      >
-                        {repo.name} ↗
-                      </a>
-                      <span className="dev-pill px-2 py-0.5 text-[10px] font-mono text-cyan-300 print:text-gray-700 print:border-gray-300">
-                        {repo.language}
-                      </span>
-                      {typeof repo.commits === "number" && repo.commits > 0 && (
-                        <span className="font-mono text-[10px] text-emerald-400 print:text-gray-700">
-                          {repo.commits} commits
-                        </span>
-                      )}
-                    </div>
-                    <p className="text-xs sm:text-sm text-white/70 print:text-gray-700 mt-1 leading-relaxed">
-                      {repo.summary}
-                    </p>
-                  </div>
-                  {(repo.homepage || repo.dashboardUrl) && (
+            {PROJECTS.map((proj) => (
+              <div key={proj.title} className="space-y-1">
+                <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+                  <h3 className="text-[13.5px] font-bold text-[#111827]">
+                    {proj.title}
+                  </h3>
+                  <div className="text-xs text-[#374151] shrink-0">
+                    <span>{proj.stack}</span>
+                    {" | "}
                     <a
-                      href={repo.dashboardUrl || repo.homepage}
+                      href={proj.linkHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="print:hidden dev-btn-ghost px-3.5 py-1.5 text-[11px] font-mono shrink-0"
+                      className="underline font-medium"
                     >
-                      Live App ↗
+                      {proj.linkLabel}
                     </a>
-                  )}
+                  </div>
                 </div>
-              ))}
-            </div>
+                <ul className="list-disc pl-5 space-y-0.5 text-[12.5px] text-[#1f2937]">
+                  {proj.bullets.map((b, i) => (
+                    <li key={i}>{b}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
           </section>
 
-          {/* Engineering Focus & Availability */}
-          <section className="space-y-2 pt-2 border-t border-white/10 print:border-gray-300">
-            <h2 className="text-xs font-mono uppercase tracking-[0.25em] text-[#ff6b1a] print:text-orange-700 font-bold">
-              Opportunities &amp; Focus Areas
+          {/* Education */}
+          <section className="space-y-1.5">
+            <h2 className="text-xs font-bold uppercase tracking-wider text-[#111827] border-b border-[#d1d5db] pb-1">
+              Education
             </h2>
-            <p className="text-xs sm:text-sm text-white/75 print:text-gray-800 leading-relaxed">
-              Open to **Software Engineering Internships**, **Applied AI / Computer Vision Projects**, **Full-Stack Next.js / React Builds**, and **Embedded IoT Prototyping**. Every project listed above is open-source with automated GitHub Actions verification.
+            <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 text-[13px]">
+              <div>
+                <span className="font-bold text-[#111827]">
+                  Bachelor of Technology / Engineering (B.Tech / B.E.) in Information Technology
+                </span>
+              </div>
+              <span className="text-xs text-[#374151] shrink-0">India | Pursuing</span>
+            </div>
+            <p className="text-[12.5px] text-[#1f2937]">
+              <span className="font-semibold text-[#111827]">Relevant Coursework:</span> Data Structures and Algorithms, Object-Oriented Programming, Operating Systems, Database Management Systems, Computer Networks, Software Engineering, Computer Vision, Embedded Systems.
             </p>
           </section>
         </article>
