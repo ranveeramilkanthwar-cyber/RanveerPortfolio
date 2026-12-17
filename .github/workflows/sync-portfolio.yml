@@ -38,11 +38,14 @@ jobs:
           wait $p1 && wait $p2 && wait $p3
 
       - name: Trigger GitHub Profile 6h sync (optional GH_PAT cross-repo dispatch)
-        if: ${{ secrets.GH_PAT != '' }}
         env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}
+          GH_PAT: ${{ secrets.GH_PAT }}
         run: |
-          gh workflow run update-profile.yml --repo "${{ github.repository_owner }}/${{ github.repository_owner }}" || true
+          if [ -n "$GH_PAT" ]; then
+            GH_TOKEN="$GH_PAT" gh workflow run update-profile.yml --repo "${{ github.repository_owner }}/${{ github.repository_owner }}" || true
+          else
+            echo "Optional GH_PAT not configured; profile repo runs its own 6h schedule independently."
+          fi
 
       - name: Commit and push updated data
         run: |

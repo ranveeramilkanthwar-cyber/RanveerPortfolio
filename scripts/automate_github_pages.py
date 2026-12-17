@@ -37,6 +37,18 @@ def run(cmd: list[str], cwd: str | None = None, timeout: int = 30) -> subprocess
 
 
 def gh_json(endpoint: str):
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if token and os.environ.get("GITHUB_ACTIONS") == "true":
+        try:
+            url = f"https://api.github.com/{endpoint.lstrip('/')}"
+            req = urllib.request.Request(
+                url,
+                headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json", "User-Agent": "RanveerPagesBot"},
+            )
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except Exception:
+            pass
     try:
         r = run(["gh", "api", endpoint], timeout=25)
     except (subprocess.TimeoutExpired, OSError):
@@ -225,7 +237,7 @@ def main() -> None:
     parser.add_argument("--apply", action="store_true", help="Automatically enable Pages/workflows for unconfigured deployable repos.")
     args = parser.parse_args()
 
-    repos = gh_json("user/repos?per_page=100&affiliation=owner&sort=updated") or []
+    repos = gh_json(f"users/{OWNER}/repos?per_page=100&type=owner&sort=updated") or []
     with ThreadPoolExecutor(max_workers=8) as ex:
         results = list(ex.map(inspect_repo, repos))
 
