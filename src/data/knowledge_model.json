@@ -35,8 +35,8 @@
   },
   "stats": {
     "totalRepos": 19,
-    "totalCommits": 1560,
-    "totalContributions": 1017,
+    "totalCommits": 516,
+    "totalContributions": 1067,
     "activeDays": 50,
     "currentStreak": 2,
     "longestStreak": 8,
@@ -49,23 +49,23 @@
     "topLanguages": [
       {
         "name": "JavaScript",
-        "count": 20
-      },
-      {
-        "name": "HTML",
-        "count": 18
-      },
-      {
-        "name": "Python",
-        "count": 9
-      },
-      {
-        "name": "CSS",
-        "count": 6
+        "count": 5
       },
       {
         "name": "TypeScript",
-        "count": 5
+        "count": 4
+      },
+      {
+        "name": "Python",
+        "count": 4
+      },
+      {
+        "name": "CSS",
+        "count": 3
+      },
+      {
+        "name": "C#",
+        "count": 1
       },
       {
         "name": "Kotlin",
@@ -415,26 +415,20 @@
       "pushedAt": "2026-12-17",
       "stars": 0,
       "commits": 45,
-      "description": "Windows 10/11 Precision Touchpad edge & corner controller built with C# 12 (.NET 8) and WPF.",
+      "description": "BrinkPad: Tactile edge & corner Precision Touchpad controller for Windows 10/11 with glowing HUD, WASAPI/DDC-CI/SMTC controls & AES-256 encrypted configs",
       "highlights": "Windows 10/11 Precision Touchpad edge and corner gesture controller built in C# 12 (.NET 8) and WPF, turning trackpad edges and corners into volume, brightness, keyboard backlight, relative media seek/track skip, and custom shortcut controls with glowing overlays.",
-      "topics": [
-        "csharp",
-        "dotnet",
-        "wpf",
-        "windows",
-        "touchpad",
-        "gestures"
-      ],
+      "topics": [],
       "keywords": [
-        "brinkpad",
-        "touchpad",
         "windows",
         "wpf",
+        "precision",
+        "brinkpad",
+        "hud",
+        "touchpad",
+        "c#",
         "csharp",
         "dotnet",
-        "gestures",
-        "precision",
-        "hud"
+        "gestures"
       ]
     },
     {
@@ -452,13 +446,13 @@
       "highlights": "LetterStencil Studio: Convert any photo into a color-matched letter stencil (PNG, vector SVG & plain text)",
       "topics": [],
       "keywords": [
-        "to",
-        "stencil",
-        "word",
         "typescript",
         "full",
+        "image",
         "photo",
-        "image"
+        "stencil",
+        "word",
+        "to"
       ]
     },
     {
@@ -476,11 +470,11 @@
       "highlights": "Arduino UNO Resistorless Automatic Street Light (2-Wire LDR on A0 + PWM LED on ~9) with Interactive Web Serial Dashboard",
       "topics": [],
       "keywords": [
-        "light",
+        "arduino",
         "automatic",
-        "street",
+        "light",
         "css",
-        "arduino"
+        "street"
       ]
     },
     {
@@ -498,274 +492,10 @@
       "highlights": "Cyber-Hub Offline AI People Tracker, Dual-LED Gesture & Touch Sensor IoT Automation (YOLOv11 + Arduino Uno)",
       "topics": [],
       "keywords": [
-        "python",
-        "ppl",
         "tracker",
-        "iot"
-      ]
-    },
-    {
-      "name": "arduino-traffic-light",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-traffic-light",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/arduino-traffic-light/",
-      "dashboardUrl": "dashboards/arduino-traffic-light/index.html",
-      "previewImage": "previews/arduino-traffic-light.png",
-      "language": "CSS",
-      "createdAt": "2026-12-16",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 13,
-      "description": "Arduino Uno Smart Traffic Light Controller with verified 5-phase state timing, Web Serial telemetry dashboard, wiring schematics, and hardware documentation",
-      "highlights": "5-phase ATmega328P Arduino Uno controller (Pins D8 Red, D10 Yellow, D12 Green with 220-330 ohm resistors), zero dark-gap transitions, 11.5s cycle, 9600 baud Web Serial telemetry dashboard, wiring schematic, and timing waveform.",
-      "topics": [],
-      "keywords": [
-        "newest",
-        "d10",
-        "d12",
-        "light",
-        "uno",
-        "serial",
-        "signal",
-        "latest",
-        "d8",
-        "traffic",
-        "wiring",
-        "css",
-        "led",
-        "arduino"
-      ]
-    },
-    {
-      "name": "invisible-meeting-cam",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/invisible-meeting-cam",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/invisible-meeting-cam/",
-      "dashboardUrl": "dashboards/invisible-meeting-cam/index.html",
-      "previewImage": "previews/invisible-meeting-cam.png",
-      "language": "JavaScript",
-      "createdAt": "2026-12-07",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 20,
-      "description": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Meet, Teams, and Windows Camera",
-      "highlights": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Google Meet, Microsoft Teams, and Windows Camera.",
-      "topics": [],
-      "keywords": [
-        "javascript",
-        "teams",
-        "virtual",
-        "directml",
-        "vanish",
-        "meeting",
-        "camera",
-        "cam",
-        "zoom",
-        "invisible",
-        "meet",
-        "pinch"
-      ]
-    },
-    {
-      "name": "kinetic-drop-camera-game",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/kinetic-drop-camera-game",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/kinetic-drop-camera-game/",
-      "dashboardUrl": "",
-      "previewImage": "previews/kinetic-drop-camera-game.png",
-      "language": "JavaScript",
-      "createdAt": "2026-12-05",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 32,
-      "description": "Real-time webcam pinch-line physics arcade game using MediaPipe HandLandmarker",
-      "highlights": "Real-time webcam pinch-line physics arcade game built with JavaScript and MediaPipe HandLandmarker.",
-      "topics": [],
-      "keywords": [
-        "javascript",
-        "mediapipe",
-        "handlandmarker",
-        "camera",
-        "arcade",
-        "game",
-        "kinetic",
-        "drop",
-        "pinch"
-      ]
-    },
-    {
-      "name": "3d-battel-game",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/3d-battel-game",
-      "homepage": "https://3d-battel.vercel.app",
-      "dashboardUrl": "",
-      "previewImage": "previews/3d-battel-game.png",
-      "language": "JavaScript",
-      "createdAt": "2026-10-02",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 15,
-      "description": "Live 3D browser battle game hosted on Vercel using Three.js.",
-      "highlights": "Live 3D browser battle game hosted on Vercel using Three.js.",
-      "topics": [],
-      "keywords": [
-        "javascript",
-        "arena",
-        "game",
-        "vercel",
-        "battel",
-        "3d",
-        "battle"
-      ]
-    },
-    {
-      "name": "CyberRun-Game",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/CyberRun-Game",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/CyberRun-Game/",
-      "dashboardUrl": "",
-      "previewImage": "",
-      "language": "JavaScript",
-      "createdAt": "2026-10-08",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 51,
-      "description": "CyberRun 3D - Fall Guys Style 3D Physics Obstacle Course Game",
-      "highlights": "Fall Guys-style 3D physics obstacle course browser game built with Three.js & Cannon physics.",
-      "topics": [],
-      "keywords": [
-        "javascript",
-        "three.js",
-        "cyberrun",
-        "game",
-        "obstacle",
-        "fall guys",
-        "3d"
-      ]
-    },
-    {
-      "name": "sheetflow-pro",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/sheetflow-pro",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/sheetflow-pro/",
-      "dashboardUrl": "",
-      "previewImage": "",
-      "language": "CSS",
-      "createdAt": "2026-10-22",
-      "pushedAt": "2026-10-22",
-      "stars": 0,
-      "commits": 70,
-      "description": "SheetFlow Pro — Production-Grade Offline-First Personal Finance Web & Mobile App with Spreadsheet Sync",
-      "highlights": "Production-grade offline-first personal finance web & mobile PWA with spreadsheet sync.",
-      "topics": [],
-      "keywords": [
-        "pro",
-        "pwa",
-        "budget",
-        "money",
-        "spreadsheet",
-        "sheetflow",
-        "finance",
-        "css"
-      ]
-    },
-    {
-      "name": "Foody-5",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/Foody-5",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/Foody-5/",
-      "dashboardUrl": "",
-      "previewImage": "",
-      "language": "Python",
-      "createdAt": "2026-10-07",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 22,
-      "description": "Foody - Indian Food Label Analyzer AI (FSSAI compliance, ingredients safety, nutrition, OCR)",
-      "highlights": "Foody - Indian Food Label Analyzer AI (FSSAI compliance, ingredients safety, nutrition, OCR)",
-      "topics": [],
-      "keywords": [
-        "foody",
-        "5",
-        "python"
-      ]
-    },
-    {
-      "name": "india-km-guess-game",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/india-km-guess-game",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/india-km-guess-game/",
-      "dashboardUrl": "",
-      "previewImage": "previews/india-km-guess-game.png",
-      "language": "TypeScript",
-      "createdAt": "2026-11-27",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 10,
-      "description": "India Atlas - Minimalist Cartographic Distance Estimation & KM Guessing Game",
-      "highlights": "India Atlas minimalist cartographic distance estimation & kilometer guessing game in TypeScript.",
-      "topics": [],
-      "keywords": [
-        "atlas",
-        "km",
-        "quiz",
-        "game",
-        "distance",
-        "typescript",
-        "map",
-        "guess",
-        "india"
-      ]
-    },
-    {
-      "name": "Trio-ai",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/Trio-ai",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/Trio-ai/",
-      "dashboardUrl": "",
-      "previewImage": "previews/Trio-ai.png",
-      "language": "JavaScript",
-      "createdAt": "2026-04-03",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 4,
-      "description": "Trio ai",
-      "highlights": "Trio ai",
-      "topics": [],
-      "keywords": [
-        "javascript",
-        "ai",
-        "trio"
-      ]
-    },
-    {
-      "name": "wealthosco",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/wealthosco",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/wealthosco/",
-      "dashboardUrl": "",
-      "previewImage": "",
-      "language": "TypeScript",
-      "createdAt": "2026-10-23",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 41,
-      "description": "wealthosco built with TypeScript.",
-      "highlights": "wealthosco built with TypeScript.",
-      "topics": [],
-      "keywords": [
-        "typescript",
-        "wealthosco"
-      ]
-    },
-    {
-      "name": "travel-suggest",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/travel-suggest",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/travel-suggest/",
-      "dashboardUrl": "",
-      "previewImage": "",
-      "language": "TypeScript",
-      "createdAt": "2026-11-10",
-      "pushedAt": "2026-12-16",
-      "stars": 0,
-      "commits": 4,
-      "description": "abot travel and its multi supplier optimisation",
-      "highlights": "abot travel and its multi supplier optimisation",
-      "topics": [],
-      "keywords": [
-        "suggest",
-        "travel",
-        "typescript"
+        "iot",
+        "python",
+        "ppl"
       ]
     },
     {
@@ -789,30 +519,34 @@
       ]
     },
     {
-      "name": "air-mouse",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/air-mouse",
-      "homepage": "",
-      "dashboardUrl": "",
-      "previewImage": "previews/air-mouse.svg",
-      "language": "Python",
-      "createdAt": "2026-12-06",
-      "pushedAt": "2026-12-06",
+      "name": "arduino-traffic-light",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-traffic-light",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/arduino-traffic-light/",
+      "dashboardUrl": "dashboards/arduino-traffic-light/index.html",
+      "previewImage": "previews/arduino-traffic-light.png",
+      "language": "CSS",
+      "createdAt": "2026-12-16",
+      "pushedAt": "2026-12-16",
       "stars": 0,
-      "commits": 30,
-      "description": "Real-time camera Air Mouse with Two-Hand Whole-Palm gestures, 120 Hz spring physics, and OpenVINO GPU acceleration",
-      "highlights": "Real-time webcam Air Mouse with two-hand whole-palm gestures, 120 Hz spring physics cursor smoothing, and Intel OpenVINO GPU acceleration.",
+      "commits": 13,
+      "description": "Arduino Uno Smart Traffic Light Controller with verified 5-phase state timing, Web Serial telemetry dashboard, wiring schematics, and hardware documentation",
+      "highlights": "5-phase ATmega328P Arduino Uno controller (Pins D8 Red, D10 Yellow, D12 Green with 220-330 ohm resistors), zero dark-gap transitions, 11.5s cycle, 9600 baud Web Serial telemetry dashboard, wiring schematic, and timing waveform.",
       "topics": [],
       "keywords": [
-        "120hz",
-        "webcam",
-        "mouse",
-        "gesture",
-        "openvino",
-        "cursor",
-        "palm",
-        "hand",
-        "air",
-        "python"
+        "arduino",
+        "latest",
+        "serial",
+        "light",
+        "d10",
+        "signal",
+        "wiring",
+        "d8",
+        "css",
+        "newest",
+        "d12",
+        "uno",
+        "traffic",
+        "led"
       ]
     },
     {
@@ -830,17 +564,99 @@
       "highlights": "Cute original animated fluffy bunny companion across Chrome extension, Windows desktop overlay (bunny_overlay.py), and Android Kotlin APK that tracks daily Instagram time/Reels/Posts and reminds you to take healthy breaks.",
       "topics": [],
       "keywords": [
-        "guardian",
-        "android",
-        "chrome",
-        "mascot",
-        "bunny",
-        "extension",
-        "guard",
-        "instagram",
         "kotlin",
-        "installow",
-        "break"
+        "extension",
+        "guardian",
+        "guard",
+        "chrome",
+        "instagram",
+        "break",
+        "mascot",
+        "android",
+        "bunny",
+        "installow"
+      ]
+    },
+    {
+      "name": "invisible-meeting-cam",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/invisible-meeting-cam",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/invisible-meeting-cam/",
+      "dashboardUrl": "dashboards/invisible-meeting-cam/index.html",
+      "previewImage": "previews/invisible-meeting-cam.png",
+      "language": "JavaScript",
+      "createdAt": "2026-12-07",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "commits": 20,
+      "description": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Meet, Teams, and Windows Camera",
+      "highlights": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Google Meet, Microsoft Teams, and Windows Camera.",
+      "topics": [],
+      "keywords": [
+        "javascript",
+        "cam",
+        "meet",
+        "vanish",
+        "camera",
+        "teams",
+        "pinch",
+        "invisible",
+        "directml",
+        "zoom",
+        "virtual",
+        "meeting"
+      ]
+    },
+    {
+      "name": "air-mouse",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/air-mouse",
+      "homepage": "",
+      "dashboardUrl": "",
+      "previewImage": "",
+      "language": "Python",
+      "createdAt": "2026-12-06",
+      "pushedAt": "2026-12-06",
+      "stars": 0,
+      "commits": 30,
+      "description": "Real-time camera Air Mouse with Two-Hand Whole-Palm gestures, 120 Hz spring physics, and OpenVINO GPU acceleration",
+      "highlights": "Real-time webcam Air Mouse with two-hand whole-palm gestures, 120 Hz spring physics cursor smoothing, and Intel OpenVINO GPU acceleration.",
+      "topics": [],
+      "keywords": [
+        "openvino",
+        "webcam",
+        "python",
+        "gesture",
+        "mouse",
+        "palm",
+        "air",
+        "cursor",
+        "120hz",
+        "hand"
+      ]
+    },
+    {
+      "name": "kinetic-drop-camera-game",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/kinetic-drop-camera-game",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/kinetic-drop-camera-game/",
+      "dashboardUrl": "",
+      "previewImage": "previews/kinetic-drop-camera-game.png",
+      "language": "JavaScript",
+      "createdAt": "2026-12-05",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "commits": 32,
+      "description": "Real-time webcam pinch-line physics arcade game using MediaPipe HandLandmarker",
+      "highlights": "Real-time webcam pinch-line physics arcade game built with JavaScript and MediaPipe HandLandmarker.",
+      "topics": [],
+      "keywords": [
+        "drop",
+        "javascript",
+        "arcade",
+        "game",
+        "kinetic",
+        "camera",
+        "pinch",
+        "handlandmarker",
+        "mediapipe"
       ]
     },
     {
@@ -848,7 +664,7 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/smart-night-light-iiot",
       "homepage": "",
       "dashboardUrl": "",
-      "previewImage": "previews/smart-night-light-iiot.svg",
+      "previewImage": "",
       "language": "C++",
       "createdAt": "2026-12-03",
       "pushedAt": "2026-12-03",
@@ -858,17 +674,195 @@
       "highlights": "Modular Arduino Uno Smart Night Light using a 3-leg LDR light sensor, HC-SR501 PIR motion sensor, and safe 3V dual LEDs without external resistors.",
       "topics": [],
       "keywords": [
-        "ldr",
-        "sensor",
-        "hc-sr501",
-        "light",
-        "smart",
-        "pir",
         "arduino",
+        "light",
         "motion",
         "iiot",
+        "sensor",
+        "night",
         "c++",
-        "night"
+        "hc-sr501",
+        "pir",
+        "smart",
+        "ldr"
+      ]
+    },
+    {
+      "name": "india-km-guess-game",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/india-km-guess-game",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/india-km-guess-game/",
+      "dashboardUrl": "",
+      "previewImage": "previews/india-km-guess-game.png",
+      "language": "TypeScript",
+      "createdAt": "2026-11-27",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "commits": 10,
+      "description": "India Atlas - Minimalist Cartographic Distance Estimation & KM Guessing Game",
+      "highlights": "India Atlas minimalist cartographic distance estimation & kilometer guessing game in TypeScript.",
+      "topics": [],
+      "keywords": [
+        "typescript",
+        "guess",
+        "game",
+        "km",
+        "map",
+        "quiz",
+        "atlas",
+        "india",
+        "distance"
+      ]
+    },
+    {
+      "name": "travel-suggest",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/travel-suggest",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/travel-suggest/",
+      "dashboardUrl": "",
+      "previewImage": "",
+      "language": "TypeScript",
+      "createdAt": "2026-11-10",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "commits": 4,
+      "description": "abot travel and its multi supplier optimisation",
+      "highlights": "abot travel and its multi supplier optimisation",
+      "topics": [],
+      "keywords": [
+        "typescript",
+        "suggest",
+        "travel"
+      ]
+    },
+    {
+      "name": "wealthosco",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/wealthosco",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/wealthosco/",
+      "dashboardUrl": "",
+      "previewImage": "",
+      "language": "TypeScript",
+      "createdAt": "2026-10-23",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "commits": 41,
+      "description": "wealthosco built with TypeScript.",
+      "highlights": "wealthosco built with TypeScript.",
+      "topics": [],
+      "keywords": [
+        "wealthosco",
+        "typescript"
+      ]
+    },
+    {
+      "name": "sheetflow-pro",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/sheetflow-pro",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/sheetflow-pro/",
+      "dashboardUrl": "",
+      "previewImage": "",
+      "language": "CSS",
+      "createdAt": "2026-10-22",
+      "pushedAt": "2026-10-22",
+      "stars": 0,
+      "commits": 70,
+      "description": "SheetFlow Pro — Production-Grade Offline-First Personal Finance Web & Mobile App with Spreadsheet Sync",
+      "highlights": "Production-grade offline-first personal finance web & mobile PWA with spreadsheet sync.",
+      "topics": [],
+      "keywords": [
+        "budget",
+        "pro",
+        "sheetflow",
+        "pwa",
+        "money",
+        "spreadsheet",
+        "finance",
+        "css"
+      ]
+    },
+    {
+      "name": "CyberRun-Game",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/CyberRun-Game",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/CyberRun-Game/",
+      "dashboardUrl": "",
+      "previewImage": "",
+      "language": "JavaScript",
+      "createdAt": "2026-10-08",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "commits": 51,
+      "description": "CyberRun 3D - Fall Guys Style 3D Physics Obstacle Course Game",
+      "highlights": "Fall Guys-style 3D physics obstacle course browser game built with Three.js & Cannon physics.",
+      "topics": [],
+      "keywords": [
+        "javascript",
+        "cyberrun",
+        "3d",
+        "fall guys",
+        "game",
+        "obstacle",
+        "three.js"
+      ]
+    },
+    {
+      "name": "Foody-5",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/Foody-5",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/Foody-5/",
+      "dashboardUrl": "",
+      "previewImage": "",
+      "language": "Python",
+      "createdAt": "2026-10-07",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "commits": 22,
+      "description": "Foody - Indian Food Label Analyzer AI (FSSAI compliance, ingredients safety, nutrition, OCR)",
+      "highlights": "Foody - Indian Food Label Analyzer AI (FSSAI compliance, ingredients safety, nutrition, OCR)",
+      "topics": [],
+      "keywords": [
+        "python",
+        "5",
+        "foody"
+      ]
+    },
+    {
+      "name": "3d-battel-game",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/3d-battel-game",
+      "homepage": "https://3d-battel.vercel.app",
+      "dashboardUrl": "",
+      "previewImage": "previews/3d-battel-game.png",
+      "language": "JavaScript",
+      "createdAt": "2026-10-02",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "commits": 15,
+      "description": "Live 3D browser battle game hosted on Vercel using Three.js.",
+      "highlights": "Live 3D browser battle game hosted on Vercel using Three.js.",
+      "topics": [],
+      "keywords": [
+        "javascript",
+        "battel",
+        "3d",
+        "vercel",
+        "game",
+        "battle",
+        "arena"
+      ]
+    },
+    {
+      "name": "Trio-ai",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/Trio-ai",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/Trio-ai/",
+      "dashboardUrl": "",
+      "previewImage": "previews/Trio-ai.png",
+      "language": "JavaScript",
+      "createdAt": "2026-04-03",
+      "pushedAt": "2026-12-16",
+      "stars": 0,
+      "commits": 4,
+      "description": "Trio ai",
+      "highlights": "Trio ai",
+      "topics": [],
+      "keywords": [
+        "javascript",
+        "ai",
+        "trio"
       ]
     }
   ]

@@ -1,21 +1,21 @@
 {
   "username": "ranveeramilkanthwar-cyber",
-  "fetchedAt": "2026-12-17T15:19:56.780Z",
+  "fetchedAt": "2026-12-17T15:24:07.414426+00:00",
   "automation": {
     "schedule": "Every 6 Hours (0 */6 * * *) + Real-Time Sync",
-    "lastAuditAt": "2026-12-17T12:20:27.752946+00:00",
+    "lastAuditAt": "2026-12-17T15:24:07.414426+00:00",
     "reposChecked": 19,
     "livePagesCount": 15,
-    "totalCommits": 1560,
-    "totalContributions": 1017,
+    "totalCommits": 516,
+    "totalContributions": 1067,
     "newestRepo": "brinkpad-windows-touchpad",
     "healthStatus": "ALL_CHECKS_OPERATIONAL"
   },
   "stats": {
     "totalRepos": 19,
-    "totalCommits": 1560,
-    "totalContributions": 1017,
-    "commitContributions": 949,
+    "totalCommits": 516,
+    "totalContributions": 1067,
+    "commitContributions": 998,
     "activeDays": 50,
     "currentStreak": 2,
     "longestStreak": 8,
@@ -27,23 +27,23 @@
     "languages": [
       {
         "name": "JavaScript",
-        "count": 20
-      },
-      {
-        "name": "HTML",
-        "count": 18
-      },
-      {
-        "name": "Python",
-        "count": 9
-      },
-      {
-        "name": "CSS",
-        "count": 6
+        "count": 5
       },
       {
         "name": "TypeScript",
-        "count": 5
+        "count": 4
+      },
+      {
+        "name": "Python",
+        "count": 4
+      },
+      {
+        "name": "CSS",
+        "count": 3
+      },
+      {
+        "name": "C#",
+        "count": 1
       },
       {
         "name": "Kotlin",
@@ -57,36 +57,20 @@
   },
   "recentCommits": [
     {
-      "repo": "ranveeramilkanthwar-cyber",
-      "sha": "1f419f5050093727c7e9b824a71ba34d73c6d613",
-      "shortSha": "1f419f5",
-      "message": "chore(auto): sync latest repos, commits, daily streak, and Brick Brea…",
-      "date": "2026-12-17T12:18:24Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/ranveeramilkanthwar-cyber/commit/1f419f5050093727c7e9b824a71ba34d73c6d613"
+      "repo": "brinkpad-windows-touchpad",
+      "sha": "07468513ae6d27071ce528096c05e708179b9522",
+      "shortSha": "0746851",
+      "message": "Update CHECKSUMS.sha256 for deterministic line endings",
+      "date": "2026-12-17T15:08:39Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad/commit/07468513ae6d27071ce528096c05e708179b9522"
     },
     {
-      "repo": "ranveeramilkanthwar-cyber",
-      "sha": "1b036ae65aff935fbab314ef6d2837b68f86433d",
-      "shortSha": "1b036ae",
-      "message": "chore(auto): sync latest repos, commits, daily streak, and Brick Brea…",
-      "date": "2026-12-17T02:50:14Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/ranveeramilkanthwar-cyber/commit/1b036ae65aff935fbab314ef6d2837b68f86433d"
-    },
-    {
-      "repo": "RanveerPortfolio",
-      "sha": "df2e32b1a40513b5fd1f741729d5e517d4c9e0a6",
-      "shortSha": "df2e32b",
-      "message": "chore(auto): sync latest GitHub repos & contribution telemetry",
-      "date": "2026-12-17T02:46:19Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/RanveerPortfolio/commit/df2e32b1a40513b5fd1f741729d5e517d4c9e0a6"
-    },
-    {
-      "repo": "RanveerPortfolio",
-      "sha": "166ec2dfc86d44cd41036232abeef774427987f5",
-      "shortSha": "166ec2d",
-      "message": "fix(ci): avoid secrets expression in step if and allow GITHUB_TOKEN p…",
-      "date": "2026-12-17T02:46:03Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/RanveerPortfolio/commit/166ec2dfc86d44cd41036232abeef774427987f5"
+      "repo": "brinkpad-windows-touchpad",
+      "sha": "4d4dfcb65e64a59f627df0c57875c3d4c5288fec",
+      "shortSha": "4d4dfcb",
+      "message": "Pin LF line endings for .gitattributes and .gitignore",
+      "date": "2026-12-17T15:08:38Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad/commit/4d4dfcb65e64a59f627df0c57875c3d4c5288fec"
     },
     {
       "repo": "arduino-street-automatic-light",
@@ -129,32 +113,48 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Trio-ai/commit/08ff3f8892741b6007d9df190dd7148ae84809c1"
     },
     {
-      "repo": "Trio1-ai",
-      "sha": "ea924375ebef2fb22a7de6f2fd3423d4ec2441a7",
-      "shortSha": "ea92437",
-      "message": "fix(ui): complete truncated shadcn UI components for Vite build",
-      "date": "2026-12-16T15:39:43Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/Trio1-ai/commit/ea924375ebef2fb22a7de6f2fd3423d4ec2441a7"
+      "repo": "india-km-guess-game",
+      "sha": "6ba3cc7352fadc503af756b2236f9564da60cebf",
+      "shortSha": "6ba3cc7",
+      "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
+      "date": "2026-12-16T15:38:16Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/india-km-guess-game/commit/6ba3cc7352fadc503af756b2236f9564da60cebf"
     },
     {
-      "repo": "modelforge",
-      "sha": "aaf24ecdaeebd581eb1f70bd870388ad8da09aaf",
-      "shortSha": "aaf24ec",
-      "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact…",
-      "date": "2026-12-16T15:38:28Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/modelforge/commit/aaf24ecdaeebd581eb1f70bd870388ad8da09aaf"
+      "repo": "3d-battel-game",
+      "sha": "178ee66e6acb806b9f52e0e087e45880d9f7097d",
+      "shortSha": "178ee66",
+      "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
+      "date": "2026-12-16T15:38:10Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/3d-battel-game/commit/178ee66e6acb806b9f52e0e087e45880d9f7097d"
     },
     {
-      "repo": "ai-portfolio-hub",
-      "sha": "e360a759a857e668ed8e77348efab607d5013444",
-      "shortSha": "e360a75",
-      "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact…",
-      "date": "2026-12-16T15:38:22Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/ai-portfolio-hub/commit/e360a759a857e668ed8e77348efab607d5013444"
+      "repo": "Trio-ai",
+      "sha": "90cc4f3591f387f1f86d91c1350d7aa21f11c8fa",
+      "shortSha": "90cc4f3",
+      "message": "fix(structure): restore src/ module layout, add leaflet dep, and auto\u2026",
+      "date": "2026-12-16T15:34:12Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/Trio-ai/commit/90cc4f3591f387f1f86d91c1350d7aa21f11c8fa"
+    },
+    {
+      "repo": "ppl-tracker-iot",
+      "sha": "ddfc1cedd3f29b6310ad5453e90bf1ca11b22508",
+      "shortSha": "ddfc1ce",
+      "message": "docs(pages): add interactive hardware showcase and deploy to GitHub P\u2026",
+      "date": "2026-12-16T15:33:21Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/ppl-tracker-iot/commit/ddfc1cedd3f29b6310ad5453e90bf1ca11b22508"
+    },
+    {
+      "repo": "Foody-5",
+      "sha": "172b2bc60ca9f01d587d5c56db9e37612ea0d765",
+      "shortSha": "172b2bc",
+      "message": "ci(pages): automate GitHub Pages build and deploy",
+      "date": "2026-12-16T15:31:19Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/Foody-5/commit/172b2bc60ca9f01d587d5c56db9e37612ea0d765"
     }
   ],
   "calendar": {
-    "totalContributions": 1017,
+    "totalContributions": 1067,
     "weeks": [
       {
         "contributionDays": [
@@ -2207,9 +2207,9 @@
             "contributionLevel": "FOURTH_QUARTILE"
           },
           {
-            "contributionCount": 52,
+            "contributionCount": 102,
             "date": "2026-12-17",
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionLevel": "FOURTH_QUARTILE"
           }
         ]
       }
@@ -2226,15 +2226,15 @@
       "summary": "Windows 10/11 Precision Touchpad edge & corner controller (HID 0x0D/0x05, WASAPI, DDC/CI, SMTC +/-10s, AES-256).",
       "createdAt": "2026-12-17",
       "pushedAt": "2026-12-17",
-      "pushedIso": "2026-12-17T15:19:56.774Z",
+      "pushedIso": "2026-12-17T15:08:41Z",
       "stars": 0,
       "commits": 45,
       "latestCommit": {
-        "sha": "0746851",
+        "sha": "07468513ae6d27071ce528096c05e708179b9522",
         "shortSha": "0746851",
         "message": "Update CHECKSUMS.sha256 for deterministic line endings",
-        "date": "2026-12-17T15:19:56.780Z",
-        "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad/commit/0746851"
+        "date": "2026-12-17T15:08:39Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad/commit/07468513ae6d27071ce528096c05e708179b9522"
       },
       "preview": "/previews/brinkpad-windows-touchpad.png"
     },
@@ -2298,7 +2298,7 @@
       "latestCommit": {
         "sha": "ddfc1cedd3f29b6310ad5453e90bf1ca11b22508",
         "shortSha": "ddfc1ce",
-        "message": "docs(pages): add interactive hardware showcase and deploy to GitHub P…",
+        "message": "docs(pages): add interactive hardware showcase and deploy to GitHub P\u2026",
         "date": "2026-12-16T15:33:21Z",
         "url": "https://github.com/ranveeramilkanthwar-cyber/ppl-tracker-iot/commit/ddfc1cedd3f29b6310ad5453e90bf1ca11b22508"
       },
@@ -2430,7 +2430,7 @@
       "latestCommit": {
         "sha": "829d074edf6e75c759f391ac9c2be626d0da6df2",
         "shortSha": "829d074",
-        "message": "fix(pages): fix getUserMedia OverconstrainedError, per-model GPU/CPU …",
+        "message": "fix(pages): fix getUserMedia OverconstrainedError, per-model GPU/CPU \u2026",
         "date": "2026-12-16T15:15:20Z",
         "url": "https://github.com/ranveeramilkanthwar-cyber/kinetic-drop-camera-game/commit/829d074edf6e75c759f391ac9c2be626d0da6df2"
       },
@@ -2474,7 +2474,7 @@
       "latestCommit": {
         "sha": "6ba3cc7352fadc503af756b2236f9564da60cebf",
         "shortSha": "6ba3cc7",
-        "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact…",
+        "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
         "date": "2026-12-16T15:38:16Z",
         "url": "https://github.com/ranveeramilkanthwar-cyber/india-km-guess-game/commit/6ba3cc7352fadc503af756b2236f9564da60cebf"
       },
@@ -2509,7 +2509,7 @@
       "dashboardUrl": "",
       "language": "TypeScript",
       "category": "Web & Mobile",
-      "summary": "wealthosco — built with TypeScript and hosted openly on GitHub.",
+      "summary": "wealthosco \u2014 built with TypeScript and hosted openly on GitHub.",
       "createdAt": "2026-10-23",
       "pushedAt": "2026-12-16",
       "pushedIso": "2026-12-16T15:19:16Z",
@@ -2540,7 +2540,7 @@
       "latestCommit": {
         "sha": "de417c9f985cd98088dd5d07ac53529916dafeda",
         "shortSha": "de417c9",
-        "message": "feat(milestone): engineering milestone #37 — Oct 10, 2026 core optimi…",
+        "message": "feat(milestone): engineering milestone #37 \u2014 Oct 10, 2026 core optimi\u2026",
         "date": "2026-10-10T06:07:58Z",
         "url": "https://github.com/ranveeramilkanthwar-cyber/sheetflow-pro/commit/de417c9f985cd98088dd5d07ac53529916dafeda"
       },
@@ -2597,7 +2597,7 @@
       "dashboardUrl": "",
       "language": "JavaScript",
       "category": "3D & Games",
-      "summary": "Gargoyle's Keep: Soulwarden — 3D gothic tower defense & battle arena deployed live with Three.js.",
+      "summary": "Gargoyle's Keep: Soulwarden \u2014 3D gothic tower defense & battle arena deployed live with Three.js.",
       "createdAt": "2026-10-02",
       "pushedAt": "2026-12-16",
       "pushedIso": "2026-12-16T15:38:12Z",
@@ -2606,7 +2606,7 @@
       "latestCommit": {
         "sha": "178ee66e6acb806b9f52e0e087e45880d9f7097d",
         "shortSha": "178ee66",
-        "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact…",
+        "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
         "date": "2026-12-16T15:38:10Z",
         "url": "https://github.com/ranveeramilkanthwar-cyber/3d-battel-game/commit/178ee66e6acb806b9f52e0e087e45880d9f7097d"
       },
