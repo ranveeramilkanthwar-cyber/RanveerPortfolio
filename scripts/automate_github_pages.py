@@ -127,6 +127,67 @@ jobs:
 """
 
 
+def static_workflow_yaml(repo: str, branch: str, path: str = ".") -> str:
+    return f"""name: Deploy Static Site to GitHub Pages
+
+on:
+  push:
+    branches: ["{branch}"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-{repo}"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: "{path}"
+
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{{{ steps.deployment.outputs.page_url }}}}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+"""
+
+
+def push_workflow_sparse(name: str, branch: str, yml_content: str, msg: str) -> None:
+    with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
+        rdir = os.path.join(tmp, name)
+        run(["git", "clone", "--filter=blob:none", "--no-checkout", "--depth", "1", f"https://github.com/{OWNER}/{name}.git", rdir])
+        run(["git", "-C", rdir, "config", "--local", "user.name", OWNER])
+        run(["git", "-C", rdir, "config", "--local", "user.email", NOREPLY])
+        run(["git", "-C", rdir, "sparse-checkout", "init", "--cone"])
+        run(["git", "-C", rdir, "sparse-checkout", "set", ".github/workflows"])
+        run(["git", "-C", rdir, "checkout", branch])
+        wf_dir = os.path.join(rdir, ".github", "workflows")
+        os.makedirs(wf_dir, exist_ok=True)
+        wf_path = os.path.join(wf_dir, "deploy-pages.yml")
+        old = open(wf_path, encoding="utf-8", errors="replace").read() if os.path.exists(wf_path) else ""
+        if old.strip() == yml_content.strip():
+            return
+        with open(wf_path, "w", encoding="utf-8", newline="\n") as f:
+            f.write(yml_content)
+        run(["git", "-C", rdir, "add", ".github/workflows/deploy-pages.yml"])
+        run(["git", "-C", rdir, "commit", "-m", msg])
+        run(["git", "-C", rdir, "push", "origin", branch])
+
+
 def inspect_repo(repo_obj: dict) -> dict:
     name = repo_obj["name"]
     branch = repo_obj["default_branch"]
@@ -136,9 +197,15 @@ def inspect_repo(repo_obj: dict) -> dict:
     pages = gh_json(f"repos/{OWNER}/{name}/pages")
     ok, detail = verify_live_page(url)
     names = []
+    sub_static = None
     if not ok:
         root = gh_json(f"repos/{OWNER}/{name}/contents")
         names = [x["name"] for x in root] if isinstance(root, list) else []
+        if "index.html" not in names:
+            for sub in ("dashboard", "frontend", "web-preview", "docs"):
+                if sub in names and gh_json(f"repos/{OWNER}/{name}/contents/{sub}/index.html"):
+                    sub_static = f"./{sub}"
+                    break
     return {
         "name": name,
         "branch": branch,
@@ -147,6 +214,7 @@ def inspect_repo(repo_obj: dict) -> dict:
         "detail": detail,
         "has_index": "index.html" in names,
         "has_pkg": "package.json" in names,
+        "sub_static": sub_static,
         "homepage": repo_obj.get("homepage") or "",
         "expected_url": url,
     }
@@ -166,36 +234,33 @@ def main() -> None:
             continue
         mark = "OK" if r["ok"] else "WARN"
         print(f"[{mark:4s}] {r['name']:32s} pg={r['pages']:8s} {r['detail']:20s} hp={r['homepage'] or '-'}")
-        if args.apply and not r["ok"] and r["has_index"]:
+        if args.apply and not r["ok"]:
             name, branch = r["name"], r["branch"]
-            if r["has_pkg"]:
+            if r["has_index"] and r["has_pkg"]:
                 pkg = gh_json(f"repos/{OWNER}/{name}/contents/package.json")
                 if pkg:
-                    # Push workflow via sparse clone so `.github/workflows/` works without API workflow scope limits
-                    with tempfile.TemporaryDirectory() as tmp:
-                        rdir = os.path.join(tmp, name)
-                        run(["git", "clone", "--filter=blob:none", "--no-checkout", "--depth", "1", f"https://github.com/{OWNER}/{name}.git", rdir])
-                        run(["git", "-C", rdir, "config", "--local", "user.name", OWNER])
-                        run(["git", "-C", rdir, "config", "--local", "user.email", NOREPLY])
-                        run(["git", "-C", rdir, "sparse-checkout", "init", "--cone"])
-                        run(["git", "-C", rdir, "sparse-checkout", "set", ".github/workflows"])
-                        run(["git", "-C", rdir, "checkout", branch])
-                        wf_dir = os.path.join(rdir, ".github", "workflows")
-                        os.makedirs(wf_dir, exist_ok=True)
-                        with open(os.path.join(wf_dir, "deploy-pages.yml"), "w", encoding="utf-8", newline="\n") as f:
-                            f.write(vite_workflow_yaml(name, branch))
-                        run(["git", "-C", rdir, "add", ".github/workflows/deploy-pages.yml"])
-                        run(["git", "-C", rdir, "commit", "-m", "ci(pages): auto-configure Vite GitHub Pages deploy"])
-                        run(["git", "-C", rdir, "push", "origin", branch])
-                    run(["gh", "api", "-X", "PUT", f"repos/{OWNER}/{name}/pages", "-f", "build_type=workflow"])
+                    push_workflow_sparse(name, branch, vite_workflow_yaml(name, branch), "ci(pages): auto-configure Vite GitHub Pages deploy")
+                    if r["pages"] == "NONE":
+                        run(["gh", "api", "-X", "POST", f"repos/{OWNER}/{name}/pages", "-f", "build_type=workflow", "-f", f"source[branch]={branch}", "-f", "source[path]=/"])
+                    else:
+                        run(["gh", "api", "-X", "PUT", f"repos/{OWNER}/{name}/pages", "-f", "build_type=workflow"])
                     if not r["homepage"]:
                         run(["gh", "api", "-X", "PATCH", f"repos/{OWNER}/{name}", "-f", f"homepage={r['expected_url']}"])
                     print(f"  -> Auto-deployed Vite Pages workflow for {name}")
-            elif r["pages"] == "NONE":
+            elif r["has_index"] and r["pages"] == "NONE":
                 run(["gh", "api", "-X", "POST", f"repos/{OWNER}/{name}/pages", "-f", "build_type=legacy", "-f", f"source[branch]={branch}", "-f", "source[path]=/"])
                 if not r["homepage"]:
                     run(["gh", "api", "-X", "PATCH", f"repos/{OWNER}/{name}", "-f", f"homepage={r['expected_url']}"])
                 print(f"  -> Enabled legacy static Pages for {name}")
+            elif r.get("sub_static"):
+                push_workflow_sparse(name, branch, static_workflow_yaml(name, branch, r["sub_static"]), f"ci(pages): auto-deploy {r['sub_static']} to GitHub Pages")
+                if r["pages"] == "NONE":
+                    run(["gh", "api", "-X", "POST", f"repos/{OWNER}/{name}/pages", "-f", "build_type=workflow", "-f", f"source[branch]={branch}", "-f", "source[path]=/"])
+                else:
+                    run(["gh", "api", "-X", "PUT", f"repos/{OWNER}/{name}/pages", "-f", "build_type=workflow"])
+                if not r["homepage"]:
+                    run(["gh", "api", "-X", "PATCH", f"repos/{OWNER}/{name}", "-f", f"homepage={r['expected_url']}"])
+                print(f"  -> Auto-deployed static subfolder ({r['sub_static']}) Pages workflow for {name}")
 
 
 if __name__ == "__main__":

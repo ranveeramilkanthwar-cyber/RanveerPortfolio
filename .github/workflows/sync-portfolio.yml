@@ -7,7 +7,9 @@ on:
       - "src/data/portfolio-data.json"
       - "src/data/knowledge_model.json"
   schedule:
-    - cron: "0 */2 * * *"
+    - cron: "*/15 * * * *"
+  repository_dispatch:
+    types: [repo-updated, portfolio-sync]
   workflow_dispatch:
 
 permissions:
@@ -30,8 +32,9 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_ACTOR: ${{ github.repository_owner }}
         run: |
-          python scripts/build_ai_model.py
-          python scripts/sync_portfolio.py
+          python scripts/build_ai_model.py & p1=$!
+          python scripts/sync_portfolio.py & p2=$!
+          wait $p1 && wait $p2
 
       - name: Commit and push updated data
         run: |

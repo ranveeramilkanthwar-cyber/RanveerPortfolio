@@ -5,6 +5,7 @@ import subprocess
 import sys
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -162,8 +163,6 @@ def fetch_pages_enabled() -> set[str]:
 
 
 def main() -> None:
-    write_fallback_svgs()
-    pages_enabled = fetch_pages_enabled()
     query = """
     query($login: String!) {
       user(login: $login) {
@@ -179,9 +178,24 @@ def main() -> None:
             isFork
             stargazerCount
             primaryLanguage { name }
+            defaultBranchRef {
+              name
+              target {
+                ... on Commit {
+                  history(first: 2) {
+                    totalCount
+                    nodes { oid messageHeadline committedDate url }
+                  }
+                }
+              }
+            }
           }
         }
         contributionsCollection {
+          totalCommitContributions
+          totalPullRequestContributions
+          totalIssueContributions
+          totalRepositoryContributions
           contributionCalendar {
             totalContributions
             weeks {
@@ -196,8 +210,15 @@ def main() -> None:
       }
     }
     """
-    user = github_graphql(query, {"login": USERNAME})["data"]["user"]
-    cal = user["contributionsCollection"]["contributionCalendar"]
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        pages_fut = pool.submit(fetch_pages_enabled)
+        gql_fut = pool.submit(github_graphql, query, {"login": USERNAME})
+        pages_enabled = pages_fut.result()
+        user = gql_fut.result()["data"]["user"]
+
+    write_fallback_svgs()
+    cc = user["contributionsCollection"]
+    cal = cc["contributionCalendar"]
     days = [d for w in cal["weeks"] for d in w["contributionDays"]]
     best = max(days, key=lambda d: d["contributionCount"])
     longest = cur = 0
@@ -219,6 +240,8 @@ def main() -> None:
 
     lang_counts: dict[str, int] = {}
     repos_out = []
+    recent_commits = []
+    total_commits = 0
     for r in user["repositories"]["nodes"]:
         if r.get("isFork"):
             continue
@@ -249,6 +272,30 @@ def main() -> None:
         elif (PREVIEWS / f"{name}.svg").exists():
             preview_path = f"/previews/{name}.svg"
 
+        hist = ((r.get("defaultBranchRef") or {}).get("target") or {}).get("history") or {}
+        commit_count = int(hist.get("totalCount") or 0)
+        total_commits += commit_count
+        c_nodes = hist.get("nodes") or []
+        for cn in c_nodes:
+            recent_commits.append({
+                "repo": name,
+                "sha": cn.get("oid", ""),
+                "shortSha": cn.get("oid", "")[:7],
+                "message": (cn.get("messageHeadline") or "")[:96],
+                "date": cn.get("committedDate", ""),
+                "url": cn.get("url") or f"{r['url']}/commit/{cn.get('oid', '')}",
+            })
+        latest_commit = None
+        if c_nodes:
+            top = c_nodes[0]
+            latest_commit = {
+                "sha": top.get("oid", ""),
+                "shortSha": top.get("oid", "")[:7],
+                "message": (top.get("messageHeadline") or "")[:96],
+                "date": top.get("committedDate", ""),
+                "url": top.get("url") or f"{r['url']}/commit/{top.get('oid', '')}",
+            }
+
         repos_out.append({
             "name": name,
             "url": r["url"],
@@ -259,26 +306,34 @@ def main() -> None:
             "summary": short_desc,
             "createdAt": r["createdAt"][:10],
             "pushedAt": r["pushedAt"][:10],
+            "pushedIso": r["pushedAt"],
             "stars": r.get("stargazerCount", 0),
+            "commits": commit_count,
+            "latestCommit": latest_commit,
             "preview": preview_path,
         })
 
+    recent_commits.sort(key=lambda c: c.get("date", ""), reverse=True)
     payload = {
         "username": USERNAME,
+        "fetchedAt": datetime.now(timezone.utc).isoformat(),
         "stats": {
             "totalRepos": len(repos_out),
+            "totalCommits": total_commits,
             "totalContributions": cal["totalContributions"],
+            "commitContributions": cc.get("totalCommitContributions", 0),
             "activeDays": sum(1 for d in days if d["contributionCount"] > 0),
             "currentStreak": curr_streak,
             "longestStreak": longest,
             "peakDay": best,
             "languages": [{"name": k, "count": v} for k, v in sorted(lang_counts.items(), key=lambda x: x[1], reverse=True)],
         },
+        "recentCommits": recent_commits[:12],
         "calendar": cal,
         "repos": repos_out,
     }
     DATA_FILE.write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    print(f"Synced portfolio-data.json: {len(repos_out)} repos, {cal['totalContributions']} contributions.")
+    print(f"Synced portfolio-data.json: {len(repos_out)} repos, {total_commits} commits, {cal['totalContributions']} contributions.")
 
 
 if __name__ == "__main__":

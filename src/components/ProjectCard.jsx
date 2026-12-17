@@ -63,7 +63,12 @@ export default function ProjectCard({ repo, isNewest = false, onPreview }) {
                 {repo.language}
               </span>
             </div>
-            <span className="font-mono text-[11px] text-white/45">{repo.createdAt}</span>
+            <div className="flex items-center gap-2 font-mono text-[11px] text-white/45">
+              {typeof repo.commits === "number" && repo.commits > 0 && (
+                <span className="text-emerald-400/90">{repo.commits}c</span>
+              )}
+              <span>{repo.createdAt}</span>
+            </div>
           </div>
 
           <h3 className="text-lg font-extrabold text-white tracking-tight">

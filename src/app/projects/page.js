@@ -8,7 +8,7 @@ import { useLivePortfolioData } from "@/lib/github";
 const CATEGORIES = ["All", "Hardware & IoT", "AI & Vision", "3D & Games", "Web & Mobile"];
 
 export default function ProjectsPage() {
-  const { data, liveSynced } = useLivePortfolioData();
+  const { data, liveSynced, syncing, refreshNow } = useLivePortfolioData();
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
   const [previewRepo, setPreviewRepo] = useState(null);
@@ -32,9 +32,21 @@ export default function ProjectsPage() {
         <section className="dev-glass p-6 sm:p-10 mb-8">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-5">
             <div>
-              <span className="dev-pill px-3.5 py-1 text-[10px] font-mono uppercase tracking-widest text-[#ff6b1a] inline-block mb-2">
-                {liveSynced ? "LIVE GITHUB DIRECTORY" : "REPOSITORY ARCHIVE"}
-              </span>
+              <div className="flex flex-wrap items-center gap-2 mb-2">
+                <span className="dev-pill px-3.5 py-1 text-[10px] font-mono uppercase tracking-widest text-[#ff6b1a] inline-block">
+                  {liveSynced ? "LIVE GITHUB DIRECTORY" : "REPOSITORY ARCHIVE"}
+                </span>
+                <span className="dev-pill px-3 py-1 text-[10px] font-mono text-white/75">
+                  {data.stats.totalRepos} Repos · {data.stats.totalCommits ?? data.stats.totalContributions} Commits · {data.stats.totalContributions} Contributions
+                </span>
+                <button
+                  type="button"
+                  onClick={refreshNow}
+                  className="dev-pill px-3 py-1 text-[10px] font-mono text-cyan-300 hover:text-cyan-200 cursor-pointer"
+                >
+                  {syncing ? "Syncing..." : "Sync Now ↻"}
+                </button>
+              </div>
               <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
                 All Projects <span className="ghost">({filtered.length})</span>
               </h1>

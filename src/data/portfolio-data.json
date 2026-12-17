@@ -1,13 +1,16 @@
 {
   "username": "ranveeramilkanthwar-cyber",
+  "fetchedAt": "2026-12-17T02:32:25.800492+00:00",
   "stats": {
-    "totalRepos": 62,
-    "totalContributions": 964,
-    "activeDays": 49,
-    "currentStreak": 1,
+    "totalRepos": 64,
+    "totalCommits": 1549,
+    "totalContributions": 1006,
+    "commitContributions": 938,
+    "activeDays": 50,
+    "currentStreak": 2,
     "longestStreak": 8,
     "peakDay": {
-      "contributionCount": 133,
+      "contributionCount": 134,
       "date": "2026-12-16",
       "contributionLevel": "FOURTH_QUARTILE"
     },
@@ -25,25 +28,123 @@
         "count": 9
       },
       {
+        "name": "TypeScript",
+        "count": 5
+      },
+      {
         "name": "CSS",
         "count": 5
       },
       {
-        "name": "TypeScript",
-        "count": 4
+        "name": "C++",
+        "count": 2
       },
       {
         "name": "Kotlin",
         "count": 1
-      },
-      {
-        "name": "C++",
-        "count": 1
       }
     ]
   },
+  "recentCommits": [
+    {
+      "repo": "arduino-street-automatic-light",
+      "sha": "3e1fe022c87cb4baad0bab504d5af1caad7aa0ea",
+      "shortSha": "3e1fe02",
+      "message": "ci(pages): auto-deploy ./dashboard to GitHub Pages",
+      "date": "2026-12-17T02:32:02Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-street-automatic-light/commit/3e1fe022c87cb4baad0bab504d5af1caad7aa0ea"
+    },
+    {
+      "repo": "photo-to-word-full-stencil-image",
+      "sha": "2f1569c62172b4676e00a0c9855881cc7da9e565",
+      "shortSha": "2f1569c",
+      "message": "ci(pages): auto-configure Vite GitHub Pages deploy",
+      "date": "2026-12-17T02:31:10Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/photo-to-word-full-stencil-image/commit/2f1569c62172b4676e00a0c9855881cc7da9e565"
+    },
+    {
+      "repo": "ranveeramilkanthwar-cyber",
+      "sha": "3294650e77e6c89efd91e9693fbbfcce6855d19b",
+      "shortSha": "3294650",
+      "message": "chore(auto): sync latest repos, commits, daily streak, and Brick Brea\u2026",
+      "date": "2026-12-17T02:30:54Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/ranveeramilkanthwar-cyber/commit/3294650e77e6c89efd91e9693fbbfcce6855d19b"
+    },
+    {
+      "repo": "ranveeramilkanthwar-cyber",
+      "sha": "dce1d1d1a4f703103f4227e9384ba34e6b606766",
+      "shortSha": "dce1d1d",
+      "message": "feat(sync): track commits, parallel 15m auto-sync across GitHub & por\u2026",
+      "date": "2026-12-17T02:30:27Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/ranveeramilkanthwar-cyber/commit/dce1d1d1a4f703103f4227e9384ba34e6b606766"
+    },
+    {
+      "repo": "photo-to-word-full-stencil-image",
+      "sha": "a3673b172b93a6a55c63cbc801a37fc09e283a3f",
+      "shortSha": "a3673b1",
+      "message": "docs: add comprehensive README with dashboard preview and workings",
+      "date": "2026-12-17T02:27:22Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/photo-to-word-full-stencil-image/commit/a3673b172b93a6a55c63cbc801a37fc09e283a3f"
+    },
+    {
+      "repo": "arduino-street-automatic-light",
+      "sha": "fed9f610311655698b28d1cead9da9732d9338d7",
+      "shortSha": "fed9f61",
+      "message": "docs: add comprehensive GitHub README with visuals and quick-start guide",
+      "date": "2026-12-17T02:25:29Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-street-automatic-light/commit/fed9f610311655698b28d1cead9da9732d9338d7"
+    },
+    {
+      "repo": "RanveerPortfolio",
+      "sha": "56ebac99b5f01c3f398b193ba5cfd46682485cc4",
+      "shortSha": "56ebac9",
+      "message": "chore(auto): sync latest GitHub repos & contribution telemetry",
+      "date": "2026-12-16T22:49:04Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/RanveerPortfolio/commit/56ebac99b5f01c3f398b193ba5cfd46682485cc4"
+    },
+    {
+      "repo": "RanveerPortfolio",
+      "sha": "72a5dbb4cdc5648ec7dbcdf7c24a115c2529cea0",
+      "shortSha": "72a5dbb",
+      "message": "chore(auto): sync latest GitHub repos & contribution telemetry",
+      "date": "2026-12-16T15:45:49Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/RanveerPortfolio/commit/72a5dbb4cdc5648ec7dbcdf7c24a115c2529cea0"
+    },
+    {
+      "repo": "Trio-ai",
+      "sha": "08ff3f8892741b6007d9df190dd7148ae84809c1",
+      "shortSha": "08ff3f8",
+      "message": "fix(ui): complete truncated shadcn UI components for Vite build",
+      "date": "2026-12-16T15:39:48Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/Trio-ai/commit/08ff3f8892741b6007d9df190dd7148ae84809c1"
+    },
+    {
+      "repo": "Trio1-ai",
+      "sha": "ea924375ebef2fb22a7de6f2fd3423d4ec2441a7",
+      "shortSha": "ea92437",
+      "message": "fix(ui): complete truncated shadcn UI components for Vite build",
+      "date": "2026-12-16T15:39:43Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/Trio1-ai/commit/ea924375ebef2fb22a7de6f2fd3423d4ec2441a7"
+    },
+    {
+      "repo": "modelforge",
+      "sha": "aaf24ecdaeebd581eb1f70bd870388ad8da09aaf",
+      "shortSha": "aaf24ec",
+      "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
+      "date": "2026-12-16T15:38:28Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/modelforge/commit/aaf24ecdaeebd581eb1f70bd870388ad8da09aaf"
+    },
+    {
+      "repo": "ai-portfolio-hub",
+      "sha": "e360a759a857e668ed8e77348efab607d5013444",
+      "shortSha": "e360a75",
+      "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
+      "date": "2026-12-16T15:38:22Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/ai-portfolio-hub/commit/e360a759a857e668ed8e77348efab607d5013444"
+    }
+  ],
   "calendar": {
-    "totalContributions": 964,
+    "totalContributions": 1006,
     "weeks": [
       {
         "contributionDays": [
@@ -1691,12 +1792,12 @@
             "contributionLevel": "SECOND_QUARTILE"
           },
           {
-            "contributionCount": 30,
+            "contributionCount": 23,
             "date": "2026-10-05",
             "contributionLevel": "FIRST_QUARTILE"
           },
           {
-            "contributionCount": 22,
+            "contributionCount": 29,
             "date": "2026-10-06",
             "contributionLevel": "FIRST_QUARTILE"
           },
@@ -2091,15 +2192,64 @@
             "contributionLevel": "NONE"
           },
           {
-            "contributionCount": 133,
+            "contributionCount": 134,
             "date": "2026-12-16",
             "contributionLevel": "FOURTH_QUARTILE"
+          },
+          {
+            "contributionCount": 41,
+            "date": "2026-12-17",
+            "contributionLevel": "SECOND_QUARTILE"
           }
         ]
       }
     ]
   },
   "repos": [
+    {
+      "name": "photo-to-word-full-stencil-image",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/photo-to-word-full-stencil-image",
+      "homepage": "https://ranveeramilkanthwar-cyber.github.io/photo-to-word-full-stencil-image/",
+      "dashboardUrl": "",
+      "language": "TypeScript",
+      "category": "AI & Vision",
+      "summary": "LetterStencil Studio: Convert any photo into a color-matched letter stencil (PNG, vector SVG & plain text)",
+      "createdAt": "2026-12-17",
+      "pushedAt": "2026-12-17",
+      "pushedIso": "2026-12-17T02:31:13Z",
+      "stars": 0,
+      "commits": 24,
+      "latestCommit": {
+        "sha": "2f1569c62172b4676e00a0c9855881cc7da9e565",
+        "shortSha": "2f1569c",
+        "message": "ci(pages): auto-configure Vite GitHub Pages deploy",
+        "date": "2026-12-17T02:31:10Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/photo-to-word-full-stencil-image/commit/2f1569c62172b4676e00a0c9855881cc7da9e565"
+      },
+      "preview": ""
+    },
+    {
+      "name": "arduino-street-automatic-light",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-street-automatic-light",
+      "homepage": "",
+      "dashboardUrl": "",
+      "language": "C++",
+      "category": "Hardware & IoT",
+      "summary": "Arduino UNO Resistorless Automatic Street Light (2-Wire LDR on A0 + PWM LED on ~9) with Interactive Web Serial Dashboard",
+      "createdAt": "2026-12-17",
+      "pushedAt": "2026-12-17",
+      "pushedIso": "2026-12-17T02:32:05Z",
+      "stars": 0,
+      "commits": 13,
+      "latestCommit": {
+        "sha": "3e1fe022c87cb4baad0bab504d5af1caad7aa0ea",
+        "shortSha": "3e1fe02",
+        "message": "ci(pages): auto-deploy ./dashboard to GitHub Pages",
+        "date": "2026-12-17T02:32:02Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-street-automatic-light/commit/3e1fe022c87cb4baad0bab504d5af1caad7aa0ea"
+      },
+      "preview": ""
+    },
     {
       "name": "ppl-tracker-iot",
       "url": "https://github.com/ranveeramilkanthwar-cyber/ppl-tracker-iot",
@@ -2110,7 +2260,16 @@
       "summary": "Cyber-Hub Offline AI People Tracker, YOLOv11n + MediaPipe gesture & Arduino Uno COM4 IoT automation.",
       "createdAt": "2026-12-16",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:33:24Z",
       "stars": 0,
+      "commits": 37,
+      "latestCommit": {
+        "sha": "ddfc1cedd3f29b6310ad5453e90bf1ca11b22508",
+        "shortSha": "ddfc1ce",
+        "message": "docs(pages): add interactive hardware showcase and deploy to GitHub P\u2026",
+        "date": "2026-12-16T15:33:21Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/ppl-tracker-iot/commit/ddfc1cedd3f29b6310ad5453e90bf1ca11b22508"
+      },
       "preview": ""
     },
     {
@@ -2123,7 +2282,16 @@
       "summary": "AirWrite 3D: Translucent Desktop Glass Overlay, 24-D Hand Gesture MLP, Breath-to-Fog, 3D Physics & Phone Front-Cam Web Dashboard",
       "createdAt": "2026-12-16",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T14:48:16Z",
       "stars": 0,
+      "commits": 26,
+      "latestCommit": {
+        "sha": "955837bb3be72daa1a7503de203e22fb9f4725ae",
+        "shortSha": "955837b",
+        "message": "docs: add comprehensive GitHub README with visuals and quickstart",
+        "date": "2026-12-16T14:48:21Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/air-write/commit/955837bb3be72daa1a7503de203e22fb9f4725ae"
+      },
       "preview": ""
     },
     {
@@ -2136,7 +2304,16 @@
       "summary": "Verified 5-phase Arduino Uno traffic signal controller with live Web Serial telemetry dashboard & wiring schematics.",
       "createdAt": "2026-12-16",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:31:09Z",
       "stars": 0,
+      "commits": 13,
+      "latestCommit": {
+        "sha": "1db78517d06783dd68facc07ff50c49341739c31",
+        "shortSha": "1db7851",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:31:06Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-traffic-light/commit/1db78517d06783dd68facc07ff50c49341739c31"
+      },
       "preview": "/previews/arduino-traffic-light.png"
     },
     {
@@ -2149,7 +2326,16 @@
       "summary": "Cute bunny daily Instagram time-limit guardian with Reels/Posts counter across Chrome, Windows, and Android APK.",
       "createdAt": "2026-12-07",
       "pushedAt": "2026-12-07",
+      "pushedIso": "2026-12-07T16:44:55Z",
       "stars": 0,
+      "commits": 47,
+      "latestCommit": {
+        "sha": "00a73cd9b5d37504833f02afe2286214fa150a00",
+        "shortSha": "00a73cd",
+        "message": "release(android): add signed InstallowBunnyGuard v1.0.0 APK",
+        "date": "2026-12-07T16:44:39Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/installow-bunny-guard/commit/00a73cd9b5d37504833f02afe2286214fa150a00"
+      },
       "preview": "/previews/installow-bunny-guard.png"
     },
     {
@@ -2162,7 +2348,16 @@
       "summary": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera built for Zoom, Meet, Teams, and Windows Camera.",
       "createdAt": "2026-12-07",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:31:16Z",
       "stars": 0,
+      "commits": 20,
+      "latestCommit": {
+        "sha": "5adcb888a86fb7f905366b849022dfe267df2a63",
+        "shortSha": "5adcb88",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:31:13Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/invisible-meeting-cam/commit/5adcb888a86fb7f905366b849022dfe267df2a63"
+      },
       "preview": "/previews/invisible-meeting-cam.png"
     },
     {
@@ -2175,7 +2370,16 @@
       "summary": "Camera Air Mouse powered by two-hand palm gestures, 120 Hz spring physics, and OpenVINO GPU acceleration.",
       "createdAt": "2026-12-06",
       "pushedAt": "2026-12-06",
+      "pushedIso": "2026-12-06T15:54:29Z",
       "stars": 0,
+      "commits": 30,
+      "latestCommit": {
+        "sha": "fbe7c4a33c0f44e8310550ae17e82e42334b15bc",
+        "shortSha": "fbe7c4a",
+        "message": "chore(verify): confirm models/__init__.py",
+        "date": "2026-12-06T15:54:28Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/air-mouse/commit/fbe7c4a33c0f44e8310550ae17e82e42334b15bc"
+      },
       "preview": "/previews/air-mouse.svg"
     },
     {
@@ -2188,7 +2392,16 @@
       "summary": "Real-time webcam pinch-line physics arcade game powered by MediaPipe HandLandmarker.",
       "createdAt": "2026-12-05",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:15:23Z",
       "stars": 0,
+      "commits": 32,
+      "latestCommit": {
+        "sha": "829d074edf6e75c759f391ac9c2be626d0da6df2",
+        "shortSha": "829d074",
+        "message": "fix(pages): fix getUserMedia OverconstrainedError, per-model GPU/CPU \u2026",
+        "date": "2026-12-16T15:15:20Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/kinetic-drop-camera-game/commit/829d074edf6e75c759f391ac9c2be626d0da6df2"
+      },
       "preview": "/previews/kinetic-drop-camera-game.png"
     },
     {
@@ -2201,7 +2414,16 @@
       "summary": "Modular Arduino Uno Smart Night Light using LDR + HC-SR501 PIR motion detection and safe 3V dual LEDs.",
       "createdAt": "2026-12-03",
       "pushedAt": "2026-12-03",
+      "pushedIso": "2026-12-03T18:00:00Z",
       "stars": 0,
+      "commits": 12,
+      "latestCommit": {
+        "sha": "e513de5e0af4b057f86691abd90c4fb5539469a1",
+        "shortSha": "e513de5",
+        "message": "docs: add Dual LED Smart Night Light enhanced project report PDF",
+        "date": "2026-12-03T17:59:58Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/smart-night-light-iiot/commit/e513de5e0af4b057f86691abd90c4fb5539469a1"
+      },
       "preview": "/previews/smart-night-light-iiot.svg"
     },
     {
@@ -2214,7 +2436,16 @@
       "summary": "Route-share- \u2014 built with Web and hosted openly on GitHub.",
       "createdAt": "2026-12-03",
       "pushedAt": "2026-12-03",
+      "pushedIso": "2026-12-03T06:03:49Z",
       "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "dcc7fc38c74070fe2299898d5309bafd96de97c6",
+        "shortSha": "dcc7fc3",
+        "message": "Initial commit",
+        "date": "2026-12-03T06:03:48Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Route-share-/commit/dcc7fc38c74070fe2299898d5309bafd96de97c6"
+      },
       "preview": ""
     },
     {
@@ -2227,7 +2458,16 @@
       "summary": "Offline fast AI USB hardware passkey assistant and mobile vault companion with unique 4-digit codes.",
       "createdAt": "2026-12-01",
       "pushedAt": "2026-12-01",
+      "pushedIso": "2026-12-01T07:01:53Z",
       "stars": 0,
+      "commits": 16,
+      "latestCommit": {
+        "sha": "86d9f2687c517bfae2e83c217076b428e9476548",
+        "shortSha": "86d9f26",
+        "message": "build: bundle demo vault JSON and offline mobile viewer",
+        "date": "2026-12-01T07:01:30Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/passkeys/commit/86d9f2687c517bfae2e83c217076b428e9476548"
+      },
       "preview": "/previews/passkeys.png"
     },
     {
@@ -2240,7 +2480,16 @@
       "summary": "100% offline AI person tracker with autonomous pan servo control and real-time IoT room telemetry HUD.",
       "createdAt": "2026-11-29",
       "pushedAt": "2026-12-09",
+      "pushedIso": "2026-12-09T06:26:09Z",
       "stars": 0,
+      "commits": 88,
+      "latestCommit": {
+        "sha": "5245e44d9c8cbc1469c3413ec22a04649c1405e6",
+        "shortSha": "5245e44",
+        "message": "fix(launcher): resolve real Python path cleanly instead of Windows St\u2026",
+        "date": "2026-12-09T06:26:11Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/cyber-hub-iot-person-tracker/commit/5245e44d9c8cbc1469c3413ec22a04649c1405e6"
+      },
       "preview": "/previews/cyber-hub-iot-person-tracker.svg"
     },
     {
@@ -2253,7 +2502,16 @@
       "summary": "Minimalist cartographic distance estimation & KM guessing game across Indian cities.",
       "createdAt": "2026-11-27",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:38:19Z",
       "stars": 0,
+      "commits": 10,
+      "latestCommit": {
+        "sha": "6ba3cc7352fadc503af756b2236f9564da60cebf",
+        "shortSha": "6ba3cc7",
+        "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
+        "date": "2026-12-16T15:38:16Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/india-km-guess-game/commit/6ba3cc7352fadc503af756b2236f9564da60cebf"
+      },
       "preview": "/previews/india-km-guess-game.png"
     },
     {
@@ -2266,7 +2524,16 @@
       "summary": "Interactive India Atlas geography quiz with Leaflet maps and smooth physics animations.",
       "createdAt": "2026-11-25",
       "pushedAt": "2026-11-25",
+      "pushedIso": "2026-11-25T17:16:01Z",
       "stars": 0,
+      "commits": 39,
+      "latestCommit": {
+        "sha": "6dbb7ed2ab355dca98e7884037f1c68800f42797",
+        "shortSha": "6dbb7ed",
+        "message": "docs: add comprehensive README with live preview, physics explanation\u2026",
+        "date": "2026-11-25T17:15:56Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/india-atlas-quiz/commit/6dbb7ed2ab355dca98e7884037f1c68800f42797"
+      },
       "preview": "/previews/india-atlas-quiz.png"
     },
     {
@@ -2279,7 +2546,16 @@
       "summary": "Multilingual AI grievance officer (Marathi, Hindi, English) with 6-agent policy enforcement & delay prediction.",
       "createdAt": "2026-11-20",
       "pushedAt": "2026-11-20",
+      "pushedIso": "2026-11-20T09:58:55Z",
       "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "8181edd8bafb554ea7d3eb3a3cfaf11c6630ebbf",
+        "shortSha": "8181edd",
+        "message": "Initial commit",
+        "date": "2026-11-20T09:58:55Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/NewNivaran/commit/8181edd8bafb554ea7d3eb3a3cfaf11c6630ebbf"
+      },
       "preview": "/previews/NewNivaran.svg"
     },
     {
@@ -2292,7 +2568,16 @@
       "summary": "AI travel itinerary planner with multi-supplier route and fare optimization.",
       "createdAt": "2026-11-10",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:30:30Z",
       "stars": 0,
+      "commits": 4,
+      "latestCommit": {
+        "sha": "4abd225d2114b710fa848927551e6c6c8821bf47",
+        "shortSha": "4abd225",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:30:27Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/travel-suggest/commit/4abd225d2114b710fa848927551e6c6c8821bf47"
+      },
       "preview": ""
     },
     {
@@ -2305,7 +2590,16 @@
       "summary": "chechno.phone \u2014 built with HTML and hosted openly on GitHub.",
       "createdAt": "2026-10-25",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:34:31Z",
       "stars": 0,
+      "commits": 25,
+      "latestCommit": {
+        "sha": "61c8a2149c45c16e91fce681afb0e2ace0e4acb8",
+        "shortSha": "61c8a21",
+        "message": "ci(pages): deploy interactive UI to GitHub Pages",
+        "date": "2026-12-16T15:34:28Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/chechno.phone/commit/61c8a2149c45c16e91fce681afb0e2ace0e4acb8"
+      },
       "preview": ""
     },
     {
@@ -2318,7 +2612,16 @@
       "summary": "wealthosco \u2014 built with TypeScript and hosted openly on GitHub.",
       "createdAt": "2026-10-23",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:19:16Z",
       "stars": 0,
+      "commits": 41,
+      "latestCommit": {
+        "sha": "f6a66df7d58ff0c7eebec99a41dec2073a774ba2",
+        "shortSha": "f6a66df",
+        "message": "ci(pages): add automated GitHub Pages Vite build & deploy workflow",
+        "date": "2026-12-16T15:19:12Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/wealthosco/commit/f6a66df7d58ff0c7eebec99a41dec2073a774ba2"
+      },
       "preview": ""
     },
     {
@@ -2331,7 +2634,16 @@
       "summary": "Offline-first personal finance web & mobile app with live spreadsheet sync and analytics.",
       "createdAt": "2026-10-22",
       "pushedAt": "2026-10-22",
+      "pushedIso": "2026-10-22T17:49:57Z",
       "stars": 0,
+      "commits": 70,
+      "latestCommit": {
+        "sha": "de417c9f985cd98088dd5d07ac53529916dafeda",
+        "shortSha": "de417c9",
+        "message": "feat(milestone): engineering milestone #37 \u2014 Oct 10, 2026 core optimi\u2026",
+        "date": "2026-10-10T06:07:58Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/sheetflow-pro/commit/de417c9f985cd98088dd5d07ac53529916dafeda"
+      },
       "preview": ""
     },
     {
@@ -2344,7 +2656,10 @@
       "summary": "BOTOSI-6 \u2014 built with Web and hosted openly on GitHub.",
       "createdAt": "2026-10-10",
       "pushedAt": "2026-10-10",
+      "pushedIso": "2026-10-10T11:26:37Z",
       "stars": 0,
+      "commits": 0,
+      "latestCommit": null,
       "preview": ""
     },
     {
@@ -2357,7 +2672,16 @@
       "summary": "3d-interactive-project \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-10-09",
       "pushedAt": "2026-10-09",
+      "pushedIso": "2026-10-09T13:41:51Z",
       "stars": 0,
+      "commits": 83,
+      "latestCommit": {
+        "sha": "ab591974739312e2a3b06f361c9384d47f4f4cf8",
+        "shortSha": "ab59197",
+        "message": "docs: Final Extra Contribution 25",
+        "date": "2026-10-09T13:42:37Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/3d-interactive-project/commit/ab591974739312e2a3b06f361c9384d47f4f4cf8"
+      },
       "preview": ""
     },
     {
@@ -2370,7 +2694,16 @@
       "summary": "RanveerPortfolio \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-10-08",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T22:49:05Z",
       "stars": 0,
+      "commits": 26,
+      "latestCommit": {
+        "sha": "56ebac99b5f01c3f398b193ba5cfd46682485cc4",
+        "shortSha": "56ebac9",
+        "message": "chore(auto): sync latest GitHub repos & contribution telemetry",
+        "date": "2026-12-16T22:49:04Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/RanveerPortfolio/commit/56ebac99b5f01c3f398b193ba5cfd46682485cc4"
+      },
       "preview": ""
     },
     {
@@ -2382,8 +2715,17 @@
       "category": "AI & Vision",
       "summary": "ranveeramilkanthwar-cyber \u2014 built with Python and hosted openly on GitHub.",
       "createdAt": "2026-10-08",
-      "pushedAt": "2026-12-16",
+      "pushedAt": "2026-12-17",
+      "pushedIso": "2026-12-17T02:30:55Z",
       "stars": 0,
+      "commits": 21,
+      "latestCommit": {
+        "sha": "3294650e77e6c89efd91e9693fbbfcce6855d19b",
+        "shortSha": "3294650",
+        "message": "chore(auto): sync latest repos, commits, daily streak, and Brick Brea\u2026",
+        "date": "2026-12-17T02:30:54Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/ranveeramilkanthwar-cyber/commit/3294650e77e6c89efd91e9693fbbfcce6855d19b"
+      },
       "preview": ""
     },
     {
@@ -2396,7 +2738,16 @@
       "summary": "Fall Guys-style 3D physics obstacle course browser game built with Three.js and Cannon-es.",
       "createdAt": "2026-10-08",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:19:26Z",
       "stars": 0,
+      "commits": 51,
+      "latestCommit": {
+        "sha": "ab9a6278224c316c38e7277434253f76db6991b0",
+        "shortSha": "ab9a627",
+        "message": "ci(pages): add automated GitHub Pages Vite build & deploy workflow",
+        "date": "2026-12-16T15:19:23Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/CyberRun-Game/commit/ab9a6278224c316c38e7277434253f76db6991b0"
+      },
       "preview": ""
     },
     {
@@ -2409,7 +2760,16 @@
       "summary": "CyberRun3D-Contributions \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-10-08",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:30:50Z",
       "stars": 0,
+      "commits": 62,
+      "latestCommit": {
+        "sha": "c9348d5a54308c89217227bf0d2b89a9d2e63e7d",
+        "shortSha": "c9348d5",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:30:47Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/CyberRun3D-Contributions/commit/c9348d5a54308c89217227bf0d2b89a9d2e63e7d"
+      },
       "preview": "/previews/CyberRun3D-Contributions.png"
     },
     {
@@ -2422,7 +2782,16 @@
       "summary": "CyberRun3D-Final \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-10-08",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:19:45Z",
       "stars": 0,
+      "commits": 52,
+      "latestCommit": {
+        "sha": "d005929c08d51760f03ad99c1fab4b3d31d47377",
+        "shortSha": "d005929",
+        "message": "ci(pages): add automated GitHub Pages Vite build & deploy workflow",
+        "date": "2026-12-16T15:19:42Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/CyberRun3D-Final/commit/d005929c08d51760f03ad99c1fab4b3d31d47377"
+      },
       "preview": ""
     },
     {
@@ -2435,7 +2804,16 @@
       "summary": "CyberRun3D \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-10-08",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:19:36Z",
       "stars": 0,
+      "commits": 137,
+      "latestCommit": {
+        "sha": "fffc1bd188b9c59cd1be8b1fda1372e434f1ec15",
+        "shortSha": "fffc1bd",
+        "message": "ci(pages): add automated GitHub Pages Vite build & deploy workflow",
+        "date": "2026-12-16T15:19:33Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/CyberRun3D/commit/fffc1bd188b9c59cd1be8b1fda1372e434f1ec15"
+      },
       "preview": ""
     },
     {
@@ -2448,7 +2826,16 @@
       "summary": "Indian food label analyzer AI checking nutrition facts and FSSAI compliance.",
       "createdAt": "2026-10-07",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:31:22Z",
       "stars": 0,
+      "commits": 22,
+      "latestCommit": {
+        "sha": "172b2bc60ca9f01d587d5c56db9e37612ea0d765",
+        "shortSha": "172b2bc",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:31:19Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Foody-5/commit/172b2bc60ca9f01d587d5c56db9e37612ea0d765"
+      },
       "preview": ""
     },
     {
@@ -2461,7 +2848,16 @@
       "summary": "\ud83e\uddec Neural Network Visualizer \u2014 SVG D3 graph, FastAPI inference API",
       "createdAt": "2026-10-05",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:31:36Z",
       "stars": 0,
+      "commits": 32,
+      "latestCommit": {
+        "sha": "0cb32834deeac30c41527d73a9685aebc8c964d8",
+        "shortSha": "0cb3283",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:31:33Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/synapse/commit/0cb32834deeac30c41527d73a9685aebc8c964d8"
+      },
       "preview": ""
     },
     {
@@ -2474,7 +2870,16 @@
       "summary": "\u23f3 Time Machine Agency \u2014 4.5B years of history, GSAP, Express.js",
       "createdAt": "2026-10-05",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:31:43Z",
       "stars": 0,
+      "commits": 32,
+      "latestCommit": {
+        "sha": "de80c17873cbd49875348a94827799a6073da5ac",
+        "shortSha": "de80c17",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:31:39Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/epoch/commit/de80c17873cbd49875348a94827799a6073da5ac"
+      },
       "preview": ""
     },
     {
@@ -2487,7 +2892,16 @@
       "summary": "\ud83c\udfb8 Synth Music Visualizer \u2014 WebAudio API, Canvas FFT, Express.js",
       "createdAt": "2026-10-05",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:31:49Z",
       "stars": 0,
+      "commits": 32,
+      "latestCommit": {
+        "sha": "836b76091c4e10e592dc59ff8f0d4426d665a2fa",
+        "shortSha": "836b760",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:31:46Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/frequency/commit/836b76091c4e10e592dc59ff8f0d4426d665a2fa"
+      },
       "preview": ""
     },
     {
@@ -2500,7 +2914,16 @@
       "summary": "\ud83d\uddfa\ufe0f Ancient Map Explorer \u2014 Parchment canvas, D3.js, Express.js REST API",
       "createdAt": "2026-10-05",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:31:56Z",
       "stars": 0,
+      "commits": 32,
+      "latestCommit": {
+        "sha": "e192e1092c824f5ea6d79e419d6609d8adcab5d1",
+        "shortSha": "e192e10",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:31:52Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/cartographia/commit/e192e1092c824f5ea6d79e419d6609d8adcab5d1"
+      },
       "preview": ""
     },
     {
@@ -2513,7 +2936,16 @@
       "summary": "\ud83d\udd2e Liquid Crystal Product Showcase \u2014 CSS morphing, FastAPI, Vue3+Three.js",
       "createdAt": "2026-10-05",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:31:29Z",
       "stars": 0,
+      "commits": 54,
+      "latestCommit": {
+        "sha": "9b955d96b2fe085ca1bcfd289f7d2f7b30f3e695",
+        "shortSha": "9b955d9",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:31:26Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/morphic/commit/9b955d96b2fe085ca1bcfd289f7d2f7b30f3e695"
+      },
       "preview": "/previews/morphic.png"
     },
     {
@@ -2526,7 +2958,16 @@
       "summary": "\ud83c\udfac Cinematic Film Platform \u2014 Film grain FX, GSAP animations, Express.js API",
       "createdAt": "2026-10-05",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:32:02Z",
       "stars": 0,
+      "commits": 54,
+      "latestCommit": {
+        "sha": "fef5ee93f3864c2680b8898f708907598a6e5778",
+        "shortSha": "fef5ee9",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:31:59Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/directors-cut/commit/fef5ee93f3864c2680b8898f708907598a6e5778"
+      },
       "preview": ""
     },
     {
@@ -2539,7 +2980,16 @@
       "summary": "\ud83c\udf3f Living Ecosystem Website \u2014 Canvas animations, WebSocket, Node.js/Express",
       "createdAt": "2026-10-05",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:32:08Z",
       "stars": 0,
+      "commits": 54,
+      "latestCommit": {
+        "sha": "fe4a9911068bcfb27efb3091eef4e965454dd2ca",
+        "shortSha": "fe4a991",
+        "message": "ci(pages): automate GitHub Pages build and deploy",
+        "date": "2026-12-16T15:32:05Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/the-forest/commit/fe4a9911068bcfb27efb3091eef4e965454dd2ca"
+      },
       "preview": ""
     },
     {
@@ -2552,7 +3002,16 @@
       "summary": "insurance \u2014 built with HTML and hosted openly on GitHub.",
       "createdAt": "2026-10-05",
       "pushedAt": "2026-10-05",
+      "pushedIso": "2026-10-05T18:14:15Z",
       "stars": 0,
+      "commits": 11,
+      "latestCommit": {
+        "sha": "47eb1b6bad679d84eaf6e4587fc65d31d5e9612f",
+        "shortSha": "47eb1b6",
+        "message": "docs: complete README with architecture, API guide, and deployment in\u2026",
+        "date": "2026-10-05T18:14:42Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/insurance/commit/47eb1b6bad679d84eaf6e4587fc65d31d5e9612f"
+      },
       "preview": "/previews/insurance.png"
     },
     {
@@ -2565,7 +3024,16 @@
       "summary": "100% Private, Local Multilingual AI Best Friend Companion with English Cognitive Brain, Vector RAG & 3D Interactive Caf\u00e9 UI",
       "createdAt": "2026-10-04",
       "pushedAt": "2026-10-04",
+      "pushedIso": "2026-10-04T08:03:12Z",
       "stars": 0,
+      "commits": 34,
+      "latestCommit": {
+        "sha": "c404583881a459c978f863fd17ae18f4499e98c9",
+        "shortSha": "c404583",
+        "message": "feat(ui): add visual reference screenshot of caf\u00e9 interface",
+        "date": "2026-10-04T08:03:51Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/local-bestfriend-ai/commit/c404583881a459c978f863fd17ae18f4499e98c9"
+      },
       "preview": ""
     },
     {
@@ -2578,7 +3046,16 @@
       "summary": "Gargoyle's Keep: Soulwarden \u2014 3D gothic tower defense & battle arena deployed live with Three.js.",
       "createdAt": "2026-10-02",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:38:12Z",
       "stars": 0,
+      "commits": 15,
+      "latestCommit": {
+        "sha": "178ee66e6acb806b9f52e0e087e45880d9f7097d",
+        "shortSha": "178ee66",
+        "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
+        "date": "2026-12-16T15:38:10Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/3d-battel-game/commit/178ee66e6acb806b9f52e0e087e45880d9f7097d"
+      },
       "preview": "/previews/3d-battel-game.png"
     },
     {
@@ -2591,7 +3068,16 @@
       "summary": "hitashi-assistant \u2014 built with Python and hosted openly on GitHub.",
       "createdAt": "2026-10-01",
       "pushedAt": "2026-10-01",
+      "pushedIso": "2026-10-01T16:16:11Z",
       "stars": 0,
+      "commits": 49,
+      "latestCommit": {
+        "sha": "9a1118c65c5d7348fd5bbe2952c8126af3c56859",
+        "shortSha": "9a1118c",
+        "message": "docs: add comprehensive Hitasha documentation and feature guide",
+        "date": "2026-10-01T16:00:00Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/hitashi-assistant/commit/9a1118c65c5d7348fd5bbe2952c8126af3c56859"
+      },
       "preview": ""
     },
     {
@@ -2604,7 +3090,16 @@
       "summary": "canteen-menu \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-09-30",
       "pushedAt": "2026-09-30",
+      "pushedIso": "2026-09-30T18:15:15Z",
       "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "0af60ce7121b8c33158ae037de0f121bd866563f",
+        "shortSha": "0af60ce",
+        "message": "Add files via upload",
+        "date": "2026-09-30T18:15:11Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/canteen-menu/commit/0af60ce7121b8c33158ae037de0f121bd866563f"
+      },
       "preview": "/previews/canteen-menu.png"
     },
     {
@@ -2617,7 +3112,16 @@
       "summary": "AI Portfolio Hub with 4 multimodal projects",
       "createdAt": "2026-09-07",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:38:25Z",
       "stars": 0,
+      "commits": 5,
+      "latestCommit": {
+        "sha": "e360a759a857e668ed8e77348efab607d5013444",
+        "shortSha": "e360a75",
+        "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
+        "date": "2026-12-16T15:38:22Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/ai-portfolio-hub/commit/e360a759a857e668ed8e77348efab607d5013444"
+      },
       "preview": ""
     },
     {
@@ -2630,7 +3134,16 @@
       "summary": "Unified AI chat with text, voice and sketch input modes. Rich expandable response cards with syntax-highlighted code and diagrams.",
       "createdAt": "2026-09-07",
       "pushedAt": "2026-09-07",
+      "pushedIso": "2026-09-07T16:50:34Z",
       "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "e80e10d8ae0e57836a3acef25d64837e84020767",
+        "shortSha": "e80e10d",
+        "message": "feat: Initial commit - multimodal-conversational-hub (state-of-the-ar\u2026",
+        "date": "2026-09-07T16:40:08Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/multimodal-conversational-hub/commit/e80e10d8ae0e57836a3acef25d64837e84020767"
+      },
       "preview": "/previews/multimodal-conversational-hub.png"
     },
     {
@@ -2643,7 +3156,16 @@
       "summary": "Co-creative AI design assistant with canvas editor, draggable AI widget, 4 style presets (Glass/Neu/Brut/Gradient) and live CSS...",
       "createdAt": "2026-09-07",
       "pushedAt": "2026-09-07",
+      "pushedIso": "2026-09-07T16:50:29Z",
       "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "f79a21208b65f877f69b8307500516bfb4de1900",
+        "shortSha": "f79a212",
+        "message": "feat: Initial commit - ai-design-buddy (state-of-the-art AI UX project)",
+        "date": "2026-09-07T16:40:08Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/ai-design-buddy/commit/f79a21208b65f877f69b8307500516bfb4de1900"
+      },
       "preview": "/previews/ai-design-buddy.png"
     },
     {
@@ -2656,7 +3178,16 @@
       "summary": "Real-time emotion detection UI that morphs colors, gradients and themes based on facial expressions via webcam using face-api.js.",
       "createdAt": "2026-09-07",
       "pushedAt": "2026-09-07",
+      "pushedIso": "2026-09-07T16:50:22Z",
       "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "6a8eeea42413817c375a79317b7b0b068fe8ac20",
+        "shortSha": "6a8eeea",
+        "message": "feat: Initial commit - emotion-responsive-theme (state-of-the-art AI \u2026",
+        "date": "2026-09-07T16:40:07Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/emotion-responsive-theme/commit/6a8eeea42413817c375a79317b7b0b068fe8ac20"
+      },
       "preview": "/previews/emotion-responsive-theme.png"
     },
     {
@@ -2669,7 +3200,16 @@
       "summary": "AI-driven adaptive storytelling canvas - scene visualization, particle engine, voice narration, ambient sound. Glassmorphic dar...",
       "createdAt": "2026-09-07",
       "pushedAt": "2026-09-07",
+      "pushedIso": "2026-09-07T16:50:15Z",
       "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "74f16c2bb84a638bb8abc15388e1f01268ae0a04",
+        "shortSha": "74f16c2",
+        "message": "feat: Initial commit - ai-storytelling-canvas (state-of-the-art AI UX\u2026",
+        "date": "2026-09-07T16:40:07Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/ai-storytelling-canvas/commit/74f16c2bb84a638bb8abc15388e1f01268ae0a04"
+      },
       "preview": "/previews/ai-storytelling-canvas.png"
     },
     {
@@ -2682,7 +3222,16 @@
       "summary": "tech-showcase \u2014 built with CSS and hosted openly on GitHub.",
       "createdAt": "2026-09-06",
       "pushedAt": "2026-09-06",
+      "pushedIso": "2026-09-06T07:20:17Z",
       "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "1b4bea17a3860a6f4e479bbc86580e7ccdd33a54",
+        "shortSha": "1b4bea1",
+        "message": "Initial commit: Nexus Tech Showcase (All 4 projects interconnected)",
+        "date": "2026-09-06T07:15:28Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/tech-showcase/commit/1b4bea17a3860a6f4e479bbc86580e7ccdd33a54"
+      },
       "preview": "/previews/tech-showcase.png"
     },
     {
@@ -2695,7 +3244,16 @@
       "summary": "arrows-puzzle \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-09-06",
       "pushedAt": "2026-09-06",
+      "pushedIso": "2026-09-06T06:01:53Z",
       "stars": 0,
+      "commits": 4,
+      "latestCommit": {
+        "sha": "1c07be87619a6aadde83c779028df4dec92541c3",
+        "shortSha": "1c07be8",
+        "message": "Remove login gate to allow direct access",
+        "date": "2026-09-06T06:01:56Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/arrows-puzzle/commit/1c07be87619a6aadde83c779028df4dec92541c3"
+      },
       "preview": "/previews/arrows-puzzle.png"
     },
     {
@@ -2708,7 +3266,16 @@
       "summary": "modelforge \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-09-06",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:38:31Z",
       "stars": 0,
+      "commits": 5,
+      "latestCommit": {
+        "sha": "aaf24ecdaeebd581eb1f70bd870388ad8da09aaf",
+        "shortSha": "aaf24ec",
+        "message": "ci(pages): separate build and deploy jobs for reliable Pages artifact\u2026",
+        "date": "2026-12-16T15:38:28Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/modelforge/commit/aaf24ecdaeebd581eb1f70bd870388ad8da09aaf"
+      },
       "preview": ""
     },
     {
@@ -2721,7 +3288,16 @@
       "summary": "Wonderland \u2014 built with CSS and hosted openly on GitHub.",
       "createdAt": "2026-09-05",
       "pushedAt": "2026-09-06",
+      "pushedIso": "2026-09-06T06:02:01Z",
       "stars": 0,
+      "commits": 4,
+      "latestCommit": {
+        "sha": "66a018a83c27262b30a98f7a991eb87fb8bf4d7d",
+        "shortSha": "66a018a",
+        "message": "Remove login gate to allow direct access",
+        "date": "2026-09-06T06:02:03Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Wonderland/commit/66a018a83c27262b30a98f7a991eb87fb8bf4d7d"
+      },
       "preview": "/previews/Wonderland.png"
     },
     {
@@ -2734,7 +3310,16 @@
       "summary": "mobile-antigravity-pc \u2014 built with Web and hosted openly on GitHub.",
       "createdAt": "2026-05-30",
       "pushedAt": "2026-05-30",
+      "pushedIso": "2026-05-30T07:31:24Z",
       "stars": 0,
+      "commits": 2,
+      "latestCommit": {
+        "sha": "aeed7a003e7928d7e81edab35c3662f998207dbc",
+        "shortSha": "aeed7a0",
+        "message": "Create .gitpod.yml",
+        "date": "2026-05-30T07:31:24Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/mobile-antigravity-pc/commit/aeed7a003e7928d7e81edab35c3662f998207dbc"
+      },
       "preview": ""
     },
     {
@@ -2747,7 +3332,16 @@
       "summary": "Study-1 \u2014 built with HTML and hosted openly on GitHub.",
       "createdAt": "2026-04-29",
       "pushedAt": "2026-04-29",
+      "pushedIso": "2026-04-29T08:05:13Z",
       "stars": 0,
+      "commits": 3,
+      "latestCommit": {
+        "sha": "12ffef78d0d87694564490555d33f4c65bc1d381",
+        "shortSha": "12ffef7",
+        "message": "Create index.html",
+        "date": "2026-04-29T08:05:13Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Study-1/commit/12ffef78d0d87694564490555d33f4c65bc1d381"
+      },
       "preview": "/previews/Study-1.png"
     },
     {
@@ -2760,7 +3354,16 @@
       "summary": "Trio1-ai \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-04-03",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:39:46Z",
       "stars": 0,
+      "commits": 5,
+      "latestCommit": {
+        "sha": "ea924375ebef2fb22a7de6f2fd3423d4ec2441a7",
+        "shortSha": "ea92437",
+        "message": "fix(ui): complete truncated shadcn UI components for Vite build",
+        "date": "2026-12-16T15:39:43Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Trio1-ai/commit/ea924375ebef2fb22a7de6f2fd3423d4ec2441a7"
+      },
       "preview": ""
     },
     {
@@ -2773,7 +3376,16 @@
       "summary": "Trio ai",
       "createdAt": "2026-04-03",
       "pushedAt": "2026-12-16",
+      "pushedIso": "2026-12-16T15:39:51Z",
       "stars": 0,
+      "commits": 4,
+      "latestCommit": {
+        "sha": "08ff3f8892741b6007d9df190dd7148ae84809c1",
+        "shortSha": "08ff3f8",
+        "message": "fix(ui): complete truncated shadcn UI components for Vite build",
+        "date": "2026-12-16T15:39:48Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Trio-ai/commit/08ff3f8892741b6007d9df190dd7148ae84809c1"
+      },
       "preview": "/previews/Trio-ai.png"
     },
     {
@@ -2786,7 +3398,16 @@
       "summary": "Certi \u2014 built with HTML and hosted openly on GitHub.",
       "createdAt": "2026-03-13",
       "pushedAt": "2026-03-13",
+      "pushedIso": "2026-03-13T11:12:22Z",
       "stars": 0,
+      "commits": 6,
+      "latestCommit": {
+        "sha": "d4a7982a85f4ad4548febe02aed1d3b6eca60b2e",
+        "shortSha": "d4a7982",
+        "message": "Update index.html",
+        "date": "2026-03-13T11:12:22Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Certi/commit/d4a7982a85f4ad4548febe02aed1d3b6eca60b2e"
+      },
       "preview": "/previews/Certi.png"
     },
     {
@@ -2799,7 +3420,16 @@
       "summary": "try \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-02-28",
       "pushedAt": "2026-02-28",
+      "pushedIso": "2026-02-28T10:53:06Z",
       "stars": 0,
+      "commits": 5,
+      "latestCommit": {
+        "sha": "cf212dae229d51e9b813a3cce492e2ab1e15eb6c",
+        "shortSha": "cf212da",
+        "message": "Create ElasticButton.jsx",
+        "date": "2026-02-28T10:53:05Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/try/commit/cf212dae229d51e9b813a3cce492e2ab1e15eb6c"
+      },
       "preview": "/previews/try.png"
     },
     {
@@ -2812,7 +3442,16 @@
       "summary": "Slot-system- \u2014 built with JavaScript and hosted openly on GitHub.",
       "createdAt": "2026-02-26",
       "pushedAt": "2026-02-26",
+      "pushedIso": "2026-02-26T08:45:55Z",
       "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "655884c1bcfbc96b6f7237a40c8de6d30e9b919a",
+        "shortSha": "655884c",
+        "message": "Add files via upload",
+        "date": "2026-02-26T08:45:54Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Slot-system-/commit/655884c1bcfbc96b6f7237a40c8de6d30e9b919a"
+      },
       "preview": "/previews/Slot-system-.png"
     },
     {
@@ -2825,7 +3464,16 @@
       "summary": "Cng-and-ev-system- \u2014 built with HTML and hosted openly on GitHub.",
       "createdAt": "2026-02-26",
       "pushedAt": "2026-02-26",
+      "pushedIso": "2026-02-26T08:35:06Z",
       "stars": 0,
+      "commits": 15,
+      "latestCommit": {
+        "sha": "636381e1b0cdfbc0efabb5236ec5628c6b9ee09c",
+        "shortSha": "636381e",
+        "message": "Create style.css",
+        "date": "2026-02-26T08:35:05Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Cng-and-ev-system-/commit/636381e1b0cdfbc0efabb5236ec5628c6b9ee09c"
+      },
       "preview": ""
     },
     {
@@ -2838,7 +3486,16 @@
       "summary": "Portfolio- \u2014 built with HTML and hosted openly on GitHub.",
       "createdAt": "2026-02-16",
       "pushedAt": "2026-03-14",
+      "pushedIso": "2026-03-14T08:31:34Z",
       "stars": 0,
+      "commits": 23,
+      "latestCommit": {
+        "sha": "44ea65f98a2523681eca6b70d5fcf0a53d6f79d7",
+        "shortSha": "44ea65f",
+        "message": "Update index.html",
+        "date": "2026-03-14T08:31:34Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Portfolio-/commit/44ea65f98a2523681eca6b70d5fcf0a53d6f79d7"
+      },
       "preview": ""
     },
     {
@@ -2851,7 +3508,16 @@
       "summary": "Text-inage \u2014 built with HTML and hosted openly on GitHub.",
       "createdAt": "2026-02-16",
       "pushedAt": "2026-02-16",
+      "pushedIso": "2026-02-16T08:33:50Z",
       "stars": 0,
+      "commits": 3,
+      "latestCommit": {
+        "sha": "18e822173d4a6d91be8c5bc9e1999c5807c06694",
+        "shortSha": "18e8221",
+        "message": "Update index.html",
+        "date": "2026-02-16T08:33:50Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Text-inage/commit/18e822173d4a6d91be8c5bc9e1999c5807c06694"
+      },
       "preview": "/previews/Text-inage.png"
     },
     {
@@ -2864,7 +3530,16 @@
       "summary": "Pharama-guardian-ai \u2014 built with HTML and hosted openly on GitHub.",
       "createdAt": "2026-02-10",
       "pushedAt": "2026-02-10",
+      "pushedIso": "2026-02-10T07:04:18Z",
       "stars": 0,
+      "commits": 28,
+      "latestCommit": {
+        "sha": "987c68abc0a158ecfc0643227c21f9c8e9f375d2",
+        "shortSha": "987c68a",
+        "message": "Update index.html",
+        "date": "2026-02-10T07:04:18Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Pharama-guardian-ai/commit/987c68abc0a158ecfc0643227c21f9c8e9f375d2"
+      },
       "preview": "/previews/Pharama-guardian-ai.png"
     },
     {
@@ -2877,7 +3552,16 @@
       "summary": "Sarva ai",
       "createdAt": "2026-02-09",
       "pushedAt": "2026-02-09",
+      "pushedIso": "2026-02-09T13:32:31Z",
       "stars": 0,
+      "commits": 2,
+      "latestCommit": {
+        "sha": "8e57caf50bd319dc98e03864bf5e09e95b1930a9",
+        "shortSha": "8e57caf",
+        "message": "Update index.html",
+        "date": "2026-02-09T13:32:31Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Sarva-Ai/commit/8e57caf50bd319dc98e03864bf5e09e95b1930a9"
+      },
       "preview": "/previews/Sarva-Ai.png"
     },
     {
@@ -2890,7 +3574,16 @@
       "summary": "Qr-generator \u2014 built with HTML and hosted openly on GitHub.",
       "createdAt": "2026-02-08",
       "pushedAt": "2026-02-08",
+      "pushedIso": "2026-02-08T06:47:32Z",
       "stars": 0,
+      "commits": 2,
+      "latestCommit": {
+        "sha": "bca09da53fe1bd3760d56956e85b2eed6f839e35",
+        "shortSha": "bca09da",
+        "message": "Rename project to Sarwa QR Studio and update styles",
+        "date": "2026-02-08T06:47:32Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Qr-generator/commit/bca09da53fe1bd3760d56956e85b2eed6f839e35"
+      },
       "preview": "/previews/Qr-generator.png"
     },
     {
@@ -2903,7 +3596,16 @@
       "summary": "For bestu",
       "createdAt": "2026-02-08",
       "pushedAt": "2026-02-09",
+      "pushedIso": "2026-02-09T14:42:56Z",
       "stars": 0,
+      "commits": 24,
+      "latestCommit": {
+        "sha": "bc7305b14e05acc43dfd29da5c8cb26e2cdf8389",
+        "shortSha": "bc7305b",
+        "message": "Update index.html",
+        "date": "2026-02-09T14:42:56Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/Abhibeatu/commit/bc7305b14e05acc43dfd29da5c8cb26e2cdf8389"
+      },
       "preview": ""
     }
   ]

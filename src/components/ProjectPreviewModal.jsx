@@ -42,10 +42,15 @@ export default function ProjectPreviewModal({ repo, onClose }) {
         <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
           <div className="min-w-0 flex-1">
             <span className="dev-pill px-3 py-1 text-[10px] font-mono uppercase tracking-widest text-[#ff6b1a] inline-block mb-1.5">
-              {repo.category} · {repo.language} · {repo.createdAt}
+              {repo.category} · {repo.language}{typeof repo.commits === "number" && repo.commits > 0 ? ` · ${repo.commits} commits` : ""} · {repo.createdAt}
             </span>
             <h3 className="text-xl sm:text-2xl font-black text-white truncate">{repo.name}</h3>
             <p className="text-xs sm:text-sm text-white/65 mt-1">{repo.summary}</p>
+            {repo.latestCommit?.message && (
+              <p className="text-[11px] font-mono text-cyan-300/90 mt-1 truncate">
+                Latest commit ({repo.latestCommit.shortSha}): {repo.latestCommit.message}
+              </p>
+            )}
           </div>
 
           <div className="flex flex-wrap items-center gap-2">

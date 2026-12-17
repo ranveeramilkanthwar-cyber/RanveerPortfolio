@@ -16,7 +16,7 @@ gsap.registerPlugin(ScrollTrigger);
 const CATEGORIES = ["All", "Hardware & IoT", "AI & Vision", "3D & Games", "Web & Mobile"];
 
 function DeveloperHomeInner() {
-  const { data, liveSynced } = useLivePortfolioData();
+  const { data, liveSynced, syncing, refreshNow } = useLivePortfolioData();
   const [category, setCategory] = useState("All");
   const [previewRepo, setPreviewRepo] = useState(null);
   const [autoChat, setAutoChat] = useState(false);
@@ -127,12 +127,21 @@ function DeveloperHomeInner() {
                 <a href="#bunny-ai" className="dev-btn-ghost px-6 py-3 text-xs sm:text-sm uppercase tracking-wider">
                   Ask Assistant
                 </a>
-                <div className="flex items-center gap-4 pl-1 sm:pl-3 font-mono text-[11px] text-white/60">
+                <div className="flex flex-wrap items-center gap-3 sm:gap-4 pl-1 sm:pl-3 font-mono text-[11px] text-white/60">
                   <span><strong className="text-white">{data.stats.totalRepos}</strong> Repos</span>
                   <span>·</span>
-                  <span><strong className="text-[#ff6b1a]">{data.stats.totalContributions}</strong> Commits</span>
+                  <span><strong className="text-[#ff6b1a]">{data.stats.totalCommits ?? data.stats.totalContributions}</strong> Commits</span>
                   <span>·</span>
-                  <span className="text-cyan-300">{liveSynced ? "Synced Live" : "Auto-Sync"}</span>
+                  <span><strong className="text-emerald-400">{data.stats.totalContributions}</strong> Contributions</span>
+                  <span>·</span>
+                  <button
+                    type="button"
+                    onClick={refreshNow}
+                    className="text-cyan-300 hover:text-cyan-200 transition-colors cursor-pointer"
+                    title="Sync latest repos, commits, and contributions now"
+                  >
+                    {syncing ? "Syncing..." : liveSynced ? "Synced Live ↻" : "Auto-Sync ↻"}
+                  </button>
                 </div>
               </div>
             </div>
@@ -189,6 +198,45 @@ function DeveloperHomeInner() {
                 Browse Complete Repository Index ({data.repos.length}) ↗
               </Link>
             </div>
+
+            {data.recentCommits?.length > 0 && (
+              <div className="reveal-up mt-12 dev-glass p-5 sm:p-6">
+                <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+                  <div>
+                    <p className="font-mono text-[10px] text-cyan-300 tracking-[0.25em] uppercase font-bold">
+                      Live GitHub Pulse · Parallel Commit Feed
+                    </p>
+                    <h3 className="text-lg sm:text-xl font-black text-white mt-0.5">
+                      Latest Commits Across Repositories
+                    </h3>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={refreshNow}
+                    className="dev-btn-ghost px-3.5 py-1.5 text-[11px] font-mono uppercase tracking-wider"
+                  >
+                    {syncing ? "Refreshing..." : "Refresh Live ↻"}
+                  </button>
+                </div>
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+                  {data.recentCommits.slice(0, 6).map((c, idx) => (
+                    <a
+                      key={`${c.repo}-${c.sha || idx}`}
+                      href={c.url || `https://github.com/ranveeramilkanthwar-cyber/${c.repo}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-xl bg-white/[0.03] hover:bg-white/[0.07] border border-white/10 p-3.5 transition-colors flex flex-col justify-between gap-1.5"
+                    >
+                      <div className="flex items-center justify-between gap-2 text-[10px] font-mono">
+                        <span className="text-[#ff6b1a] font-bold truncate">{c.repo}</span>
+                        <span className="text-cyan-300 shrink-0">{c.shortSha || "commit"} · {(c.date || "").slice(0, 10)}</span>
+                      </div>
+                      <p className="text-xs text-white/80 line-clamp-1 font-medium">{c.message}</p>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </section>
 
@@ -198,6 +246,7 @@ function DeveloperHomeInner() {
             <div className="lg:col-span-7 reveal-up">
               <BunnyAssistant
                 liveRepos={data.repos}
+                liveStats={data.stats}
                 onOpenRepoPreview={openRepoByName}
                 autoFocus={autoChat}
               />
@@ -221,6 +270,14 @@ function DeveloperHomeInner() {
                 <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4">
                   <span className="block font-mono text-[10px] uppercase tracking-widest text-white/45">Public Repos</span>
                   <strong className="text-2xl font-black text-white">{data.stats.totalRepos}</strong>
+                </div>
+                <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4">
+                  <span className="block font-mono text-[10px] uppercase tracking-widest text-white/45">Total Commits</span>
+                  <strong className="text-2xl font-black text-cyan-300">{data.stats.totalCommits ?? data.stats.totalContributions}</strong>
+                </div>
+                <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4">
+                  <span className="block font-mono text-[10px] uppercase tracking-widest text-white/45">Contributions</span>
+                  <strong className="text-2xl font-black text-emerald-400">{data.stats.totalContributions}</strong>
                 </div>
                 <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-4">
                   <span className="block font-mono text-[10px] uppercase tracking-widest text-white/45">Longest Streak</span>

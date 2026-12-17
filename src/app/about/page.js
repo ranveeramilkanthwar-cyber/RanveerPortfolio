@@ -23,17 +23,21 @@ export default function AboutPage() {
             <strong className="text-white">ATmega328P Arduino hardware</strong> paired with Web Serial telemetry consoles.
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
+          <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 pt-2">
             <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 text-center">
               <strong className="text-3xl font-black text-white block">{data.stats.totalRepos}</strong>
               <span className="text-[11px] font-mono uppercase text-white/50">Public Repos</span>
+            </div>
+            <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 text-center">
+              <strong className="text-3xl font-black text-cyan-300 block">{data.stats.totalCommits ?? data.stats.totalContributions}</strong>
+              <span className="text-[11px] font-mono uppercase text-white/50">Total Commits</span>
             </div>
             <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 text-center">
               <strong className="text-3xl font-black text-[#ff6b1a] block">{data.stats.totalContributions}</strong>
               <span className="text-[11px] font-mono uppercase text-white/50">Contributions</span>
             </div>
             <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 text-center">
-              <strong className="text-3xl font-black text-cyan-300 block">{data.stats.longestStreak}d</strong>
+              <strong className="text-3xl font-black text-purple-300 block">{data.stats.longestStreak}d</strong>
               <span className="text-[11px] font-mono uppercase text-white/50">Longest Streak</span>
             </div>
             <div className="rounded-2xl bg-white/[0.04] border border-white/10 p-5 text-center">

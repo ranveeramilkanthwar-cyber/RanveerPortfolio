@@ -19,7 +19,7 @@ function pickCuteGirlVoice(bcp47) {
   return voices.find((v) => FEMALE_VOICE_HINTS.test(v.name)) || null;
 }
 
-export default function BunnyAssistant({ liveRepos = [], onOpenRepoPreview, autoFocus = false }) {
+export default function BunnyAssistant({ liveRepos = [], liveStats = null, onOpenRepoPreview, autoFocus = false }) {
   const [langCode, setLangCode] = useState("en");
   const [voiceOn, setVoiceOn] = useState(true);
   const [mood, setMood] = useState("wave");
@@ -83,7 +83,7 @@ export default function BunnyAssistant({ liveRepos = [], onOpenRepoPreview, auto
       const res = await fetch("/api/assistant", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: q, lang: langCode, liveRepos }),
+        body: JSON.stringify({ message: q, lang: langCode, liveRepos, liveStats }),
       });
       const data = await res.json();
       setMood(data.mood || "talk");

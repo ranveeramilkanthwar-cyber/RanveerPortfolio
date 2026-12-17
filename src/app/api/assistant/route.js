@@ -40,10 +40,10 @@ function hasWord(text, word) {
   return new RegExp(`\\b${escaped}\\b`, "i").test(text);
 }
 
-function matchQuery(qEn, reposList) {
+function matchQuery(qEn, reposList, liveStats = null) {
   const q = qEn.toLowerCase().trim();
   const o = model.owner;
-  const st = model.stats;
+  const st = liveStats || model.stats;
   const repos = reposList?.length ? reposList : model.repos;
 
   if (/^(hi+|hello+|hey+|namaste|namaskar|hola|bonjour|ciao|konnichiwa|annyeong|salam|yo+|sup)\b/.test(q)) {
@@ -157,19 +157,20 @@ function matchQuery(qEn, reposList) {
         text: `${o.name} builds with ${o.skills.slice(0, 10).join(", ")}.`,
       };
     }
-    if (/(streak|contribution|stats|how many repo)/.test(q)) {
+    if (/(streak|contribution|commit|stats|how many repo)/.test(q)) {
+      const commitsText = st.totalCommits ? `, ${st.totalCommits} commits across repositories,` : "";
       return {
         type: "answer",
         mood: "happy",
         label: "📊 Live Stats",
-        text: `${o.name} has ${repos.length} public repositories and ${st.totalContributions} contributions across ${st.activeDays} active days (longest streak: ${st.longestStreak} days, peak day: ${st.peakDay.contributionCount} commits on ${st.peakDay.date}).`,
+        text: `${o.name} has ${st.totalRepos || repos.length} public repositories${commitsText} and ${st.totalContributions} contributions across ${st.activeDays} active days (longest streak: ${st.longestStreak} days, peak day: ${st.peakDay.contributionCount} on ${st.peakDay.date}).`,
       };
     }
     return {
       type: "answer",
       mood: "happy",
       label: "✨ About Ranveer",
-      text: `${o.bio} He currently has ${repos.length} public repositories and ${st.totalContributions} GitHub contributions.`,
+      text: `${o.bio} He currently has ${st.totalRepos || repos.length} public repositories, ${st.totalCommits || st.totalContributions} commits, and ${st.totalContributions} GitHub contributions.`,
     };
   }
 
@@ -178,7 +179,7 @@ function matchQuery(qEn, reposList) {
 
 export async function POST(request) {
   try {
-    const { message, lang = "en", liveRepos = [] } = await request.json();
+    const { message, lang = "en", liveRepos = [], liveStats = null } = await request.json();
     const langObj = model.languages.find((l) => l.code === lang) || model.languages[0];
     const q = (message || "").trim();
     if (!q) {
@@ -186,7 +187,7 @@ export async function POST(request) {
     }
 
     const qEn = langObj.code !== "en" || /[^\x00-\x7F]/.test(q) ? await translateText(q, "en", "auto") : q;
-    const res = matchQuery(qEn, liveRepos);
+    const res = matchQuery(qEn, liveRepos, liveStats);
 
     if (res.type === "greeting") {
       return NextResponse.json({ reply: langObj.greeting, mood: res.mood, label: res.label });
