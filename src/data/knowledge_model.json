@@ -36,7 +36,7 @@
   "stats": {
     "totalRepos": 19,
     "totalCommits": 516,
-    "totalContributions": 1146,
+    "totalContributions": 1148,
     "activeDays": 51,
     "currentStreak": 3,
     "longestStreak": 8,
@@ -419,16 +419,16 @@
       "highlights": "Windows 10/11 Precision Touchpad edge and corner gesture controller built in C# 12 (.NET 8) and WPF, turning trackpad edges and corners into volume, brightness, keyboard backlight, relative media seek/track skip, and custom shortcut controls with glowing overlays.",
       "topics": [],
       "keywords": [
-        "c#",
+        "precision",
+        "wpf",
+        "csharp",
+        "gestures",
         "brinkpad",
         "touchpad",
+        "c#",
         "windows",
-        "gestures",
-        "csharp",
-        "dotnet",
-        "precision",
         "hud",
-        "wpf"
+        "dotnet"
       ]
     },
     {
@@ -446,13 +446,13 @@
       "highlights": "LetterStencil Studio: Convert any photo into a color-matched letter stencil (PNG, vector SVG & plain text)",
       "topics": [],
       "keywords": [
-        "stencil",
-        "typescript",
-        "full",
         "word",
         "image",
         "photo",
-        "to"
+        "stencil",
+        "to",
+        "full",
+        "typescript"
       ]
     },
     {
@@ -470,11 +470,11 @@
       "highlights": "Arduino UNO Resistorless Automatic Street Light (2-Wire LDR on A0 + PWM LED on ~9) with Interactive Web Serial Dashboard",
       "topics": [],
       "keywords": [
-        "css",
+        "street",
+        "arduino",
         "light",
         "automatic",
-        "arduino",
-        "street"
+        "css"
       ]
     },
     {
@@ -492,10 +492,10 @@
       "highlights": "Cyber-Hub Offline AI People Tracker, Dual-LED Gesture & Touch Sensor IoT Automation (YOLOv11 + Arduino Uno)",
       "topics": [],
       "keywords": [
-        "iot",
-        "tracker",
         "python",
-        "ppl"
+        "tracker",
+        "ppl",
+        "iot"
       ]
     },
     {
@@ -513,9 +513,9 @@
       "highlights": "AirWrite 3D: Translucent Desktop Glass Overlay, 24-D Hand Gesture MLP, Breath-to-Fog, 3D Physics & Phone Front-Cam Web Dashboard",
       "topics": [],
       "keywords": [
-        "write",
+        "python",
         "air",
-        "python"
+        "write"
       ]
     },
     {
@@ -533,20 +533,20 @@
       "highlights": "5-phase ATmega328P Arduino Uno controller (Pins D8 Red, D10 Yellow, D12 Green with 220-330 ohm resistors), zero dark-gap transitions, 11.5s cycle, 9600 baud Web Serial telemetry dashboard, wiring schematic, and timing waveform.",
       "topics": [],
       "keywords": [
-        "css",
-        "uno",
-        "light",
-        "d8",
-        "signal",
-        "serial",
-        "wiring",
-        "newest",
-        "traffic",
-        "d10",
         "latest",
-        "arduino",
+        "signal",
+        "traffic",
+        "wiring",
+        "d8",
+        "d10",
         "d12",
-        "led"
+        "led",
+        "arduino",
+        "light",
+        "serial",
+        "newest",
+        "css",
+        "uno"
       ]
     },
     {
@@ -564,17 +564,17 @@
       "highlights": "Cute original animated fluffy bunny companion across Chrome extension, Windows desktop overlay (bunny_overlay.py), and Android Kotlin APK that tracks daily Instagram time/Reels/Posts and reminds you to take healthy breaks.",
       "topics": [],
       "keywords": [
-        "extension",
-        "kotlin",
-        "mascot",
-        "bunny",
-        "break",
         "chrome",
         "installow",
-        "guardian",
+        "bunny",
+        "extension",
         "instagram",
         "android",
-        "guard"
+        "break",
+        "guard",
+        "mascot",
+        "guardian",
+        "kotlin"
       ]
     },
     {
@@ -592,18 +592,18 @@
       "highlights": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Google Meet, Microsoft Teams, and Windows Camera.",
       "topics": [],
       "keywords": [
-        "vanish",
-        "zoom",
-        "meeting",
-        "camera",
-        "teams",
         "javascript",
-        "invisible",
-        "meet",
+        "teams",
+        "meeting",
         "virtual",
+        "vanish",
+        "pinch",
+        "invisible",
+        "camera",
         "cam",
-        "directml",
-        "pinch"
+        "meet",
+        "zoom",
+        "directml"
       ]
     },
     {
@@ -622,14 +622,14 @@
       "topics": [],
       "keywords": [
         "gesture",
-        "webcam",
-        "air",
-        "120hz",
-        "mouse",
         "openvino",
-        "python",
         "cursor",
+        "webcam",
+        "120hz",
+        "python",
         "hand",
+        "mouse",
+        "air",
         "palm"
       ]
     },
@@ -648,14 +648,14 @@
       "highlights": "Real-time webcam pinch-line physics arcade game built with JavaScript and MediaPipe HandLandmarker.",
       "topics": [],
       "keywords": [
-        "kinetic",
-        "camera",
+        "javascript",
+        "drop",
         "game",
         "arcade",
-        "handlandmarker",
-        "javascript",
         "mediapipe",
-        "drop",
+        "camera",
+        "handlandmarker",
+        "kinetic",
         "pinch"
       ]
     },
@@ -674,17 +674,17 @@
       "highlights": "Modular Arduino Uno Smart Night Light using a 3-leg LDR light sensor, HC-SR501 PIR motion sensor, and safe 3V dual LEDs without external resistors.",
       "topics": [],
       "keywords": [
-        "sensor",
-        "light",
-        "hc-sr501",
-        "iiot",
-        "smart",
-        "ldr",
-        "pir",
-        "arduino",
         "c++",
         "night",
-        "motion"
+        "motion",
+        "arduino",
+        "light",
+        "smart",
+        "iiot",
+        "sensor",
+        "hc-sr501",
+        "pir",
+        "ldr"
       ]
     },
     {
@@ -702,15 +702,15 @@
       "highlights": "India Atlas minimalist cartographic distance estimation & kilometer guessing game in TypeScript.",
       "topics": [],
       "keywords": [
-        "atlas",
+        "distance",
+        "map",
         "quiz",
+        "india",
+        "atlas",
+        "game",
         "km",
         "typescript",
-        "game",
-        "distance",
-        "india",
-        "guess",
-        "map"
+        "guess"
       ]
     },
     {
@@ -728,9 +728,9 @@
       "highlights": "abot travel and its multi supplier optimisation",
       "topics": [],
       "keywords": [
-        "travel",
+        "suggest",
         "typescript",
-        "suggest"
+        "travel"
       ]
     },
     {
@@ -767,14 +767,14 @@
       "highlights": "Production-grade offline-first personal finance web & mobile PWA with spreadsheet sync.",
       "topics": [],
       "keywords": [
-        "css",
-        "finance",
         "spreadsheet",
         "sheetflow",
-        "budget",
         "pro",
-        "money",
-        "pwa"
+        "finance",
+        "pwa",
+        "budget",
+        "css",
+        "money"
       ]
     },
     {
@@ -792,13 +792,13 @@
       "highlights": "Fall Guys-style 3D physics obstacle course browser game built with Three.js & Cannon physics.",
       "topics": [],
       "keywords": [
+        "javascript",
         "fall guys",
         "cyberrun",
         "game",
-        "three.js",
-        "javascript",
+        "obstacle",
         "3d",
-        "obstacle"
+        "three.js"
       ]
     },
     {
@@ -817,8 +817,8 @@
       "topics": [],
       "keywords": [
         "python",
-        "foody",
-        "5"
+        "5",
+        "foody"
       ]
     },
     {
@@ -836,11 +836,11 @@
       "highlights": "Live 3D browser battle game hosted on Vercel using Three.js.",
       "topics": [],
       "keywords": [
+        "javascript",
         "arena",
         "battel",
         "game",
         "vercel",
-        "javascript",
         "battle",
         "3d"
       ]
@@ -860,8 +860,8 @@
       "highlights": "Trio ai",
       "topics": [],
       "keywords": [
-        "trio",
         "ai",
+        "trio",
         "javascript"
       ]
     }
