@@ -40,7 +40,7 @@ export default function ContactPage() {
             Get in <span className="ghost-orange">Touch</span>
           </h1>
           <p className="text-sm sm:text-base text-white/65 max-w-2xl mb-8">
-            Reach out for AI engineering, Three.js interactive web apps, full-stack development, or embedded Arduino systems.
+            Reach out for AI engineering, Three.js interactive web apps, full-stack development, or desktop security systems.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">

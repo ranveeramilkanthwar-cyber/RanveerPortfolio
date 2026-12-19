@@ -113,13 +113,13 @@ function matchQuery(qEn, reposList, liveStats = null) {
     };
   }
 
-  if (/(arduino|iot|iiot|hardware|sensor|traffic|night light)/.test(q)) {
-    const hw = repos.filter((r) => /arduino|iot|iiot|traffic|night|passkey|tracker/i.test(`${r.name} ${r.highlights || r.summary}`));
+  if (/(security|system|brinkpad|touchpad|desktop|windows|passkey|vault|encrypt)/.test(q)) {
+    const sys = repos.filter((r) => /brinkpad|passkey|craftclue|meeting-cam|mouse/i.test(`${r.name} ${r.highlights || r.summary}`));
     return {
       type: "answer",
       mood: "talk",
-      label: "⚡ Hardware & IoT",
-      text: `Ranveer builds Arduino and IoT projects including ${hw.slice(0, 4).map((r) => r.name).join(", ")}.`,
+      label: "🛡️ Systems & Security",
+      text: `Ranveer engineers systems and security software including ${sys.slice(0, 4).map((r) => r.name).join(", ")}.`,
     };
   }
   if (/(game|3d|three\.js|arcade|brick)/.test(q)) {
@@ -145,7 +145,7 @@ function matchQuery(qEn, reposList, liveStats = null) {
       type: "answer",
       mood: "happy",
       label: "🎓 IT Student Resume",
-      text: `${o.name} is an Information Technology (B.Tech / B.E. IT) student from India with ${st.totalRepos || repos.length} public repositories and ${st.totalCommits || st.totalContributions} commits across AI vision, Three.js 3D games, Next.js/React, and Arduino IoT. View or print his live resume at /resume.`,
+      text: `${o.name} is an Information Technology (B.Tech / B.E. IT) student from India with ${st.totalRepos || repos.length} public repositories and ${st.totalCommits || st.totalContributions} commits across AI vision, Three.js 3D games, Next.js/React, and Windows/security systems. View or print his live resume at /resume.`,
     };
   }
   if (/(ranv[ei]+r|रणवीर|रणबीर|रनवीर|प्रोजेक्ट|प्रकल्प|कौशल्य|who is|about you|who are you|skills|tech|stack|contact|email|portfolio|india|streak|contribution|repo|project|work)/.test(q)) {

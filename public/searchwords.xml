@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:search="http://www.google.com/schemas/sitemap-search/1.0">
   <metadata>
-    <title>Ranveer Amilkanthwar — IT Student, AI, 3D WebGL &amp; IoT Developer</title>
-    <description>Developer portfolio, interactive IT student resume, and open-source project showcase of Ranveer Amilkanthwar.</description>
+    <title>Ranveer Amilkanthwar — IT Student, AI, 3D WebGL &amp; Full-Stack Developer</title>
+    <description>Developer portfolio, interactive IT student resume, and open-source IT project showcase of Ranveer Amilkanthwar.</description>
     <keywords>
       <keyword>Ranveer Amilkanthwar</keyword>
       <keyword>Information Technology Student</keyword>
@@ -10,9 +10,8 @@
       <keyword>Next.js Developer</keyword>
       <keyword>React 19 Developer</keyword>
       <keyword>Three.js 3D WebGL</keyword>
+      <keyword>PyTorch CUDA Deep Learning</keyword>
       <keyword>MediaPipe OpenVINO DirectML AI</keyword>
-      <keyword>Arduino Uno IoT Engineer</keyword>
-      <keyword>Web Serial API Dashboard</keyword>
       <keyword>Full Stack Engineer India</keyword>
     </keywords>
   </metadata>

@@ -1,21 +1,21 @@
 {
   "username": "ranveeramilkanthwar-cyber",
-  "fetchedAt": "2026-12-19T16:29:26.075955+00:00",
+  "fetchedAt": "2026-12-19T18:03:43.055505+00:00",
   "automation": {
     "schedule": "Every 6 Hours (0 */6 * * *) + Real-Time Sync",
-    "lastAuditAt": "2026-12-19T16:29:26.075955+00:00",
-    "reposChecked": 19,
-    "livePagesCount": 15,
-    "totalCommits": 516,
-    "totalContributions": 1154,
-    "newestRepo": "brinkpad-windows-touchpad",
+    "lastAuditAt": "2026-12-19T18:03:43.055505+00:00",
+    "reposChecked": 18,
+    "livePagesCount": 13,
+    "totalCommits": 496,
+    "totalContributions": 1194,
+    "newestRepo": "craftclue",
     "healthStatus": "ALL_CHECKS_OPERATIONAL"
   },
   "stats": {
-    "totalRepos": 19,
-    "totalCommits": 516,
-    "totalContributions": 1154,
-    "commitContributions": 1084,
+    "totalRepos": 18,
+    "totalCommits": 496,
+    "totalContributions": 1194,
+    "commitContributions": 1123,
     "activeDays": 52,
     "currentStreak": 4,
     "longestStreak": 8,
@@ -26,20 +26,16 @@
     },
     "languages": [
       {
+        "name": "Python",
+        "count": 5
+      },
+      {
         "name": "JavaScript",
         "count": 5
       },
       {
         "name": "TypeScript",
         "count": 4
-      },
-      {
-        "name": "Python",
-        "count": 4
-      },
-      {
-        "name": "CSS",
-        "count": 3
       },
       {
         "name": "C#",
@@ -50,12 +46,28 @@
         "count": 1
       },
       {
-        "name": "C++",
+        "name": "CSS",
         "count": 1
       }
     ]
   },
   "recentCommits": [
+    {
+      "repo": "craftclue",
+      "sha": "af17925acc2eed64d4b9f76e7ddadbe4effb0009",
+      "shortSha": "af17925",
+      "message": "perf: stream temp sort to disk in build_clue_db.py",
+      "date": "2026-12-19T17:46:53Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/craftclue/commit/af17925acc2eed64d4b9f76e7ddadbe4effb0009"
+    },
+    {
+      "repo": "craftclue",
+      "sha": "732d11783a2114fee3e017a2a70904df9ec9043d",
+      "shortSha": "732d117",
+      "message": "feat: add vault.py",
+      "date": "2026-12-19T17:44:36Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/craftclue/commit/732d11783a2114fee3e017a2a70904df9ec9043d"
+    },
     {
       "repo": "brinkpad-windows-touchpad",
       "sha": "07468513ae6d27071ce528096c05e708179b9522",
@@ -73,14 +85,6 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad/commit/4d4dfcb65e64a59f627df0c57875c3d4c5288fec"
     },
     {
-      "repo": "arduino-street-automatic-light",
-      "sha": "3e1fe022c87cb4baad0bab504d5af1caad7aa0ea",
-      "shortSha": "3e1fe02",
-      "message": "ci(pages): auto-deploy ./dashboard to GitHub Pages",
-      "date": "2026-12-17T02:32:02Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-street-automatic-light/commit/3e1fe022c87cb4baad0bab504d5af1caad7aa0ea"
-    },
-    {
       "repo": "photo-to-word-full-stencil-image",
       "sha": "2f1569c62172b4676e00a0c9855881cc7da9e565",
       "shortSha": "2f1569c",
@@ -95,14 +99,6 @@
       "message": "docs: add comprehensive README with dashboard preview and workings",
       "date": "2026-12-17T02:27:22Z",
       "url": "https://github.com/ranveeramilkanthwar-cyber/photo-to-word-full-stencil-image/commit/a3673b172b93a6a55c63cbc801a37fc09e283a3f"
-    },
-    {
-      "repo": "arduino-street-automatic-light",
-      "sha": "fed9f610311655698b28d1cead9da9732d9338d7",
-      "shortSha": "fed9f61",
-      "message": "docs: add comprehensive GitHub README with visuals and quick-start guide",
-      "date": "2026-12-17T02:25:29Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-street-automatic-light/commit/fed9f610311655698b28d1cead9da9732d9338d7"
     },
     {
       "repo": "Trio-ai",
@@ -137,24 +133,24 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/Trio-ai/commit/90cc4f3591f387f1f86d91c1350d7aa21f11c8fa"
     },
     {
-      "repo": "ppl-tracker-iot",
-      "sha": "ddfc1cedd3f29b6310ad5453e90bf1ca11b22508",
-      "shortSha": "ddfc1ce",
-      "message": "docs(pages): add interactive hardware showcase and deploy to GitHub P\u2026",
-      "date": "2026-12-16T15:33:21Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/ppl-tracker-iot/commit/ddfc1cedd3f29b6310ad5453e90bf1ca11b22508"
-    },
-    {
       "repo": "Foody-5",
       "sha": "172b2bc60ca9f01d587d5c56db9e37612ea0d765",
       "shortSha": "172b2bc",
       "message": "ci(pages): automate GitHub Pages build and deploy",
       "date": "2026-12-16T15:31:19Z",
       "url": "https://github.com/ranveeramilkanthwar-cyber/Foody-5/commit/172b2bc60ca9f01d587d5c56db9e37612ea0d765"
+    },
+    {
+      "repo": "invisible-meeting-cam",
+      "sha": "5adcb888a86fb7f905366b849022dfe267df2a63",
+      "shortSha": "5adcb88",
+      "message": "ci(pages): automate GitHub Pages build and deploy",
+      "date": "2026-12-16T15:31:13Z",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/invisible-meeting-cam/commit/5adcb888a86fb7f905366b849022dfe267df2a63"
     }
   ],
   "calendar": {
-    "totalContributions": 1154,
+    "totalContributions": 1194,
     "weeks": [
       {
         "contributionDays": [
@@ -1802,12 +1798,12 @@
             "contributionLevel": "SECOND_QUARTILE"
           },
           {
-            "contributionCount": 30,
+            "contributionCount": 23,
             "date": "2026-10-05",
             "contributionLevel": "FIRST_QUARTILE"
           },
           {
-            "contributionCount": 22,
+            "contributionCount": 29,
             "date": "2026-10-06",
             "contributionLevel": "FIRST_QUARTILE"
           },
@@ -2217,9 +2213,9 @@
             "contributionLevel": "THIRD_QUARTILE"
           },
           {
-            "contributionCount": 5,
+            "contributionCount": 45,
             "date": "2026-12-19",
-            "contributionLevel": "FIRST_QUARTILE"
+            "contributionLevel": "SECOND_QUARTILE"
           }
         ]
       }
@@ -2227,12 +2223,34 @@
   },
   "repos": [
     {
+      "name": "craftclue",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/craftclue",
+      "homepage": "",
+      "dashboardUrl": "",
+      "language": "Python",
+      "category": "Systems & Security",
+      "summary": "Multi-field 4-8 letter clue Wordle studio backed by Encrypt-then-MAC vaults, O(1) SQLite buckets & PyTorch CUDA difficulty scor...",
+      "createdAt": "2026-12-19",
+      "pushedAt": "2026-12-19",
+      "pushedIso": "2026-12-19T17:46:53Z",
+      "stars": 0,
+      "commits": 38,
+      "latestCommit": {
+        "sha": "af17925acc2eed64d4b9f76e7ddadbe4effb0009",
+        "shortSha": "af17925",
+        "message": "perf: stream temp sort to disk in build_clue_db.py",
+        "date": "2026-12-19T17:46:53Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/craftclue/commit/af17925acc2eed64d4b9f76e7ddadbe4effb0009"
+      },
+      "preview": "/previews/craftclue.svg"
+    },
+    {
       "name": "brinkpad-windows-touchpad",
       "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad",
       "homepage": "",
       "dashboardUrl": "",
       "language": "C#",
-      "category": "Hardware & IoT",
+      "category": "Systems & Security",
       "summary": "Windows 10/11 Precision Touchpad edge & corner controller (HID 0x0D/0x05, WASAPI, DDC/CI, SMTC +/-10s, AES-256).",
       "createdAt": "2026-12-17",
       "pushedAt": "2026-12-17",
@@ -2271,50 +2289,6 @@
       "preview": ""
     },
     {
-      "name": "arduino-street-automatic-light",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-street-automatic-light",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/arduino-street-automatic-light/",
-      "dashboardUrl": "",
-      "language": "CSS",
-      "category": "Hardware & IoT",
-      "summary": "Arduino UNO Resistorless Automatic Street Light (2-Wire LDR on A0 + PWM LED on ~9) with Interactive Web Serial Dashboard",
-      "createdAt": "2026-12-17",
-      "pushedAt": "2026-12-17",
-      "pushedIso": "2026-12-17T02:32:05Z",
-      "stars": 0,
-      "commits": 13,
-      "latestCommit": {
-        "sha": "3e1fe022c87cb4baad0bab504d5af1caad7aa0ea",
-        "shortSha": "3e1fe02",
-        "message": "ci(pages): auto-deploy ./dashboard to GitHub Pages",
-        "date": "2026-12-17T02:32:02Z",
-        "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-street-automatic-light/commit/3e1fe022c87cb4baad0bab504d5af1caad7aa0ea"
-      },
-      "preview": ""
-    },
-    {
-      "name": "ppl-tracker-iot",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/ppl-tracker-iot",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/ppl-tracker-iot/",
-      "dashboardUrl": "",
-      "language": "Python",
-      "category": "Hardware & IoT",
-      "summary": "Cyber-Hub Offline AI People Tracker, YOLOv11n + MediaPipe gesture & Arduino Uno COM4 IoT automation.",
-      "createdAt": "2026-12-16",
-      "pushedAt": "2026-12-16",
-      "pushedIso": "2026-12-16T15:33:24Z",
-      "stars": 0,
-      "commits": 37,
-      "latestCommit": {
-        "sha": "ddfc1cedd3f29b6310ad5453e90bf1ca11b22508",
-        "shortSha": "ddfc1ce",
-        "message": "docs(pages): add interactive hardware showcase and deploy to GitHub P\u2026",
-        "date": "2026-12-16T15:33:21Z",
-        "url": "https://github.com/ranveeramilkanthwar-cyber/ppl-tracker-iot/commit/ddfc1cedd3f29b6310ad5453e90bf1ca11b22508"
-      },
-      "preview": ""
-    },
-    {
       "name": "air-write",
       "url": "https://github.com/ranveeramilkanthwar-cyber/air-write",
       "homepage": "",
@@ -2335,28 +2309,6 @@
         "url": "https://github.com/ranveeramilkanthwar-cyber/air-write/commit/955837bb3be72daa1a7503de203e22fb9f4725ae"
       },
       "preview": ""
-    },
-    {
-      "name": "arduino-traffic-light",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-traffic-light",
-      "homepage": "https://ranveeramilkanthwar-cyber.github.io/arduino-traffic-light/",
-      "dashboardUrl": "/dashboards/arduino-traffic-light/index.html",
-      "language": "CSS",
-      "category": "Hardware & IoT",
-      "summary": "Verified 5-phase Arduino Uno traffic signal controller with live Web Serial telemetry dashboard & wiring schematics.",
-      "createdAt": "2026-12-16",
-      "pushedAt": "2026-12-16",
-      "pushedIso": "2026-12-16T15:31:09Z",
-      "stars": 0,
-      "commits": 13,
-      "latestCommit": {
-        "sha": "1db78517d06783dd68facc07ff50c49341739c31",
-        "shortSha": "1db7851",
-        "message": "ci(pages): automate GitHub Pages build and deploy",
-        "date": "2026-12-16T15:31:06Z",
-        "url": "https://github.com/ranveeramilkanthwar-cyber/arduino-traffic-light/commit/1db78517d06783dd68facc07ff50c49341739c31"
-      },
-      "preview": "/previews/arduino-traffic-light.png"
     },
     {
       "name": "installow-bunny-guard",
@@ -2447,26 +2399,26 @@
       "preview": "/previews/kinetic-drop-camera-game.png"
     },
     {
-      "name": "smart-night-light-iiot",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/smart-night-light-iiot",
+      "name": "passkeys",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/passkeys",
       "homepage": "",
-      "dashboardUrl": "",
-      "language": "C++",
-      "category": "Hardware & IoT",
-      "summary": "Modular Arduino Uno Smart Night Light using LDR + HC-SR501 PIR motion detection and safe 3V dual LEDs.",
-      "createdAt": "2026-12-03",
-      "pushedAt": "2026-12-03",
-      "pushedIso": "2026-12-03T18:00:00Z",
+      "dashboardUrl": "/dashboards/passkeys/index.html",
+      "language": "Python",
+      "category": "Systems & Security",
+      "summary": "Offline fast AI USB cryptographic passkey assistant and mobile vault companion with unique 4-digit codes.",
+      "createdAt": "2026-12-01",
+      "pushedAt": "2026-12-01",
+      "pushedIso": "2026-12-01T07:01:53Z",
       "stars": 0,
-      "commits": 12,
+      "commits": 16,
       "latestCommit": {
-        "sha": "e513de5e0af4b057f86691abd90c4fb5539469a1",
-        "shortSha": "e513de5",
-        "message": "docs: add Dual LED Smart Night Light enhanced project report PDF",
-        "date": "2026-12-03T17:59:58Z",
-        "url": "https://github.com/ranveeramilkanthwar-cyber/smart-night-light-iiot/commit/e513de5e0af4b057f86691abd90c4fb5539469a1"
+        "sha": "86d9f2687c517bfae2e83c217076b428e9476548",
+        "shortSha": "86d9f26",
+        "message": "build: bundle demo vault JSON and offline mobile viewer",
+        "date": "2026-12-01T07:01:30Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/passkeys/commit/86d9f2687c517bfae2e83c217076b428e9476548"
       },
-      "preview": "/previews/smart-night-light-iiot.svg"
+      "preview": "/previews/passkeys.png"
     },
     {
       "name": "india-km-guess-game",
@@ -2489,6 +2441,28 @@
         "url": "https://github.com/ranveeramilkanthwar-cyber/india-km-guess-game/commit/6ba3cc7352fadc503af756b2236f9564da60cebf"
       },
       "preview": "/previews/india-km-guess-game.png"
+    },
+    {
+      "name": "NewNivaran",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/NewNivaran",
+      "homepage": "",
+      "dashboardUrl": "",
+      "language": "Web",
+      "category": "AI & Vision",
+      "summary": "Multilingual AI grievance officer (Marathi, Hindi, English) with 6-agent policy enforcement & delay prediction.",
+      "createdAt": "2026-11-20",
+      "pushedAt": "2026-11-20",
+      "pushedIso": "2026-11-20T09:58:55Z",
+      "stars": 0,
+      "commits": 1,
+      "latestCommit": {
+        "sha": "8181edd8bafb554ea7d3eb3a3cfaf11c6630ebbf",
+        "shortSha": "8181edd",
+        "message": "Initial commit",
+        "date": "2026-11-20T09:58:55Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/NewNivaran/commit/8181edd8bafb554ea7d3eb3a3cfaf11c6630ebbf"
+      },
+      "preview": "/previews/NewNivaran.svg"
     },
     {
       "name": "travel-suggest",

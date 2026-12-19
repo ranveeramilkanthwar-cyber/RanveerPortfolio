@@ -24,7 +24,7 @@ export const metadata = {
     template: "%s — Ranveer Amilkanthwar",
   },
   description:
-    "Portfolio & IT Student Resume of Ranveer Amilkanthwar — engineering AI vision systems, Three.js 3D experiences, full-stack web applications, and Arduino IIoT dashboards.",
+    "Portfolio & IT Student Resume of Ranveer Amilkanthwar — engineering AI vision systems, Three.js 3D experiences, full-stack web applications, and PyTorch ML tools.",
   openGraph: {
     type: "website",
     locale: "en_US",
@@ -32,7 +32,7 @@ export const metadata = {
     siteName: "Ranveer Amilkanthwar",
     title: "Ranveer Amilkanthwar — Creative Developer, AI & 3D Engineer",
     description:
-      "Explore interactive web apps, Three.js 3D experiences, computer vision pipelines, and hardware telemetry dashboards built by Ranveer.",
+      "Explore interactive web apps, Three.js 3D experiences, computer vision pipelines, and desktop systems built by Ranveer.",
     images: [{ url: "/photo/hero.webp", width: 1200, height: 675, alt: "Ranveer Portfolio" }],
   },
   icons: {

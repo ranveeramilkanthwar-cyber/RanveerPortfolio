@@ -5,11 +5,9 @@ import initialData from "@/data/portfolio-data.json";
 const USERNAME = "ranveeramilkanthwar-cyber";
 
 const CURATED_IMPORTANT_REPOS = new Set([
+  "craftclue",
   "brinkpad-windows-touchpad",
   "photo-to-word-full-stencil-image",
-  "arduino-street-automatic-light",
-  "ppl-tracker-iot",
-  "arduino-traffic-light",
   "invisible-meeting-cam",
   "kinetic-drop-camera-game",
   "3d-battel-game",
@@ -23,14 +21,15 @@ const CURATED_IMPORTANT_REPOS = new Set([
   "air-write",
   "air-mouse",
   "installow-bunny-guard",
-  "smart-night-light-iiot",
+  "NewNivaran",
+  "passkeys",
 ]);
 
 function categorizeRepo(name, lang, desc) {
   const text = `${name} ${lang || ""} ${desc || ""}`.toLowerCase();
-  if (/brinkpad|touchpad|arduino|iot|iiot|traffic|night-light|passkey|tracker|c\+\+|c#/.test(text)) return "Hardware & IoT";
+  if (/brinkpad|touchpad|passkey|security|vault|crypto|c\+\+|c#/.test(text)) return "Systems & Security";
   if (/3d|game|battel|cyberrun|kinetic|three|puzzle|guess|atlas/.test(text)) return "3D & Games";
-  if (/ai|cam|mouse|nivaran|foody|assistant|vision|python|pharma|sarva/.test(text)) return "AI & Vision";
+  if (/ai|cam|mouse|nivaran|foody|assistant|vision|python|pharma|sarva|craftclue|pytorch/.test(text)) return "AI & Vision";
   return "Web & Mobile";
 }
 

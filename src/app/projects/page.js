@@ -5,7 +5,7 @@ import ProjectCard from "@/components/ProjectCard";
 import ProjectPreviewModal from "@/components/ProjectPreviewModal";
 import { useLivePortfolioData } from "@/lib/github";
 
-const CATEGORIES = ["All", "Hardware & IoT", "AI & Vision", "3D & Games", "Web & Mobile"];
+const CATEGORIES = ["All", "Systems & Security", "AI & Vision", "3D & Games", "Web & Mobile"];
 
 export default function ProjectsPage() {
   const { data, liveSynced, syncing, refreshNow } = useLivePortfolioData();

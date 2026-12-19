@@ -20,18 +20,15 @@ DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
 PREVIEWS.mkdir(parents=True, exist_ok=True)
 
 SHORT_DESCRIPTIONS = {
+    "craftclue": "Multi-field 4-8 letter clue Wordle studio backed by Encrypt-then-MAC vaults, O(1) SQLite buckets & PyTorch CUDA difficulty scoring.",
     "brinkpad-windows-touchpad": "Windows 10/11 Precision Touchpad edge & corner controller (HID 0x0D/0x05, WASAPI, DDC/CI, SMTC +/-10s, AES-256).",
-    "arduino-traffic-light": "Verified 5-phase Arduino Uno traffic signal controller with live Web Serial telemetry dashboard & wiring schematics.",
     "installow-bunny-guard": "Cute bunny daily Instagram time-limit guardian with Reels/Posts counter across Chrome, Windows, and Android APK.",
     "invisible-meeting-cam": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera built for Zoom, Meet, Teams, and Windows Camera.",
     "air-mouse": "Camera Air Mouse powered by two-hand palm gestures, 120 Hz spring physics, and OpenVINO GPU acceleration.",
     "kinetic-drop-camera-game": "Real-time webcam pinch-line physics arcade game powered by MediaPipe HandLandmarker.",
-    "smart-night-light-iiot": "Modular Arduino Uno Smart Night Light using LDR + HC-SR501 PIR motion detection and safe 3V dual LEDs.",
-    "passkeys": "Offline fast AI USB hardware passkey assistant and mobile vault companion with unique 4-digit codes.",
-    "cyber-hub-iot-person-tracker": "100% offline AI person tracker with autonomous pan servo control and real-time IoT room telemetry HUD.",
+    "passkeys": "Offline fast AI USB cryptographic passkey assistant and mobile vault companion with unique 4-digit codes.",
     "india-km-guess-game": "Minimalist cartographic distance estimation & KM guessing game across Indian cities.",
     "india-atlas-quiz": "Interactive India Atlas geography quiz with Leaflet maps and smooth physics animations.",
-    "ppl-tracker-iot": "Cyber-Hub Offline AI People Tracker, YOLOv11n + MediaPipe gesture & Arduino Uno COM4 IoT automation.",
     "NewNivaran": "Multilingual AI grievance officer (Marathi, Hindi, English) with 6-agent policy enforcement & delay prediction.",
     "travel-suggest": "AI travel itinerary planner with multi-supplier route and fare optimization.",
     "sheetflow-pro": "Offline-first personal finance web & mobile app with live spreadsheet sync and analytics.",
@@ -41,7 +38,6 @@ SHORT_DESCRIPTIONS = {
 }
 
 BUNDLED_DASHBOARDS = {
-    "arduino-traffic-light": "/dashboards/arduino-traffic-light/index.html",
     "installow-bunny-guard": "/dashboards/installow-bunny-guard/index.html",
     "invisible-meeting-cam": "/dashboards/invisible-meeting-cam/index.html",
     "passkeys": "/dashboards/passkeys/index.html",
@@ -50,13 +46,11 @@ BUNDLED_DASHBOARDS = {
 # Verified dynamically during sync_portfolio.py instead of static exclusion
 STATIC_SKIP_404 = set()
 
-# Only showcase real, live-deployed or substantial engineered projects
+# Only showcase real, live-deployed or substantial IT / AI / 3D / Full-Stack software projects
 CURATED_IMPORTANT_REPOS = {
+    "craftclue",
     "brinkpad-windows-touchpad",
     "photo-to-word-full-stencil-image",
-    "arduino-street-automatic-light",
-    "ppl-tracker-iot",
-    "arduino-traffic-light",
     "invisible-meeting-cam",
     "kinetic-drop-camera-game",
     "3d-battel-game",
@@ -70,13 +64,13 @@ CURATED_IMPORTANT_REPOS = {
     "air-write",
     "air-mouse",
     "installow-bunny-guard",
-    "smart-night-light-iiot",
+    "NewNivaran",
+    "passkeys",
 }
 
 FALLBACK_SVG_CARDS = [
     ("air-mouse", "Camera Air Mouse", "OpenVINO GPU · 120 Hz", "Two-Hand Whole-Palm Air Control", "#08141c", "#0f2738", "#38bdf8"),
-    ("smart-night-light-iiot", "Smart Night Light IIoT", "Arduino Uno · PIR + LDR", "Auto Motion & Ambient Light Node", "#081a14", "#0f2e22", "#34d399"),
-    ("cyber-hub-iot-person-tracker", "Cyber-Hub IoT Tracker", "Offline AI · Pan Servo", "Person Tracking & Telemetry HUD", "#0b1120", "#172554", "#60a5fa"),
+    ("craftclue", "Craftclue Studio", "PyTorch CUDA · CCV1 Vault", "Multi-Field Clue Word Puzzle", "#1a1512", "#2f2620", "#dfa02c"),
     ("NewNivaran", "NewNivaran AI Agents", "6 Agents · Marathi/Hindi/EN", "Multilingual Civic Grievance AI", "#0a1612", "#132e24", "#10b981"),
 ]
 
@@ -113,11 +107,11 @@ def write_fallback_svgs() -> None:
 
 def categorize(name: str, lang: str, desc: str) -> str:
     text = f"{name} {lang} {desc}".lower()
-    if any(k in text for k in ("brinkpad", "touchpad", "arduino", "iot", "iiot", "traffic", "night-light", "passkey", "tracker", "c++", "c#")):
-        return "Hardware & IoT"
+    if any(k in text for k in ("brinkpad", "touchpad", "passkey", "security", "vault", "crypto", "c++", "c#")):
+        return "Systems & Security"
     if any(k in text for k in ("3d", "game", "battel", "cyberrun", "kinetic", "three", "puzzle", "guess", "atlas")):
         return "3D & Games"
-    if any(k in text for k in ("ai", "cam", "mouse", "nivaran", "foody", "assistant", "vision", "python", "pharma", "sarva")):
+    if any(k in text for k in ("ai", "cam", "mouse", "nivaran", "foody", "assistant", "vision", "python", "pharma", "sarva", "craftclue", "pytorch")):
         return "AI & Vision"
     return "Web & Mobile"
 

@@ -1,6 +1,6 @@
 # Ranveer Amilkanthwar — Full Developer & IT Student Profile (LLM Context)
 
-> Machine-readable profile for Ranveer Amilkanthwar — Information Technology (B.Tech / B.E. IT) student from India engineering real-time AI vision tools, 3D WebGL experiences, full-stack web apps, and Arduino IoT hardware dashboards.
+> Machine-readable profile for Ranveer Amilkanthwar — Information Technology (B.Tech / B.E. IT) student from India engineering real-time AI vision tools, 3D WebGL experiences, full-stack web apps, PyTorch ML pipelines, and encrypted systems software.
 
 ## Core Identity
 - **Name:** Ranveer Amilkanthwar
@@ -12,11 +12,11 @@
 - **Printable IT Resume:** https://ranveer-portfolio-mocha.vercel.app/resume
 
 ## Featured Open-Source Engineering Builds
-- **ppl-tracker-iot**: 100% offline AI people tracker & hand-finger controller pairing YOLOv11n + MediaPipe ONNX with Arduino Uno COM4 automation & 6s LED safety patterns.
+- **craftclue**: Multi-field 4–8 letter clue Wordle studio backed by Encrypt-then-MAC `CCV1` vaults, O(1) SQLite clue buckets, `scrypt` auth, and a PyTorch CUDA difficulty/domain predictor.
+- **brinkpad-windows-touchpad**: C#/.NET 8 WPF Precision Touchpad controller mapping Win32 HID edges to WASAPI audio, DDC/CI brightness, SMTC controls, and AES-256 encrypted backups.
 - **kinetic-drop-camera-game**: Multi-person webcam physics arcade built with MediaPipe HandLandmarker & PoseLandmarker on GitHub Pages.
 - **3d-battel-game**: *Gargoyle's Keep: Soulwarden* — 3D gothic tower defense built with Three.js & physics animations.
 - **CyberRun-Game / CyberRun3D-Final**: Three.js + Cannon-es 3D obstacle course games deployed live on GitHub Pages.
-- **arduino-traffic-light / arduino-street-automatic-light**: Arduino Uno hardware controllers paired with live Web Serial telemetry consoles.
 - **invisible-meeting-cam / air-mouse / air-write**: GPU/DirectML/OpenVINO real-time computer-vision desktop utilities.
 - **photo-to-word-full-stencil-image / Trio-ai / travel-suggest / wealthosco / sheetflow-pro**: Full-stack React, TypeScript & Vite interactive web applications.
 

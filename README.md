@@ -2,7 +2,7 @@
 
 # Ranveer Amilkanthwar — Developer Portfolio & Live GitHub Sync Hub
 
-**B.Tech / B.E. Information Technology (IT) Student · AI Vision, 3D WebGL, Full-Stack Web & Arduino IoT**
+**B.Tech / B.E. Information Technology (IT) Student · AI Vision, 3D WebGL, Full-Stack Web & Systems Software**
 
 Built with **Next.js 15 (App Router)** · **React 19** · **GSAP 3** · **Lenis** · **Tailwind CSS v4** · **GitHub Live Telemetry API**
 
@@ -17,7 +17,7 @@ Built with **Next.js 15 (App Router)** · **React 19** · **GSAP 3** · **Lenis*
 ## Core Capabilities
 - **Scroll-Synchronized Background Stage (`VideoScrub.jsx`):** Dual 60fps forward/reverse WebGL/video scrub stays synced top-to-bottom and bottom-to-top with Lenis smooth scroll.
 - **Real-Time + 6-Hour Automated GitHub Sync (`/api/github` & `.github/workflows/sync-portfolio.yml`):** Tracks public repos, exact branch commit counts, live push feeds, daily contribution streaks, AI model facts, and automated GitHub Pages deployment health every 6 hours (`0 */6 * * *`) and live on page focus.
-- **Interactive IT Student Resume (`/resume`):** Printable / Save-as-PDF IT student resume auto-populated with verified GitHub project metrics, tech stack, and embedded hardware/AI engineering highlights.
+- **Interactive IT Student Resume (`/resume`):** Printable / Save-as-PDF IT student resume auto-populated with verified GitHub project metrics, tech stack, and full-stack/AI engineering highlights.
 - **Funky Interactive Labs:** Neon Theme Switcher (Flame Orange / Cyber Cyan / Neon Purple / Emerald), `Ctrl+K` Live Command Terminal, Developer Quest Badges, 6-Hour Auto-Audit Health Dashboard, and 36-language Bunny AI Concierge.
 
 ## Links

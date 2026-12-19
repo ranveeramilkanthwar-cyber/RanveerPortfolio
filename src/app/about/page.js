@@ -15,13 +15,13 @@ export default function AboutPage() {
             B.TECH / B.E. INFORMATION TECHNOLOGY (IT) STUDENT
           </span>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Engineering Creative Tech Across <span className="ghost-orange">AI, 3D &amp; Hardware</span>.
+            Engineering Creative Tech Across <span className="ghost-orange">AI, 3D &amp; Full-Stack</span>.
           </h1>
           <p className="text-sm sm:text-base text-white/70 leading-relaxed max-w-3xl">
             I&apos;m <strong className="text-white">Ranveer Amilkanthwar</strong>, an Information Technology (IT) undergraduate based in India designing and shipping full-stack software, real-time{" "}
             <strong className="text-white">DirectML &amp; OpenVINO computer-vision systems</strong>,{" "}
             <strong className="text-white">Three.js WebGL interactive games</strong>, and{" "}
-            <strong className="text-white">ATmega328P Arduino hardware</strong> paired with Web Serial telemetry consoles.
+            <strong className="text-white">cryptographic web &amp; desktop utilities</strong> paired with live telemetry consoles.
           </p>
 
           <div className="grid grid-cols-2 sm:grid-cols-5 gap-4 pt-2">

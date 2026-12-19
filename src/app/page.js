@@ -13,7 +13,7 @@ import { useLivePortfolioData } from "@/lib/github";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const CATEGORIES = ["All", "Hardware & IoT", "AI & Vision", "3D & Games", "Web & Mobile"];
+const CATEGORIES = ["All", "Systems & Security", "AI & Vision", "3D & Games", "Web & Mobile"];
 
 function DeveloperHomeInner() {
   const { data, liveSynced, syncing, refreshNow } = useLivePortfolioData();
@@ -90,7 +90,7 @@ function DeveloperHomeInner() {
             <div className="max-w-4xl min-w-0">
               <p className="hero-kicker font-mono text-[10px] sm:text-xs text-[#ff6b1a] tracking-[0.2em] sm:tracking-[0.28em] uppercase font-bold mb-5 flex flex-wrap items-center gap-2.5">
                 <span className="w-2 h-2 rounded-full bg-[#ff6b1a] animate-pulse shrink-0" />
-                <span>B.Tech / B.E. IT Student · Creative Developer · AI, 3D &amp; IoT Engineer</span>
+                <span>B.Tech / B.E. IT Student · Creative Developer · AI, 3D &amp; Full-Stack Engineer</span>
               </p>
 
               <h1 className="font-black tracking-tighter leading-[0.84] mb-8 hero-clamp-text break-words">
@@ -107,13 +107,13 @@ function DeveloperHomeInner() {
               <div className="max-w-xl space-y-4">
                 <BlurText
                   animateOnMount
-                  text="I engineer *cinematic* web platforms, *autonomous* AI systems, *Three.js* 3D worlds, and *ATmega328P* hardware dashboards from architecture to production."
+                  text="I engineer *cinematic* web platforms, *autonomous* AI systems, *Three.js* 3D worlds, and *scalable* desktop &amp; ML pipelines from architecture to production."
                   delay={26}
                   className="text-base sm:text-lg text-white/80 font-medium leading-relaxed"
                 />
                 <BlurText
                   animateOnMount
-                  text="Powered by *Next.js*, *React*, *Python*, *OpenVINO*, *DirectML*, *Three.js*, *Kotlin*, and *Web Serial* — continuously synced across live deployments."
+                  text="Powered by *Next.js*, *React*, *Python*, *PyTorch*, *OpenVINO*, *DirectML*, *Three.js*, and *Kotlin* — continuously synced across live deployments."
                   delay={22}
                   className="text-xs sm:text-sm text-white/50 font-light leading-relaxed"
                 />
@@ -266,7 +266,7 @@ function DeveloperHomeInner() {
                       </span>
                     )}
                     <span className="px-2.5 py-1 rounded-full bg-purple-400/15 border border-purple-400/35 text-purple-300 font-bold">
-                      🤖 Edge AI + IoT Builder
+                      🤖 Edge AI + Systems Builder
                     </span>
                     <Link href="/resume" className="px-2.5 py-1 rounded-full bg-white/10 hover:bg-white/20 text-white font-bold">
                       ATS Resume
@@ -301,7 +301,7 @@ function DeveloperHomeInner() {
               </div>
 
               <p className="text-sm text-white/70 leading-relaxed">
-                From GPU/NPU real-time computer vision and offline biometric security utilities to WebGL physics games and embedded microcontroller hardware, every build is engineered end-to-end and verified cleanly.
+                From GPU/NPU real-time computer vision and offline biometric security utilities to WebGL physics games and full-stack Next.js platforms, every build is engineered end-to-end and verified cleanly.
               </p>
 
               <div className="grid grid-cols-2 gap-3">
@@ -329,8 +329,8 @@ function DeveloperHomeInner() {
                 </p>
                 <div className="flex flex-wrap gap-2">
                   {[
-                    "Next.js", "React 19", "Three.js", "TypeScript", "Python", "OpenVINO",
-                    "DirectML", "MediaPipe", "Arduino / C++", "Web Serial API", "Kotlin", "Tailwind CSS",
+                    "Next.js", "React 19", "Three.js", "TypeScript", "Python", "PyTorch",
+                    "OpenVINO", "DirectML", "MediaPipe", "C# / .NET", "Kotlin", "Tailwind CSS",
                   ].map((s) => (
                     <span key={s} className="dev-pill px-3 py-1 text-[11px] font-mono text-white/80">
                       {s}
@@ -352,7 +352,7 @@ function DeveloperHomeInner() {
               Let&apos;s <span className="ghost-orange">Connect</span>
             </h2>
             <p className="text-sm sm:text-base text-white/65 max-w-xl mx-auto mb-8">
-              Open to creative engineering collaborations, interactive AI products, WebGL interfaces, and embedded IoT builds.
+              Open to creative engineering collaborations, interactive AI products, WebGL interfaces, and full-stack software builds.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <a

@@ -1,4 +1,4 @@
-# Ranveer Amilkanthwar — IT Student · AI, 3D WebGL & IoT Developer
+# Ranveer Amilkanthwar — IT Student · AI, 3D WebGL & Full-Stack Developer
 
 > Live Portfolio: https://ranveer-portfolio-mocha.vercel.app
 > GitHub: https://github.com/ranveeramilkanthwar-cyber
@@ -7,17 +7,16 @@
 
 ## Identity
 - Name: Ranveer Amilkanthwar
-- Role: Information Technology (B.Tech / B.E. IT) Student & Full-Stack / AI / IoT Engineer
+- Role: Information Technology (B.Tech / B.E. IT) Student & Full-Stack / AI / Systems Engineer
 - Location: India
 - GitHub: https://github.com/ranveeramilkanthwar-cyber
 - Portfolio Hub: https://ranveeramilkanthwar-cyber.github.io/ranveeramilkanthwar-cyber/
 
 ## Core Technical Domains
-- AI & Computer Vision: OpenVINO, DirectML, MediaPipe HandLandmarker/PoseLandmarker, YOLOv11n, OpenCV
-- Web & Frontend: Next.js, React 19, TypeScript, Tailwind CSS, GSAP, Lenis, Vite
+- AI & Machine Learning: PyTorch CUDA, OpenVINO, DirectML, MediaPipe HandLandmarker/PoseLandmarker, YOLOv11n, OpenCV
+- Web & Frontend: Next.js, React 19, TypeScript, Tailwind CSS, GSAP, Lenis, Vite, SQLite WAL
 - 3D & Interactive Games: Three.js, Cannon-es, WebGL shaders, browser physics games
-- Embedded & Hardware IIoT: Arduino Uno (ATmega328P), Web Serial API, relays, PIR/LDR/touch sensors, pan-tilt servos
-- Mobile & Desktop: Kotlin (Android), Electron/Python automation, Chrome Extensions
+- Systems & Security: C#/.NET 8, Win32 HID, WASAPI, scrypt/HMAC cryptography, browser extensions & Kotlin (Android)
 
 ## Routes
 - Home Overview: https://ranveer-portfolio-mocha.vercel.app/

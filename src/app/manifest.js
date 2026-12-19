@@ -2,7 +2,7 @@ export default function manifest() {
   return {
     name: "Ranveer Amilkanthwar — Developer Portfolio",
     short_name: "Ranveer",
-    description: "Creative Developer & UI Engineer building AI tools, 3D games, and Arduino IoT hardware.",
+    description: "Creative Developer & IT Engineer building AI tools, 3D games, and full-stack web platforms.",
     start_url: "/",
     display: "standalone",
     background_color: "#eef4ff",
