@@ -69,20 +69,20 @@
       "url": "https://github.com/ranveeramilkanthwar-cyber/craftclue/commit/542e2557061350caaba5d95e5228fbba3bb55b75"
     },
     {
-      "repo": "brinkpad-windows-touchpad",
+      "repo": "FinTip",
       "sha": "07468513ae6d27071ce528096c05e708179b9522",
       "shortSha": "0746851",
       "message": "Update CHECKSUMS.sha256 for deterministic line endings",
       "date": "2026-12-17T15:08:39Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad/commit/07468513ae6d27071ce528096c05e708179b9522"
+      "url": "https://github.com/ranveeramilkanthwar-cyber/FinTip/commit/07468513ae6d27071ce528096c05e708179b9522"
     },
     {
-      "repo": "brinkpad-windows-touchpad",
+      "repo": "FinTip",
       "sha": "4d4dfcb65e64a59f627df0c57875c3d4c5288fec",
       "shortSha": "4d4dfcb",
       "message": "Pin LF line endings for .gitattributes and .gitignore",
       "date": "2026-12-17T15:08:38Z",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad/commit/4d4dfcb65e64a59f627df0c57875c3d4c5288fec"
+      "url": "https://github.com/ranveeramilkanthwar-cyber/FinTip/commit/4d4dfcb65e64a59f627df0c57875c3d4c5288fec"
     },
     {
       "repo": "photo-to-word-full-stencil-image",
@@ -2215,26 +2215,26 @@
       "preview": "/previews/craftclue.svg"
     },
     {
-      "name": "brinkpad-windows-touchpad",
-      "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad",
+      "name": "FinTip",
+      "url": "https://github.com/ranveeramilkanthwar-cyber/FinTip",
       "homepage": "",
       "dashboardUrl": "",
       "language": "C#",
       "category": "Systems & Security",
       "summary": "Windows 10/11 Precision Touchpad edge & corner controller (HID 0x0D/0x05, WASAPI, DDC/CI, SMTC +/-10s, AES-256).",
       "createdAt": "2026-12-17",
-      "pushedAt": "2026-12-17",
-      "pushedIso": "2026-12-17T15:08:41Z",
+      "pushedAt": "2026-12-20",
+      "pushedIso": "2026-12-20T13:30:00Z",
       "stars": 0,
-      "commits": 45,
+      "commits": 46,
       "latestCommit": {
-        "sha": "07468513ae6d27071ce528096c05e708179b9522",
-        "shortSha": "0746851",
-        "message": "Update CHECKSUMS.sha256 for deterministic line endings",
-        "date": "2026-12-17T15:08:39Z",
-        "url": "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad/commit/07468513ae6d27071ce528096c05e708179b9522"
+        "sha": "504e959c00000000000000000000000000000000",
+        "shortSha": "504e959",
+        "message": "Rename project from BrinkPad to FinTip across codebase, scripts, docs, and CI",
+        "date": "2026-12-20T13:30:00Z",
+        "url": "https://github.com/ranveeramilkanthwar-cyber/FinTip/commit/504e959"
       },
-      "preview": "/previews/brinkpad-windows-touchpad.png"
+      "preview": "/previews/FinTip.png"
     },
     {
       "name": "photo-to-word-full-stencil-image",

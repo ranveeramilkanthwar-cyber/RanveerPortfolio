@@ -21,7 +21,7 @@ PREVIEWS.mkdir(parents=True, exist_ok=True)
 
 SHORT_DESCRIPTIONS = {
     "craftclue": "Multi-field 4-8 letter clue Wordle studio backed by Encrypt-then-MAC vaults, O(1) SQLite buckets & PyTorch CUDA difficulty scoring.",
-    "brinkpad-windows-touchpad": "Windows 10/11 Precision Touchpad edge & corner controller (HID 0x0D/0x05, WASAPI, DDC/CI, SMTC +/-10s, AES-256).",
+    "FinTip": "Windows 10/11 Precision Touchpad edge & corner controller (HID 0x0D/0x05, WASAPI, DDC/CI, SMTC +/-10s, AES-256).",
     "installow-bunny-guard": "Cute bunny daily Instagram time-limit guardian with Reels/Posts counter across Chrome, Windows, and Android APK.",
     "invisible-meeting-cam": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera built for Zoom, Meet, Teams, and Windows Camera.",
     "air-mouse": "Camera Air Mouse powered by two-hand palm gestures, 120 Hz spring physics, and OpenVINO GPU acceleration.",
@@ -49,7 +49,7 @@ STATIC_SKIP_404 = set()
 # Only showcase real, live-deployed or substantial IT / AI / 3D / Full-Stack software projects
 CURATED_IMPORTANT_REPOS = {
     "craftclue",
-    "brinkpad-windows-touchpad",
+    "FinTip",
     "photo-to-word-full-stencil-image",
     "invisible-meeting-cam",
     "kinetic-drop-camera-game",
@@ -107,7 +107,7 @@ def write_fallback_svgs() -> None:
 
 def categorize(name: str, lang: str, desc: str) -> str:
     text = f"{name} {lang} {desc}".lower()
-    if any(k in text for k in ("brinkpad", "touchpad", "passkey", "security", "vault", "crypto", "c++", "c#")):
+    if any(k in text for k in ("fintip", "touchpad", "passkey", "security", "vault", "crypto", "c++", "c#")):
         return "Systems & Security"
     if any(k in text for k in ("3d", "game", "battel", "cyberrun", "kinetic", "three", "puzzle", "guess", "atlas")):
         return "3D & Games"

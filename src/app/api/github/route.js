@@ -8,7 +8,7 @@ const CACHE_TTL_MS = 25_000;
 
 const CURATED_IMPORTANT_REPOS = new Set([
   "craftclue",
-  "brinkpad-windows-touchpad",
+  "FinTip",
   "photo-to-word-full-stencil-image",
   "invisible-meeting-cam",
   "kinetic-drop-camera-game",
@@ -32,7 +32,7 @@ let cachedAt = 0;
 
 function categorizeRepo(name, lang, desc) {
   const text = `${name} ${lang || ""} ${desc || ""}`.toLowerCase();
-  if (/brinkpad|touchpad|passkey|security|vault|crypto|c\+\+|c#/.test(text)) return "Systems & Security";
+  if (/fintip|touchpad|passkey|security|vault|crypto|c\+\+|c#/.test(text)) return "Systems & Security";
   if (/3d|game|battel|cyberrun|kinetic|three|puzzle|guess|atlas/.test(text)) return "3D & Games";
   if (/ai|cam|mouse|nivaran|foody|assistant|vision|python|pharma|sarva|craftclue|pytorch/.test(text)) return "AI & Vision";
   return "Web & Mobile";

@@ -113,8 +113,8 @@ function matchQuery(qEn, reposList, liveStats = null) {
     };
   }
 
-  if (/(security|system|brinkpad|touchpad|desktop|windows|passkey|vault|encrypt)/.test(q)) {
-    const sys = repos.filter((r) => /brinkpad|passkey|craftclue|meeting-cam|mouse/i.test(`${r.name} ${r.highlights || r.summary}`));
+  if (/(security|system|fintip|touchpad|desktop|windows|passkey|vault|encrypt)/.test(q)) {
+    const sys = repos.filter((r) => /fintip|passkey|craftclue|meeting-cam|mouse/i.test(`${r.name} ${r.highlights || r.summary}`));
     return {
       type: "answer",
       mood: "talk",

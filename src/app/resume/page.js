@@ -21,7 +21,7 @@ Craftclue — Multi-Field Word Puzzle Studio & CUDA ML Pipeline | Python, PyTorc
 - Built an encrypted 4–8 letter multi-domain word puzzle studio serving millions of O(1) indexed clues across 20 fields in low-RAM SQLite WAL buckets.
 - Implemented server-authoritative encrypted rounds, scrypt accounts, HMAC-IP guest memory, and dual-head PyTorch CUDA difficulty/domain prediction.
 
-BrinkPad — Windows Precision Touchpad Controller | C#, WPF, Win32 HID, WASAPI, AES-256
+FinTip — Windows Precision Touchpad Controller | C#, WPF, Win32 HID, WASAPI, AES-256
 - Built a portable Windows 10/11 system tray controller ingesting low-level Precision Touchpad HID reports (0x0D/0x05) to map outer trackpad edges and corners to system controls without interrupting normal cursor motion.
 - Implemented active Core Audio WASAPI endpoint tracking, WMI + external monitor DDC/CI brightness control, Windows SMTC 10-second timeline seeking, AES-256-CBC + HMAC-SHA256 encrypted configuration backups, and automated CI unit tests.
 
@@ -70,10 +70,10 @@ const PROJECTS = [
     ],
   },
   {
-    title: "BrinkPad — Windows Precision Touchpad Controller",
+    title: "FinTip — Windows Precision Touchpad Controller",
     stack: "C#, WPF, Win32 HID, WASAPI, DDC/CI, AES-256",
     linkLabel: "Source",
-    linkHref: "https://github.com/ranveeramilkanthwar-cyber/brinkpad-windows-touchpad",
+    linkHref: "https://github.com/ranveeramilkanthwar-cyber/FinTip",
     bullets: [
       "Built a portable Windows 10/11 system tray controller reading low-level Precision Touchpad HID reports (0x0D/0x05) to map outer trackpad edges and corners to system controls without interrupting cursor motion.",
       "Implemented active WASAPI Core Audio endpoint tracking, WMI + external monitor DDC/CI brightness control, Windows SMTC 10-second timeline seeking, AES-256-CBC + HMAC-SHA256 encrypted backups, and 18 automated unit tests.",

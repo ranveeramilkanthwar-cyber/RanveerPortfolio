@@ -13,7 +13,7 @@
 
 ## Featured Open-Source Engineering Builds
 - **craftclue**: Multi-field 4–8 letter clue Wordle studio backed by Encrypt-then-MAC `CCV1` vaults, O(1) SQLite clue buckets, `scrypt` auth, and a PyTorch CUDA difficulty/domain predictor.
-- **brinkpad-windows-touchpad**: C#/.NET 8 WPF Precision Touchpad controller mapping Win32 HID edges to WASAPI audio, DDC/CI brightness, SMTC controls, and AES-256 encrypted backups.
+- **FinTip**: C#/.NET Framework 4.8 WPF Precision Touchpad controller mapping Win32 HID edges to WASAPI audio, DDC/CI brightness, SMTC controls, and AES-256 encrypted backups.
 - **kinetic-drop-camera-game**: Multi-person webcam physics arcade built with MediaPipe HandLandmarker & PoseLandmarker on GitHub Pages.
 - **3d-battel-game**: *Gargoyle's Keep: Soulwarden* — 3D gothic tower defense built with Three.js & physics animations.
 - **CyberRun-Game / CyberRun3D-Final**: Three.js + Cannon-es 3D obstacle course games deployed live on GitHub Pages.
