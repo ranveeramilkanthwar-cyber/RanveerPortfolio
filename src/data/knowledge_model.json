@@ -36,10 +36,10 @@
   "stats": {
     "totalRepos": 18,
     "totalCommits": 628,
-    "totalContributions": 1359,
-    "activeDays": 56,
-    "currentStreak": 8,
-    "longestStreak": 8,
+    "totalContributions": 1361,
+    "activeDays": 57,
+    "currentStreak": 9,
+    "longestStreak": 9,
     "peakDay": {
       "contributionCount": 134,
       "date": "2026-12-16",
@@ -415,17 +415,17 @@
       "highlights": "Multi-field 4-8 letter clue Wordle web studio featuring Encrypt-then-MAC CCV1 starter vaults, server-authoritative encrypted rounds, O(1) SQLite clue buckets, scrypt auth, and a PyTorch CUDA difficulty/domain predictor.",
       "topics": [],
       "keywords": [
-        "craftclue",
         "latest",
-        "wordle",
         "python",
+        "wordle",
         "vault",
-        "newest",
-        "encrypted",
-        "cuda",
         "clue",
         "sqlite",
-        "pytorch"
+        "encrypted",
+        "newest",
+        "pytorch",
+        "craftclue",
+        "cuda"
       ]
     },
     {
@@ -443,16 +443,16 @@
       "highlights": "Windows 10/11 Precision Touchpad edge and corner gesture controller built in C# (.NET Framework 4.8) and WPF, turning trackpad edges and corners into volume, brightness, keyboard backlight, relative media seek/track skip, and custom shortcut controls with glowing overlays.",
       "topics": [],
       "keywords": [
+        "touchpad",
+        "dotnet",
+        "hud",
+        "csharp",
         "gestures",
+        "windows",
         "precision",
         "wpf",
-        "touchpad",
-        "hud",
         "c#",
-        "dotnet",
-        "fintip",
-        "windows",
-        "csharp"
+        "fintip"
       ]
     },
     {
@@ -471,12 +471,12 @@
       "topics": [],
       "keywords": [
         "full",
+        "typescript",
         "stencil",
-        "photo",
         "word",
-        "to",
         "image",
-        "typescript"
+        "photo",
+        "to"
       ]
     },
     {
@@ -495,8 +495,8 @@
       "topics": [],
       "keywords": [
         "air",
-        "python",
-        "write"
+        "write",
+        "python"
       ]
     },
     {
@@ -514,17 +514,17 @@
       "highlights": "Cute original animated fluffy bunny companion across Chrome extension, Windows desktop overlay (bunny_overlay.py), and Android Kotlin APK that tracks daily Instagram time/Reels/Posts and reminds you to take healthy breaks.",
       "topics": [],
       "keywords": [
-        "guardian",
-        "kotlin",
-        "mascot",
-        "instagram",
         "chrome",
+        "kotlin",
+        "instagram",
+        "android",
         "bunny",
+        "extension",
         "guard",
         "break",
-        "android",
         "installow",
-        "extension"
+        "guardian",
+        "mascot"
       ]
     },
     {
@@ -543,17 +543,17 @@
       "topics": [],
       "keywords": [
         "meeting",
-        "virtual",
-        "invisible",
-        "zoom",
-        "cam",
-        "camera",
-        "javascript",
-        "vanish",
         "meet",
-        "directml",
+        "vanish",
+        "javascript",
+        "camera",
         "teams",
-        "pinch"
+        "zoom",
+        "virtual",
+        "pinch",
+        "invisible",
+        "cam",
+        "directml"
       ]
     },
     {
@@ -571,16 +571,16 @@
       "highlights": "Real-time webcam Air Mouse with two-hand whole-palm gestures, 120 Hz spring physics cursor smoothing, and Intel OpenVINO GPU acceleration.",
       "topics": [],
       "keywords": [
-        "120hz",
-        "cursor",
         "python",
         "mouse",
+        "120hz",
         "hand",
-        "air",
         "palm",
-        "openvino",
+        "webcam",
+        "air",
         "gesture",
-        "webcam"
+        "openvino",
+        "cursor"
       ]
     },
     {
@@ -598,15 +598,15 @@
       "highlights": "Real-time webcam pinch-line physics arcade game built with JavaScript and MediaPipe HandLandmarker.",
       "topics": [],
       "keywords": [
-        "kinetic",
-        "drop",
         "arcade",
-        "camera",
         "javascript",
+        "camera",
         "handlandmarker",
-        "pinch",
         "mediapipe",
-        "game"
+        "kinetic",
+        "pinch",
+        "game",
+        "drop"
       ]
     },
     {
@@ -624,14 +624,14 @@
       "highlights": "Offline fast AI cryptographic passkey assistant and mobile vault companion generating unique 4-digit security codes.",
       "topics": [],
       "keywords": [
-        "auth",
         "python",
         "vault",
-        "passkeys",
         "4-digit",
         "passkey",
+        "passkeys",
+        "crypto",
         "security",
-        "crypto"
+        "auth"
       ]
     },
     {
@@ -649,15 +649,15 @@
       "highlights": "India Atlas minimalist cartographic distance estimation & kilometer guessing game in TypeScript.",
       "topics": [],
       "keywords": [
-        "quiz",
-        "atlas",
         "distance",
-        "india",
-        "km",
-        "guess",
-        "map",
         "typescript",
-        "game"
+        "km",
+        "quiz",
+        "india",
+        "atlas",
+        "game",
+        "guess",
+        "map"
       ]
     },
     {
@@ -675,14 +675,14 @@
       "highlights": "6-agent AI civic grievance officer supporting Marathi, Hindi, English, and more — enforces policy, groups duplicates, predicts delays, and keeps humans in control.",
       "topics": [],
       "keywords": [
+        "marathi",
+        "hindi",
+        "civic",
+        "web",
         "newnivaran",
         "agents",
-        "hindi",
-        "nivaran",
-        "civic",
-        "marathi",
-        "web",
-        "grievance"
+        "grievance",
+        "nivaran"
       ]
     },
     {
@@ -700,8 +700,8 @@
       "highlights": "abot travel and its multi supplier optimisation",
       "topics": [],
       "keywords": [
-        "travel",
         "suggest",
+        "travel",
         "typescript"
       ]
     },
@@ -720,8 +720,8 @@
       "highlights": "wealthosco built with TypeScript.",
       "topics": [],
       "keywords": [
-        "typescript",
-        "wealthosco"
+        "wealthosco",
+        "typescript"
       ]
     },
     {
@@ -739,13 +739,13 @@
       "highlights": "Production-grade offline-first personal finance web & mobile PWA with spreadsheet sync.",
       "topics": [],
       "keywords": [
-        "spreadsheet",
         "pro",
-        "css",
-        "sheetflow",
         "money",
-        "pwa",
+        "sheetflow",
+        "spreadsheet",
+        "css",
         "finance",
+        "pwa",
         "budget"
       ]
     },
@@ -764,12 +764,12 @@
       "highlights": "Fall Guys-style 3D physics obstacle course browser game built with Three.js & Cannon physics.",
       "topics": [],
       "keywords": [
-        "three.js",
         "javascript",
+        "three.js",
         "fall guys",
-        "obstacle",
         "cyberrun",
         "3d",
+        "obstacle",
         "game"
       ]
     },
@@ -789,8 +789,8 @@
       "topics": [],
       "keywords": [
         "5",
-        "python",
-        "foody"
+        "foody",
+        "python"
       ]
     },
     {
@@ -809,12 +809,12 @@
       "topics": [],
       "keywords": [
         "javascript",
-        "vercel",
-        "battel",
         "arena",
+        "battel",
         "3d",
-        "battle",
-        "game"
+        "vercel",
+        "game",
+        "battle"
       ]
     },
     {
@@ -833,8 +833,8 @@
       "topics": [],
       "keywords": [
         "trio",
-        "javascript",
-        "ai"
+        "ai",
+        "javascript"
       ]
     }
   ]
