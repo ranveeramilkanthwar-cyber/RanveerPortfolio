@@ -36,7 +36,7 @@
   "stats": {
     "totalRepos": 18,
     "totalCommits": 628,
-    "totalContributions": 1363,
+    "totalContributions": 1365,
     "activeDays": 57,
     "currentStreak": 9,
     "longestStreak": 9,
@@ -416,16 +416,16 @@
       "topics": [],
       "keywords": [
         "newest",
-        "craftclue",
-        "clue",
-        "wordle",
         "encrypted",
-        "sqlite",
-        "pytorch",
         "latest",
+        "wordle",
         "vault",
+        "clue",
+        "craftclue",
+        "python",
         "cuda",
-        "python"
+        "sqlite",
+        "pytorch"
       ]
     },
     {
@@ -443,16 +443,16 @@
       "highlights": "Windows 10/11 Precision Touchpad edge and corner gesture controller built in C# (.NET Framework 4.8) and WPF, turning trackpad edges and corners into volume, brightness, keyboard backlight, relative media seek/track skip, and custom shortcut controls with glowing overlays.",
       "topics": [],
       "keywords": [
+        "touchpad",
+        "precision",
+        "windows",
         "c#",
         "fintip",
-        "gestures",
-        "windows",
-        "dotnet",
-        "touchpad",
-        "wpf",
         "hud",
         "csharp",
-        "precision"
+        "dotnet",
+        "wpf",
+        "gestures"
       ]
     },
     {
@@ -470,13 +470,13 @@
       "highlights": "LetterStencil Studio: Convert any photo into a color-matched letter stencil (PNG, vector SVG & plain text)",
       "topics": [],
       "keywords": [
-        "to",
-        "typescript",
-        "stencil",
         "word",
-        "image",
+        "to",
+        "stencil",
+        "photo",
         "full",
-        "photo"
+        "typescript",
+        "image"
       ]
     },
     {
@@ -494,9 +494,9 @@
       "highlights": "AirWrite 3D: Translucent Desktop Glass Overlay, 24-D Hand Gesture MLP, Breath-to-Fog, 3D Physics & Phone Front-Cam Web Dashboard",
       "topics": [],
       "keywords": [
+        "write",
         "air",
-        "python",
-        "write"
+        "python"
       ]
     },
     {
@@ -514,17 +514,17 @@
       "highlights": "Cute original animated fluffy bunny companion across Chrome extension, Windows desktop overlay (bunny_overlay.py), and Android Kotlin APK that tracks daily Instagram time/Reels/Posts and reminds you to take healthy breaks.",
       "topics": [],
       "keywords": [
-        "instagram",
-        "guard",
-        "guardian",
-        "android",
-        "break",
         "kotlin",
+        "break",
+        "android",
         "installow",
+        "chrome",
+        "mascot",
         "extension",
         "bunny",
-        "mascot",
-        "chrome"
+        "guardian",
+        "instagram",
+        "guard"
       ]
     },
     {
@@ -542,17 +542,17 @@
       "highlights": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Google Meet, Microsoft Teams, and Windows Camera.",
       "topics": [],
       "keywords": [
-        "vanish",
-        "meeting",
-        "teams",
         "directml",
-        "camera",
-        "meet",
-        "cam",
-        "pinch",
-        "invisible",
-        "virtual",
+        "vanish",
         "zoom",
+        "cam",
+        "invisible",
+        "camera",
+        "pinch",
+        "meet",
+        "teams",
+        "virtual",
+        "meeting",
         "javascript"
       ]
     },
@@ -571,16 +571,16 @@
       "highlights": "Real-time webcam Air Mouse with two-hand whole-palm gestures, 120 Hz spring physics cursor smoothing, and Intel OpenVINO GPU acceleration.",
       "topics": [],
       "keywords": [
-        "120hz",
-        "openvino",
-        "webcam",
-        "air",
-        "hand",
-        "cursor",
-        "mouse",
-        "palm",
         "gesture",
-        "python"
+        "cursor",
+        "hand",
+        "webcam",
+        "palm",
+        "120hz",
+        "python",
+        "mouse",
+        "openvino",
+        "air"
       ]
     },
     {
@@ -598,14 +598,14 @@
       "highlights": "Real-time webcam pinch-line physics arcade game built with JavaScript and MediaPipe HandLandmarker.",
       "topics": [],
       "keywords": [
-        "arcade",
+        "handlandmarker",
         "kinetic",
-        "drop",
+        "arcade",
         "camera",
         "pinch",
-        "handlandmarker",
-        "mediapipe",
+        "drop",
         "game",
+        "mediapipe",
         "javascript"
       ]
     },
@@ -624,14 +624,14 @@
       "highlights": "Offline fast AI cryptographic passkey assistant and mobile vault companion generating unique 4-digit security codes.",
       "topics": [],
       "keywords": [
+        "passkey",
+        "4-digit",
+        "vault",
+        "auth",
         "python",
         "crypto",
         "passkeys",
-        "passkey",
-        "4-digit",
-        "auth",
-        "security",
-        "vault"
+        "security"
       ]
     },
     {
@@ -650,14 +650,14 @@
       "topics": [],
       "keywords": [
         "quiz",
-        "india",
-        "atlas",
-        "km",
-        "typescript",
-        "map",
         "distance",
-        "game",
-        "guess"
+        "atlas",
+        "india",
+        "map",
+        "km",
+        "guess",
+        "typescript",
+        "game"
       ]
     },
     {
@@ -675,14 +675,14 @@
       "highlights": "6-agent AI civic grievance officer supporting Marathi, Hindi, English, and more — enforces policy, groups duplicates, predicts delays, and keeps humans in control.",
       "topics": [],
       "keywords": [
-        "hindi",
-        "agents",
         "civic",
-        "nivaran",
         "web",
-        "marathi",
+        "nivaran",
         "grievance",
-        "newnivaran"
+        "agents",
+        "newnivaran",
+        "marathi",
+        "hindi"
       ]
     },
     {
@@ -700,9 +700,9 @@
       "highlights": "abot travel and its multi supplier optimisation",
       "topics": [],
       "keywords": [
-        "suggest",
         "travel",
-        "typescript"
+        "typescript",
+        "suggest"
       ]
     },
     {
@@ -739,14 +739,14 @@
       "highlights": "Production-grade offline-first personal finance web & mobile PWA with spreadsheet sync.",
       "topics": [],
       "keywords": [
-        "pro",
         "budget",
-        "css",
-        "spreadsheet",
-        "pwa",
         "finance",
         "money",
-        "sheetflow"
+        "css",
+        "sheetflow",
+        "pwa",
+        "spreadsheet",
+        "pro"
       ]
     },
     {
@@ -764,12 +764,12 @@
       "highlights": "Fall Guys-style 3D physics obstacle course browser game built with Three.js & Cannon physics.",
       "topics": [],
       "keywords": [
-        "obstacle",
         "3d",
         "cyberrun",
+        "game",
+        "obstacle",
         "three.js",
         "fall guys",
-        "game",
         "javascript"
       ]
     },
@@ -788,9 +788,9 @@
       "highlights": "Foody - Indian Food Label Analyzer AI (FSSAI compliance, ingredients safety, nutrition, OCR)",
       "topics": [],
       "keywords": [
+        "python",
         "5",
-        "foody",
-        "python"
+        "foody"
       ]
     },
     {
@@ -809,12 +809,12 @@
       "topics": [],
       "keywords": [
         "3d",
-        "battel",
         "arena",
-        "game",
         "battle",
-        "javascript",
-        "vercel"
+        "game",
+        "battel",
+        "vercel",
+        "javascript"
       ]
     },
     {
@@ -832,9 +832,9 @@
       "highlights": "Trio ai",
       "topics": [],
       "keywords": [
-        "ai",
+        "trio",
         "javascript",
-        "trio"
+        "ai"
       ]
     }
   ]
