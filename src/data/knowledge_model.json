@@ -36,7 +36,7 @@
   "stats": {
     "totalRepos": 18,
     "totalCommits": 628,
-    "totalContributions": 1361,
+    "totalContributions": 1363,
     "activeDays": 57,
     "currentStreak": 9,
     "longestStreak": 9,
@@ -415,17 +415,17 @@
       "highlights": "Multi-field 4-8 letter clue Wordle web studio featuring Encrypt-then-MAC CCV1 starter vaults, server-authoritative encrypted rounds, O(1) SQLite clue buckets, scrypt auth, and a PyTorch CUDA difficulty/domain predictor.",
       "topics": [],
       "keywords": [
-        "latest",
-        "python",
-        "wordle",
-        "vault",
-        "clue",
-        "sqlite",
-        "encrypted",
         "newest",
-        "pytorch",
         "craftclue",
-        "cuda"
+        "clue",
+        "wordle",
+        "encrypted",
+        "sqlite",
+        "pytorch",
+        "latest",
+        "vault",
+        "cuda",
+        "python"
       ]
     },
     {
@@ -443,16 +443,16 @@
       "highlights": "Windows 10/11 Precision Touchpad edge and corner gesture controller built in C# (.NET Framework 4.8) and WPF, turning trackpad edges and corners into volume, brightness, keyboard backlight, relative media seek/track skip, and custom shortcut controls with glowing overlays.",
       "topics": [],
       "keywords": [
-        "touchpad",
-        "dotnet",
-        "hud",
-        "csharp",
+        "c#",
+        "fintip",
         "gestures",
         "windows",
-        "precision",
+        "dotnet",
+        "touchpad",
         "wpf",
-        "c#",
-        "fintip"
+        "hud",
+        "csharp",
+        "precision"
       ]
     },
     {
@@ -470,13 +470,13 @@
       "highlights": "LetterStencil Studio: Convert any photo into a color-matched letter stencil (PNG, vector SVG & plain text)",
       "topics": [],
       "keywords": [
-        "full",
+        "to",
         "typescript",
         "stencil",
         "word",
         "image",
-        "photo",
-        "to"
+        "full",
+        "photo"
       ]
     },
     {
@@ -495,8 +495,8 @@
       "topics": [],
       "keywords": [
         "air",
-        "write",
-        "python"
+        "python",
+        "write"
       ]
     },
     {
@@ -514,17 +514,17 @@
       "highlights": "Cute original animated fluffy bunny companion across Chrome extension, Windows desktop overlay (bunny_overlay.py), and Android Kotlin APK that tracks daily Instagram time/Reels/Posts and reminds you to take healthy breaks.",
       "topics": [],
       "keywords": [
-        "chrome",
-        "kotlin",
         "instagram",
-        "android",
-        "bunny",
-        "extension",
         "guard",
-        "break",
-        "installow",
         "guardian",
-        "mascot"
+        "android",
+        "break",
+        "kotlin",
+        "installow",
+        "extension",
+        "bunny",
+        "mascot",
+        "chrome"
       ]
     },
     {
@@ -542,18 +542,18 @@
       "highlights": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Google Meet, Microsoft Teams, and Windows Camera.",
       "topics": [],
       "keywords": [
-        "meeting",
-        "meet",
         "vanish",
-        "javascript",
-        "camera",
+        "meeting",
         "teams",
-        "zoom",
-        "virtual",
+        "directml",
+        "camera",
+        "meet",
+        "cam",
         "pinch",
         "invisible",
-        "cam",
-        "directml"
+        "virtual",
+        "zoom",
+        "javascript"
       ]
     },
     {
@@ -571,16 +571,16 @@
       "highlights": "Real-time webcam Air Mouse with two-hand whole-palm gestures, 120 Hz spring physics cursor smoothing, and Intel OpenVINO GPU acceleration.",
       "topics": [],
       "keywords": [
-        "python",
-        "mouse",
         "120hz",
-        "hand",
-        "palm",
+        "openvino",
         "webcam",
         "air",
+        "hand",
+        "cursor",
+        "mouse",
+        "palm",
         "gesture",
-        "openvino",
-        "cursor"
+        "python"
       ]
     },
     {
@@ -599,14 +599,14 @@
       "topics": [],
       "keywords": [
         "arcade",
-        "javascript",
+        "kinetic",
+        "drop",
         "camera",
+        "pinch",
         "handlandmarker",
         "mediapipe",
-        "kinetic",
-        "pinch",
         "game",
-        "drop"
+        "javascript"
       ]
     },
     {
@@ -625,13 +625,13 @@
       "topics": [],
       "keywords": [
         "python",
-        "vault",
-        "4-digit",
-        "passkey",
-        "passkeys",
         "crypto",
+        "passkeys",
+        "passkey",
+        "4-digit",
+        "auth",
         "security",
-        "auth"
+        "vault"
       ]
     },
     {
@@ -649,15 +649,15 @@
       "highlights": "India Atlas minimalist cartographic distance estimation & kilometer guessing game in TypeScript.",
       "topics": [],
       "keywords": [
-        "distance",
-        "typescript",
-        "km",
         "quiz",
         "india",
         "atlas",
+        "km",
+        "typescript",
+        "map",
+        "distance",
         "game",
-        "guess",
-        "map"
+        "guess"
       ]
     },
     {
@@ -675,14 +675,14 @@
       "highlights": "6-agent AI civic grievance officer supporting Marathi, Hindi, English, and more — enforces policy, groups duplicates, predicts delays, and keeps humans in control.",
       "topics": [],
       "keywords": [
-        "marathi",
         "hindi",
-        "civic",
-        "web",
-        "newnivaran",
         "agents",
+        "civic",
+        "nivaran",
+        "web",
+        "marathi",
         "grievance",
-        "nivaran"
+        "newnivaran"
       ]
     },
     {
@@ -720,8 +720,8 @@
       "highlights": "wealthosco built with TypeScript.",
       "topics": [],
       "keywords": [
-        "wealthosco",
-        "typescript"
+        "typescript",
+        "wealthosco"
       ]
     },
     {
@@ -740,13 +740,13 @@
       "topics": [],
       "keywords": [
         "pro",
-        "money",
-        "sheetflow",
-        "spreadsheet",
+        "budget",
         "css",
-        "finance",
+        "spreadsheet",
         "pwa",
-        "budget"
+        "finance",
+        "money",
+        "sheetflow"
       ]
     },
     {
@@ -764,13 +764,13 @@
       "highlights": "Fall Guys-style 3D physics obstacle course browser game built with Three.js & Cannon physics.",
       "topics": [],
       "keywords": [
-        "javascript",
+        "obstacle",
+        "3d",
+        "cyberrun",
         "three.js",
         "fall guys",
-        "cyberrun",
-        "3d",
-        "obstacle",
-        "game"
+        "game",
+        "javascript"
       ]
     },
     {
@@ -808,13 +808,13 @@
       "highlights": "Live 3D browser battle game hosted on Vercel using Three.js.",
       "topics": [],
       "keywords": [
-        "javascript",
-        "arena",
-        "battel",
         "3d",
-        "vercel",
+        "battel",
+        "arena",
         "game",
-        "battle"
+        "battle",
+        "javascript",
+        "vercel"
       ]
     },
     {
@@ -832,9 +832,9 @@
       "highlights": "Trio ai",
       "topics": [],
       "keywords": [
-        "trio",
         "ai",
-        "javascript"
+        "javascript",
+        "trio"
       ]
     }
   ]
