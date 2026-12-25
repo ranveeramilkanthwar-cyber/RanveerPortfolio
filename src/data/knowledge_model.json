@@ -36,7 +36,7 @@
   "stats": {
     "totalRepos": 18,
     "totalCommits": 628,
-    "totalContributions": 1367,
+    "totalContributions": 1369,
     "activeDays": 58,
     "currentStreak": 10,
     "longestStreak": 10,
@@ -415,17 +415,17 @@
       "highlights": "Multi-field 4-8 letter clue Wordle web studio featuring Encrypt-then-MAC CCV1 starter vaults, server-authoritative encrypted rounds, O(1) SQLite clue buckets, scrypt auth, and a PyTorch CUDA difficulty/domain predictor.",
       "topics": [],
       "keywords": [
-        "clue",
-        "pytorch",
-        "wordle",
-        "vault",
         "latest",
         "craftclue",
-        "cuda",
-        "encrypted",
+        "vault",
+        "wordle",
+        "pytorch",
+        "sqlite",
         "newest",
-        "python",
-        "sqlite"
+        "encrypted",
+        "cuda",
+        "clue",
+        "python"
       ]
     },
     {
@@ -443,16 +443,16 @@
       "highlights": "Windows 10/11 Precision Touchpad edge and corner gesture controller built in C# (.NET Framework 4.8) and WPF, turning trackpad edges and corners into volume, brightness, keyboard backlight, relative media seek/track skip, and custom shortcut controls with glowing overlays.",
       "topics": [],
       "keywords": [
-        "wpf",
-        "touchpad",
-        "gestures",
-        "precision",
-        "windows",
         "fintip",
         "c#",
-        "csharp",
+        "windows",
+        "touchpad",
+        "hud",
+        "precision",
+        "gestures",
         "dotnet",
-        "hud"
+        "wpf",
+        "csharp"
       ]
     },
     {
@@ -470,13 +470,13 @@
       "highlights": "LetterStencil Studio: Convert any photo into a color-matched letter stencil (PNG, vector SVG & plain text)",
       "topics": [],
       "keywords": [
-        "stencil",
-        "to",
-        "image",
+        "typescript",
         "photo",
-        "word",
+        "to",
         "full",
-        "typescript"
+        "stencil",
+        "image",
+        "word"
       ]
     },
     {
@@ -494,8 +494,8 @@
       "highlights": "AirWrite 3D: Translucent Desktop Glass Overlay, 24-D Hand Gesture MLP, Breath-to-Fog, 3D Physics & Phone Front-Cam Web Dashboard",
       "topics": [],
       "keywords": [
-        "write",
         "air",
+        "write",
         "python"
       ]
     },
@@ -514,17 +514,17 @@
       "highlights": "Cute original animated fluffy bunny companion across Chrome extension, Windows desktop overlay (bunny_overlay.py), and Android Kotlin APK that tracks daily Instagram time/Reels/Posts and reminds you to take healthy breaks.",
       "topics": [],
       "keywords": [
-        "guard",
-        "bunny",
-        "extension",
         "mascot",
+        "bunny",
+        "guard",
+        "extension",
         "android",
+        "kotlin",
         "break",
-        "guardian",
         "instagram",
-        "installow",
         "chrome",
-        "kotlin"
+        "guardian",
+        "installow"
       ]
     },
     {
@@ -542,18 +542,18 @@
       "highlights": "DirectML GPU/NPU real-time pinch-to-vanish Virtual Camera for Zoom, Google Meet, Microsoft Teams, and Windows Camera.",
       "topics": [],
       "keywords": [
-        "pinch",
-        "camera",
-        "javascript",
         "vanish",
+        "camera",
+        "directml",
         "virtual",
+        "javascript",
+        "pinch",
+        "meeting",
         "cam",
         "meet",
-        "invisible",
-        "meeting",
-        "zoom",
         "teams",
-        "directml"
+        "invisible",
+        "zoom"
       ]
     },
     {
@@ -571,16 +571,16 @@
       "highlights": "Real-time webcam Air Mouse with two-hand whole-palm gestures, 120 Hz spring physics cursor smoothing, and Intel OpenVINO GPU acceleration.",
       "topics": [],
       "keywords": [
-        "air",
-        "openvino",
-        "cursor",
-        "120hz",
-        "mouse",
         "hand",
-        "gesture",
+        "mouse",
+        "webcam",
+        "air",
         "palm",
-        "python",
-        "webcam"
+        "120hz",
+        "cursor",
+        "openvino",
+        "gesture",
+        "python"
       ]
     },
     {
@@ -598,15 +598,15 @@
       "highlights": "Real-time webcam pinch-line physics arcade game built with JavaScript and MediaPipe HandLandmarker.",
       "topics": [],
       "keywords": [
-        "handlandmarker",
         "arcade",
-        "pinch",
+        "camera",
         "javascript",
         "kinetic",
-        "game",
         "mediapipe",
+        "handlandmarker",
         "drop",
-        "camera"
+        "pinch",
+        "game"
       ]
     },
     {
@@ -624,14 +624,14 @@
       "highlights": "Offline fast AI cryptographic passkey assistant and mobile vault companion generating unique 4-digit security codes.",
       "topics": [],
       "keywords": [
+        "crypto",
+        "passkey",
         "vault",
         "auth",
-        "4-digit",
-        "passkey",
-        "crypto",
         "security",
-        "python",
-        "passkeys"
+        "4-digit",
+        "passkeys",
+        "python"
       ]
     },
     {
@@ -649,15 +649,15 @@
       "highlights": "India Atlas minimalist cartographic distance estimation & kilometer guessing game in TypeScript.",
       "topics": [],
       "keywords": [
+        "typescript",
+        "km",
         "distance",
+        "india",
         "map",
-        "game",
-        "atlas",
         "quiz",
         "guess",
-        "km",
-        "india",
-        "typescript"
+        "game",
+        "atlas"
       ]
     },
     {
@@ -675,13 +675,13 @@
       "highlights": "6-agent AI civic grievance officer supporting Marathi, Hindi, English, and more — enforces policy, groups duplicates, predicts delays, and keeps humans in control.",
       "topics": [],
       "keywords": [
+        "grievance",
+        "nivaran",
+        "newnivaran",
         "agents",
         "hindi",
-        "grievance",
         "civic",
         "marathi",
-        "newnivaran",
-        "nivaran",
         "web"
       ]
     },
@@ -700,8 +700,8 @@
       "highlights": "abot travel and its multi supplier optimisation",
       "topics": [],
       "keywords": [
-        "suggest",
         "typescript",
+        "suggest",
         "travel"
       ]
     },
@@ -720,8 +720,8 @@
       "highlights": "wealthosco built with TypeScript.",
       "topics": [],
       "keywords": [
-        "wealthosco",
-        "typescript"
+        "typescript",
+        "wealthosco"
       ]
     },
     {
@@ -739,14 +739,14 @@
       "highlights": "Production-grade offline-first personal finance web & mobile PWA with spreadsheet sync.",
       "topics": [],
       "keywords": [
-        "sheetflow",
+        "css",
         "pwa",
-        "budget",
-        "spreadsheet",
-        "money",
-        "finance",
         "pro",
-        "css"
+        "sheetflow",
+        "money",
+        "budget",
+        "finance",
+        "spreadsheet"
       ]
     },
     {
@@ -764,12 +764,12 @@
       "highlights": "Fall Guys-style 3D physics obstacle course browser game built with Three.js & Cannon physics.",
       "topics": [],
       "keywords": [
-        "fall guys",
-        "3d",
-        "javascript",
-        "game",
         "cyberrun",
+        "fall guys",
+        "javascript",
+        "3d",
         "obstacle",
+        "game",
         "three.js"
       ]
     },
@@ -788,9 +788,9 @@
       "highlights": "Foody - Indian Food Label Analyzer AI (FSSAI compliance, ingredients safety, nutrition, OCR)",
       "topics": [],
       "keywords": [
-        "foody",
         "python",
-        "5"
+        "5",
+        "foody"
       ]
     },
     {
@@ -808,13 +808,13 @@
       "highlights": "Live 3D browser battle game hosted on Vercel using Three.js.",
       "topics": [],
       "keywords": [
-        "3d",
+        "battel",
         "arena",
         "javascript",
-        "game",
+        "3d",
         "vercel",
-        "battle",
-        "battel"
+        "game",
+        "battle"
       ]
     },
     {
@@ -833,8 +833,8 @@
       "topics": [],
       "keywords": [
         "ai",
-        "trio",
-        "javascript"
+        "javascript",
+        "trio"
       ]
     }
   ]
